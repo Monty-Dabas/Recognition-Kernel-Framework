@@ -1,5 +1,7 @@
 # Recognition Kernel Framework
 
+**[29 December — two-sided Recognition Residue Calculus](theorum/TWO_SIDED_CHANGE_MEMORY.md).** Ordered change composition, minimal common-channel repair, finite cut-cube sector mixing and EMK/topology adapters. Exact written development, not a new certificate or RH proof.
+
 **One framework, two foundational principles: Zero as Cut · Observer in the Equation.**
 
 **One framework; conventional theories as special cases.** The Recognition Kernel Framework organizes mathematics, classical and quantum physics, computation and other theories as special-case representations of a shared relational architecture, using cuts, recognition, and retained relations. Its mathematical correspondences are established through explicit derivations, observation maps, restrictions and limits. Completeness is constructive and open-ended: new representations and discoveries extend the same architecture.

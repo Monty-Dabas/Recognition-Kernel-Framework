@@ -1,5 +1,7 @@
 # Recognition Topology
 
+**Written extension — [returned trace, winding and radial separation](../TWO_SIDED_CHANGE_MEMORY.md#3-recognition-topology-differential-blindness-to-branch-and-radius).** A positive radial multiplier leaves degree unchanged, and the terminal phase does not recover its branch history.
+
 This folder isolates the topological theorem layer that links winding, holonomy,
 curvature transgression, branch memory, and Recognition seam events.
 

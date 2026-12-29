@@ -1,5 +1,7 @@
 # Canonical Mathematics Index
 
+**Two-sided change extension (29 December) — [ordered transport and cut-cube calculus](theorum/TWO_SIDED_CHANGE_MEMORY.md).** Exact composition in common/jump coordinates, target-specific minimum memory, finite normal-crossing sector inversion, and topology/EMK adapters. Written proof; arithmetic-to-radial rigidity remains open.
+
 **Foundational topology — [EMK Topology (Cut Topology)](https://github.com/Parveen117/Publications/blob/main/EMK_CUT_TOPOLOGY.md).** Start with [zero as cut](mp_gold/07_zero_as_cut_topology.md), [recognition topology](theorum/recognition_topology/README.md) and the public [RST-1/RST-2 and EMK-TOP-1 certificates](https://github.com/Parveen117/Publications/tree/main/papers/recognition-seam-topology) for cut-stable topology, sheet orientation, seam cohomology, winding and retained memory. Read alongside Morphic Algebra, Morphic Calculus, EMK geometry and UGD; preserve the distinct hypotheses and open boundaries.
 
 **Foundational calculus — [Recognition Residue Calculus (RRC)](RECOGNITION_RESIDUE_CALCULUS.md).** The public terminology distinguishes RRC (parent recognition, residue, compensation and memory logic), Recognition-Seam Calculus (cut and transition calculus), and RNKE (operational evaluator). Start with the exact clock-free transition/composition laws and typed-residue and memory theorems; keep their assumptions and proof boundaries explicit.
