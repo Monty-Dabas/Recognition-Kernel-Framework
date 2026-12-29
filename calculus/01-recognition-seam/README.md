@@ -1,5 +1,7 @@
 # Recognition-Seam / clock-free cut calculus (RSC)
 
+**[URRC-1–7 universal representation closure](../00-recognition-residue/UNIVERSAL_REPRESENTATION_CLOSURE.md).** Lawful typed partial transitions descend uniquely; path equality and all-depth completion still require their stated targets and hypotheses.
+
 **Development 01 — [Exact clock-free composition ledger and transported corrections](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
 
 [Return to the calculus collection](../README.md) · foundational calculus.

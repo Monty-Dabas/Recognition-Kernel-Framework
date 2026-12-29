@@ -4,6 +4,10 @@
 
 This central folder consolidates the **public mathematical calculus routes** across Recognition Kernel Framework, Publications and the dedicated Recognition-Seam Calculus repository. Each entry contains its mathematical role, central law/obligation and exact revision-pinned source links. Original theorem files, audited manuscripts, historical snapshots and certificates remain in their canonical locations; the collection is not a relocated or duplicated implementation.
 
+## Foundational development 02 — Universal Recognition and Representation Closure
+
+[URRC-1–7: universal representation closure](00-recognition-residue/UNIVERSAL_REPRESENTATION_CLOSURE.md) develops a canonical future-response quotient from existing T24, T27, MR-01–06 and MCC. It proves typed guarded transition closure, terminal factorization, uniqueness/idempotence, joint source compatibility, linear fibre-product gluing and exact minimum Smriti, with explicit counterexamples to automatic infinite completion. This is a written universal property for declared targets, not a claim of unrestricted universality or RH closure.
+
 ## Development stage 01 — exact composition across the collection
 
 The first mathematical development stage now includes a written theorem/adaptor in **every indexed calculus entry** and the associated geometry/topology route. Common foundation: [MCC-1–5 multi-cut composition and compulsory memory](00-recognition-residue/MULTICUT_COMPOSITION.md). It proves the exact correction to composition after forgotten sectors, associative defect identity, minimum target-memory rank, and a positive-comparison Gram diagnostic when that carrier is separately admitted.
