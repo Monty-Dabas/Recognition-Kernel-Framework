@@ -1,5 +1,7 @@
 # Singularity / stratified seam calculus
 
+**[Distributional horizon CH-4](../01-recognition-seam/CALCULUS_HORIZON.md#ch-4-singular-calculus-horizon-is-invariant-under-seam-coordinate-changes).** Exact independence of regular defining coordinate and coorientation sign with the corresponding jump relabeling.
+
 **Development 01 — [Exact iterated jump and higher mixed-channel inversion](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
 
 [Return to the calculus collection](../README.md) · foundational calculus.

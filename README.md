@@ -1,5 +1,7 @@
 # Recognition Kernel Framework
 
+**[Four native-to-conventional mathematical horizons](calculus/README.md#foundational-development-04--four-actual-mathematical-horizons).** Exact topology, calculus, geometric length and holonomy correspondences on inherited carriers; source-grounded helical deck sign correction. Written proofs; no new certificate.
+
 **[Actual infinite-dimensional representation bridge (MH-1–6)](calculus/00-recognition-residue/MASS_TO_HILBERT_HORIZON.md).** The N07 native operator algebra embeds faithfully into conventional Hilbert operators; its norm closure is the unitized compact ideal, and inverse-closedness proves exact spectral correspondence despite different completions. Scoped written theorem.
 
 **[Representation Horizon — native mathematics to conventional representation](calculus/00-recognition-residue/REPRESENTATION_HORIZON.md).** Exact structural correspondence principle with contextual congruence, generator/term tests, faithful quotient versus isomorphism, EMK algebra example and rigorous topology/analysis boundaries. A written foundational development, not a blanket proof of every conventional structure.

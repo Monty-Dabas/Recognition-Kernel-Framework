@@ -1,5 +1,7 @@
 # Geometry, topology and algebra associated with the calculus
 
+**Development 04 — [Topology horizon](TOPOLOGY_HORIZON.md), [Geometry horizon](GEOMETRY_HORIZON.md), [Holonomy horizon](HOLONOMY_HORIZON.md).** Exact quotient topology and length metric, full versus visible holonomy, and source-grounded sign audit.
+
 **[Representation Horizon — topology and path correspondence](../00-recognition-residue/REPRESENTATION_HORIZON.md#rht-6-topological-horizon-recovered-topology-not-assumed-homeomorphism).** Exact quotient-topology universal property; algebraic correspondence alone does not prove topological or metric equivalence.
 
 **Development 01 — [Nonvanishing phase-carrier exit and strict strain criterion](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.

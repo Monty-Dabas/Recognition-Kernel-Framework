@@ -4,6 +4,15 @@
 
 This central folder consolidates the **public mathematical calculus routes** across Recognition Kernel Framework, Publications and the dedicated Recognition-Seam Calculus repository. Each entry contains its mathematical role, central law/obligation and exact revision-pinned source links. Original theorem files, audited manuscripts, historical snapshots and certificates remain in their canonical locations; the collection is not a relocated or duplicated implementation.
 
+## Foundational development 04 — Four actual mathematical horizons
+
+* [TH-1–4 — topology](geometry-topology/TOPOLOGY_HORIZON.md): exact cut-stable topological quotient, actual six-state two-stage information loss, reflection orbit homeomorphism and homology memory.
+* [CH-1–4 — calculus](01-recognition-seam/CALCULUS_HORIZON.md): exact clock-free ordered differential, actual EMK circle chart and inner matrix connection, coordinate-invariant distributional seam current.
+* [GH-1–4 — geometry](geometry-topology/GEOMETRY_HORIZON.md): actual EMK-G2 folded length-metric equality, completion boundary and curvature/flux recovery.
+* [HH-1–5 — holonomy](geometry-topology/HOLONOMY_HORIZON.md): nonsplit lifted phase, generated branch cocycle, exact helical-memory kernel and an audited correction of the G3 deck/compensation sign convention.
+
+These are source-scoped constructive mathematical correspondences independent of any individual conjecture. Original source/certificates remain frozen. New evidence is written proof only.
+
 ## Foundational development 03 — Representation Horizon
 
 [Representation Horizon RHT-1–8](00-recognition-residue/REPRESENTATION_HORIZON.md) develops native-to-conventional mathematics independently of any individual conjecture. It proves contextual congruence for admitted finite-arity operations, exact universal quotient and common-term bridge tests, reconstructs the actual EMK matrix algebra with a no-go for lossy compression, and separates differential/holonomy, topology and functional-analysis correspondence. The bridge programme requires source proof for every claimed target; no universal classification or new physical claim is made.

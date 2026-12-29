@@ -683,5 +683,26 @@
         "full spectral correspondence"
       ]
     }
+  },
+  "development_04": {
+    "status": "exact written proofs, source audit, no new replay",
+    "paths": [
+      "calculus/geometry-topology/TOPOLOGY_HORIZON.md",
+      "calculus/01-recognition-seam/CALCULUS_HORIZON.md",
+      "calculus/geometry-topology/GEOMETRY_HORIZON.md",
+      "calculus/geometry-topology/HOLONOMY_HORIZON.md"
+    ],
+    "inputs": [
+      "RST-1",
+      "EMK-G1/G2/G3",
+      "T24",
+      "T48/T55",
+      "EMK-C1",
+      "SC-03",
+      "RT-02/03",
+      "MR-03",
+      "RHT"
+    ],
+    "audit": "G3 actual T1 inverse deck vs T2 positive fibre shift; historical certificates not modified"
   }
 }

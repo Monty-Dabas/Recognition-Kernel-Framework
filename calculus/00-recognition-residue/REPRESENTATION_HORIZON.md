@@ -115,6 +115,8 @@ There is an equally important negative control already in N07: a two-coordinate 
 
 **Actual infinite-dimensional application — [MH-1–6 mass-to-Hilbert horizon](MASS_TO_HILBERT_HORIZON.md).** On the existing N07 absolute-entry-mass algebra, an explicit faithful bounded representation into conventional operators has operator-norm closure equal to the scalar unitization of the compact ideal. The native image is proper and the inverse coordinate map is not continuous in operator norm, yet its two-sided summable-kernel property proves inverse-closedness and exact full spectral-set correspondence. This is a genuine bridge on the specified infinite carrier, not a universal identification of native and conventional norms.
 
+**Four branch-specific constructive horizons:** [TH topology](../geometry-topology/TOPOLOGY_HORIZON.md), [CH calculus](../01-recognition-seam/CALCULUS_HORIZON.md), [GH geometry](../geometry-topology/GEOMETRY_HORIZON.md), [HH holonomy](../geometry-topology/HOLONOMY_HORIZON.md). These apply the declared source contracts rather than assert a universal derivation. In particular the actual G3 deck-map sign audit distinguishes the tested positive coordinate shift from the inverse-fibre deck.
+
 ## RHT-8. The bridge programme: what is now mathematically fixed
 
 For each calculus/topology/geometry/analysis branch, publish a source-bound correspondence packet containing:

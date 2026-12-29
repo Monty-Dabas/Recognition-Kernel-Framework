@@ -1,5 +1,7 @@
 # EMK connection and seam-curvature calculus
 
+**[EMK differential horizon CH-1–3](../01-recognition-seam/CALCULUS_HORIZON.md).** Faithful inner matrix connection, gauge/Bianchi preservation and exact ordered circle differential.
+
 **[Actual EMK representation horizon](../00-recognition-residue/REPRESENTATION_HORIZON.md#rht-4-actual-emk-algebra-bridge-and-a-sharp-no-go-for-invalid-compression).** Exact four-channel conventional matrix bridge, product/commutator/cut preservation, and no-go for proper nonzero full-algebra compression.
 
 **Development 01 — [Sector-forgetting correction to native connection curvature](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
