@@ -113,6 +113,8 @@ for all x,y, then ker T=N and T descends to an isometry V/N→H. By Cauchy exten
 
 There is an equally important negative control already in N07: a two-coordinate finite projection p satisfies p†p=p but cut-entry mass M(p)=2, M(p†p)=2≠M(p)^2=4. Hence native cut-mass completion is not automatically a C*-algebra with that norm. N11 constructs a positive bounded cyclic representation only under its separately established functional and bounded-action conditions; faithfulness is an additional check. RHT never assumes those conditions for all native carriers, and does not substitute a conventional Hilbert norm for native mass without proof. IDRC-style compatible finite records and T28 analysis-completion are likewise distinct until their common-carrier conditions are verified.
 
+**Actual infinite-dimensional application — [MH-1–6 mass-to-Hilbert horizon](MASS_TO_HILBERT_HORIZON.md).** On the existing N07 absolute-entry-mass algebra, an explicit faithful bounded representation into conventional operators has operator-norm closure equal to the scalar unitization of the compact ideal. The native image is proper and the inverse coordinate map is not continuous in operator norm, yet its two-sided summable-kernel property proves inverse-closedness and exact full spectral-set correspondence. This is a genuine bridge on the specified infinite carrier, not a universal identification of native and conventional norms.
+
 ## RHT-8. The bridge programme: what is now mathematically fixed
 
 For each calculus/topology/geometry/analysis branch, publish a source-bound correspondence packet containing:

@@ -1,5 +1,7 @@
 # Recognition Residue Calculus (RRC)
 
+**[MH-1–6 actual infinite-dimensional horizon](MASS_TO_HILBERT_HORIZON.md).** Faithful native mass-to-Hilbert operator correspondence, two-sided native sandwich bound, exact inverse-closedness and spectral equality on N07's specified carrier.
+
 **Development 03 — [Representation Horizon (RHT-1–8)](REPRESENTATION_HORIZON.md).** Native-to-conventional operation correspondence, canonical structural quotient, exact term tests, actual EMK algebra and topology/analysis boundary.
 
 **Development 02 — [Universal Recognition and Representation Closure (URRC-1–7)](UNIVERSAL_REPRESENTATION_CLOSURE.md).** Canonical behavioral quotient, exact universal factorization, joint source compatibility and minimal target memory, with infinite-completion limits separated.

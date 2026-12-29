@@ -1,5 +1,7 @@
 # Cut-graded Lambda–Jacobian and bilateral jet-flow calculus
 
+**[MH-1–6 resolved infinite native operator horizon](../00-recognition-residue/MASS_TO_HILBERT_HORIZON.md).** Native N07 operator mass and conventional operator norms differ, yet every bounded inverse returns to the native mass algebra and the resolvent/spectral sets agree on this carrier.
+
 **Development 01 — [Exact bilateral jet correction after cut refinement](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
 
 [Return to the calculus collection](../README.md) · differential calculus.

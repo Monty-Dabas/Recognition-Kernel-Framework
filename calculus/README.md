@@ -8,6 +8,8 @@ This central folder consolidates the **public mathematical calculus routes** acr
 
 [Representation Horizon RHT-1–8](00-recognition-residue/REPRESENTATION_HORIZON.md) develops native-to-conventional mathematics independently of any individual conjecture. It proves contextual congruence for admitted finite-arity operations, exact universal quotient and common-term bridge tests, reconstructs the actual EMK matrix algebra with a no-go for lossy compression, and separates differential/holonomy, topology and functional-analysis correspondence. The bridge programme requires source proof for every claimed target; no universal classification or new physical claim is made.
 
+**[Actual infinite-dimensional bridge MH-1–6](00-recognition-residue/MASS_TO_HILBERT_HORIZON.md):** native mass-summable kernels yield a faithful conventional bounded-operator representation, exact compact-ideal unitization as operator-norm closure, and inverse-closedness/full spectral equality even though the native mass completion and conventional norm completion differ.
+
 ## Foundational development 02 — Universal Recognition and Representation Closure
 
 [URRC-1–7: universal representation closure](00-recognition-residue/UNIVERSAL_REPRESENTATION_CLOSURE.md) develops a canonical future-response quotient from existing T24, T27, MR-01–06 and MCC. It proves typed guarded transition closure, terminal factorization, uniqueness/idempotence, joint source compatibility, linear fibre-product gluing and exact minimum Smriti, with explicit counterexamples to automatic infinite completion. This is a written universal property for declared targets, not a claim of unrestricted universality or RH closure.

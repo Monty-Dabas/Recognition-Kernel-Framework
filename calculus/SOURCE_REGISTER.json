@@ -670,6 +670,18 @@
       "REP-0",
       "EMK-G1–G3",
       "NT-4"
-    ]
+    ],
+    "actual_infinite_bridge": {
+      "path": "calculus/00-recognition-residue/MASS_TO_HILBERT_HORIZON.md",
+      "status": "exact written proof on N07–N08 inherited mass algebra",
+      "results": [
+        "faithful algebra/dagger representation",
+        "operator-norm compact unitization",
+        "strict image and norm gap",
+        "two-sided sandwich bound",
+        "inverse-closedness",
+        "full spectral correspondence"
+      ]
+    }
   }
 }

@@ -1,5 +1,7 @@
 # Recognition Kernel Framework
 
+**[Actual infinite-dimensional representation bridge (MH-1–6)](calculus/00-recognition-residue/MASS_TO_HILBERT_HORIZON.md).** The N07 native operator algebra embeds faithfully into conventional Hilbert operators; its norm closure is the unitized compact ideal, and inverse-closedness proves exact spectral correspondence despite different completions. Scoped written theorem.
+
 **[Representation Horizon — native mathematics to conventional representation](calculus/00-recognition-residue/REPRESENTATION_HORIZON.md).** Exact structural correspondence principle with contextual congruence, generator/term tests, faithful quotient versus isomorphism, EMK algebra example and rigorous topology/analysis boundaries. A written foundational development, not a blanket proof of every conventional structure.
 
 **[Universal Recognition and Representation Closure (URRC-1–7)](calculus/00-recognition-residue/UNIVERSAL_REPRESENTATION_CLOSURE.md).** Written general universal property of canonical future-response recognition, unique source-compatible representation, joint gluing and minimum Smriti; explicit finite/infinite boundaries. A theorem of declared representation closure, not unrestricted universality or a proof of RH.
