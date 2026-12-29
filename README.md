@@ -1,5 +1,7 @@
 # Recognition Kernel Framework
 
+**[All calculus families — central collection](calculus/README.md).** Eleven calculus families/subfamilies, the Recognition Residue Calculus parent language and the latest written prime-sector extension; exact source maps, with EMK geometry and topology separately indexed.
+
 **[29 December — two-sided Recognition Residue Calculus](theorum/TWO_SIDED_CHANGE_MEMORY.md).** Ordered change composition, minimal common-channel repair, finite cut-cube sector mixing and EMK/topology adapters. Exact written development, not a new certificate or RH proof.
 
 **One framework, two foundational principles: Zero as Cut · Observer in the Equation.**
