@@ -1,5 +1,7 @@
 # Recognition Kernel Framework
 
+**[Representation Horizon — native mathematics to conventional representation](calculus/00-recognition-residue/REPRESENTATION_HORIZON.md).** Exact structural correspondence principle with contextual congruence, generator/term tests, faithful quotient versus isomorphism, EMK algebra example and rigorous topology/analysis boundaries. A written foundational development, not a blanket proof of every conventional structure.
+
 **[Universal Recognition and Representation Closure (URRC-1–7)](calculus/00-recognition-residue/UNIVERSAL_REPRESENTATION_CLOSURE.md).** Written general universal property of canonical future-response recognition, unique source-compatible representation, joint gluing and minimum Smriti; explicit finite/infinite boundaries. A theorem of declared representation closure, not unrestricted universality or a proof of RH.
 
 **[Calculus development 01](calculus/README.md#development-stage-01--exact-composition-across-the-collection).** New multi-cut compositional identities and 13 typed calculus development routes, actual prime causal innovation and separate topology/geometry controls. Written proofs, not new executable certificates or an RH proof.

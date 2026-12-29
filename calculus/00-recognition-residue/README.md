@@ -1,5 +1,7 @@
 # Recognition Residue Calculus (RRC)
 
+**Development 03 — [Representation Horizon (RHT-1–8)](REPRESENTATION_HORIZON.md).** Native-to-conventional operation correspondence, canonical structural quotient, exact term tests, actual EMK algebra and topology/analysis boundary.
+
 **Development 02 — [Universal Recognition and Representation Closure (URRC-1–7)](UNIVERSAL_REPRESENTATION_CLOSURE.md).** Canonical behavioral quotient, exact universal factorization, joint source compatibility and minimal target memory, with infinite-completion limits separated.
 
 **Development 01 — [MCC-1–5 — general multi-cut ordered composition, exact recognition defect, minimal memory and positive comparison test](MULTICUT_COMPOSITION.md).** Exact written derivation; existing source status unchanged.

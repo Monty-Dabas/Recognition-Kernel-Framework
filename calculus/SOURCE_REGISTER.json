@@ -654,5 +654,22 @@
       "MR-06",
       "MCC"
     ]
+  },
+  "development_03": {
+    "core": "calculus/00-recognition-residue/REPRESENTATION_HORIZON.md",
+    "status": "exact written proof and source examples; no new replay",
+    "scope": "Typed operation closure and native-to-conventional structure-preservation criteria independent of individual conjectures",
+    "inputs": [
+      "URRC",
+      "MCC",
+      "T24",
+      "T27",
+      "MR-01/02/05/06",
+      "N01–N11",
+      "T48",
+      "REP-0",
+      "EMK-G1–G3",
+      "NT-4"
+    ]
   }
 }

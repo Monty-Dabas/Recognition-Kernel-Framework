@@ -1,5 +1,7 @@
 # Morphic Calculus
 
+**[Representation Horizon](../00-recognition-residue/REPRESENTATION_HORIZON.md).** URRC extended to contextual congruence of admitted finite-arity operations and exact tests for native-to-conventional correspondence.
+
 **[URRC-1–7 universal representation closure](../00-recognition-residue/UNIVERSAL_REPRESENTATION_CLOSURE.md).** MR-02/04/05/06 combine into the canonical minimal future-recognition quotient and exact linear joint gluing.
 
 **Development 01 — [Minimum sector-sensitive target memory](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.

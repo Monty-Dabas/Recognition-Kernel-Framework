@@ -1,5 +1,7 @@
 # EMK connection and seam-curvature calculus
 
+**[Actual EMK representation horizon](../00-recognition-residue/REPRESENTATION_HORIZON.md#rht-4-actual-emk-algebra-bridge-and-a-sharp-no-go-for-invalid-compression).** Exact four-channel conventional matrix bridge, product/commutator/cut preservation, and no-go for proper nonzero full-algebra compression.
+
 **Development 01 — [Sector-forgetting correction to native connection curvature](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
 
 [Return to the calculus collection](../README.md) · geometry calculus.

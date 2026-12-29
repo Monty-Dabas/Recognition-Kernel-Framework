@@ -1,5 +1,7 @@
 # Geometry, topology and algebra associated with the calculus
 
+**[Representation Horizon — topology and path correspondence](../00-recognition-residue/REPRESENTATION_HORIZON.md#rht-6-topological-horizon-recovered-topology-not-assumed-homeomorphism).** Exact quotient-topology universal property; algebraic correspondence alone does not prove topological or metric equivalence.
+
 **Development 01 — [Nonvanishing phase-carrier exit and strict strain criterion](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
 
 [Return to the calculus collection](../README.md). This is a related mathematical foundation map, **not additional calculus entries**. The topology of a typed cut is distinct from its metric realization; winding, orientation/branch history, connection curvature, distributional curvature and radial deformation have different types.

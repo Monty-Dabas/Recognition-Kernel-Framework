@@ -1,5 +1,7 @@
 # Canonical Mathematics Index
 
+**[Representation Horizon RHT-1–8](calculus/00-recognition-residue/REPRESENTATION_HORIZON.md).** General typed contextual closure and native-to-conventional recovery criteria; actual EMK algebra bridge, topology, differential/holonomy, and Hilbert-completion boundaries. Written proofs, conjecture-independent; no universal physical or mathematical coverage claim.
+
 **[URRC-1–7 — Universal Recognition and Representation Closure](calculus/00-recognition-residue/UNIVERSAL_REPRESENTATION_CLOSURE.md).** Synthesis of T24/T27, MR-01–06 and multi-cut composition: terminal future-response quotient, exact joint target compatibility, linear fibre-product gluing, minimal Smriti, and limit obstruction. Written derivation, no new replay.
 
 **[Calculus development 01](calculus/README.md#development-stage-01--exact-composition-across-the-collection).** MCC-1–5 exact multi-cut composition/recognition defect, all typed calculus adapters, CPI-1–4 causal prime memory separation. Written proofs and controls; no new replay or RH claim.
