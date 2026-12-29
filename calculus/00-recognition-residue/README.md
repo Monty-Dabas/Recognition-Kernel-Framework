@@ -1,5 +1,7 @@
 # Recognition Residue Calculus (RRC)
 
+**Development 01 — [MCC-1–5 — general multi-cut ordered composition, exact recognition defect, minimal memory and positive comparison test](MULTICUT_COMPOSITION.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md) · parent.
 
 ## What it calculates

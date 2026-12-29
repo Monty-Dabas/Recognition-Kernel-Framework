@@ -1,5 +1,7 @@
 # Thermodynamic response and Lambda-geometry calculus
 
+**Development 01 — [Positive shared-metric response variance law](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md) · domain calculus.
 
 ## What it calculates

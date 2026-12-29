@@ -1,5 +1,7 @@
 # Directed arithmetic-analytic and proof-bearing numerical calculus
 
+**Development 01 — [Outward enclosure of the mixed-cut defect](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md) · validation calculus.
 
 ## What it calculates

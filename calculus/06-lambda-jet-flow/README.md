@@ -1,5 +1,7 @@
 # Cut-graded Lambda–Jacobian and bilateral jet-flow calculus
 
+**Development 01 — [Exact bilateral jet correction after cut refinement](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md) · differential calculus.
 
 ## What it calculates

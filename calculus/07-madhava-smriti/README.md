@@ -1,5 +1,7 @@
 # Madhava–Smriti corrected-recursion and tail calculus
 
+**Development 01 — [Transported recursion and explicit correction tail](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md) · differential subfamily.
 
 ## What it calculates

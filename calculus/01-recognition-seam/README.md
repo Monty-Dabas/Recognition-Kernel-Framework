@@ -1,5 +1,7 @@
 # Recognition-Seam / clock-free cut calculus (RSC)
 
+**Development 01 — [Exact clock-free composition ledger and transported corrections](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md) · foundational calculus.
 
 ## What it calculates

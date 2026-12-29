@@ -619,5 +619,25 @@
       "state": "main"
     }
   ],
-  "access_controlled_historical_register": "https://github.com/Parveen117/Vedic/blob/0c347b895e67206e09ef0d0c76d4bc18fb44b527/CALCULUS_SOURCE_REGISTER.md"
+  "access_controlled_historical_register": "https://github.com/Parveen117/Vedic/blob/0c347b895e67206e09ef0d0c76d4bc18fb44b527/CALCULUS_SOURCE_REGISTER.md",
+  "development_01": {
+    "status": "exact written proofs; no new certificate",
+    "core": "calculus/00-recognition-residue/MULTICUT_COMPOSITION.md",
+    "paths": [
+      "calculus/00-recognition-residue/MULTICUT_COMPOSITION.md",
+      "calculus/01-recognition-seam/DEVELOPMENT_01.md",
+      "calculus/02-morphic/DEVELOPMENT_01.md",
+      "calculus/03-singularity/DEVELOPMENT_01.md",
+      "calculus/04-emk-connection/DEVELOPMENT_01.md",
+      "calculus/05-emk-vector-tensor/DEVELOPMENT_01.md",
+      "calculus/06-lambda-jet-flow/DEVELOPMENT_01.md",
+      "calculus/07-madhava-smriti/DEVELOPMENT_01.md",
+      "calculus/08-directed-arithmetic/DEVELOPMENT_01.md",
+      "calculus/09-paninian-rewrite/DEVELOPMENT_01.md",
+      "calculus/10-thermodynamic-response/DEVELOPMENT_01.md",
+      "calculus/11-mimamsa-pramana/DEVELOPMENT_01.md",
+      "calculus/12-prime-change/CAUSAL_INNOVATION.md",
+      "calculus/geometry-topology/DEVELOPMENT_01.md"
+    ]
+  }
 }

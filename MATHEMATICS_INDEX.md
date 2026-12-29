@@ -1,5 +1,7 @@
 # Canonical Mathematics Index
 
+**[Calculus development 01](calculus/README.md#development-stage-01--exact-composition-across-the-collection).** MCC-1–5 exact multi-cut composition/recognition defect, all typed calculus adapters, CPI-1–4 causal prime memory separation. Written proofs and controls; no new replay or RH claim.
+
 **[Calculus collection](calculus/README.md).** Unified source, theorem and evidence navigation for all 13 indexed calculus entries: 11 families/subfamilies, RRC parent, one written prime-sector extension. Related geometry and topology are not double-counted.
 
 **Two-sided change extension (29 December) — [ordered transport and cut-cube calculus](theorum/TWO_SIDED_CHANGE_MEMORY.md).** Exact composition in common/jump coordinates, target-specific minimum memory, finite normal-crossing sector inversion, exact actual prime-divisibility signed refinement, and topology/EMK adapters. Written proof; arithmetic-to-radial rigidity remains open.

@@ -1,5 +1,7 @@
 # Recognition Kernel Framework
 
+**[Calculus development 01](calculus/README.md#development-stage-01--exact-composition-across-the-collection).** New multi-cut compositional identities and 13 typed calculus development routes, actual prime causal innovation and separate topology/geometry controls. Written proofs, not new executable certificates or an RH proof.
+
 **[All calculus families — central collection](calculus/README.md).** Eleven calculus families/subfamilies, the Recognition Residue Calculus parent language and the latest written prime-sector extension; exact source maps, with EMK geometry and topology separately indexed.
 
 **[29 December — two-sided Recognition Residue Calculus](theorum/TWO_SIDED_CHANGE_MEMORY.md).** Ordered change composition, minimal common-channel repair, finite cut-cube sector mixing and EMK/topology adapters. Exact written development, not a new certificate or RH proof.

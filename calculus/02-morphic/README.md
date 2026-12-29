@@ -1,5 +1,7 @@
 # Morphic Calculus
 
+**Development 01 — [Minimum sector-sensitive target memory](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md) · foundational calculus.
 
 ## What it calculates

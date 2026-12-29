@@ -1,5 +1,7 @@
 # EMK connection and seam-curvature calculus
 
+**Development 01 — [Sector-forgetting correction to native connection curvature](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md) · geometry calculus.
 
 ## What it calculates

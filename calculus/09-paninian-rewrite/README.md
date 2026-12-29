@@ -1,5 +1,7 @@
 # Pāṇinian seam / rewrite calculus
 
+**Development 01 — [Guarded-rule sector blindness and outcome agreement](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md) · symbolic calculus.
 
 ## What it calculates

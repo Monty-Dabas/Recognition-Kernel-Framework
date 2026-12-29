@@ -4,6 +4,27 @@
 
 This central folder consolidates the **public mathematical calculus routes** across Recognition Kernel Framework, Publications and the dedicated Recognition-Seam Calculus repository. Each entry contains its mathematical role, central law/obligation and exact revision-pinned source links. Original theorem files, audited manuscripts, historical snapshots and certificates remain in their canonical locations; the collection is not a relocated or duplicated implementation.
 
+## Development stage 01 — exact composition across the collection
+
+The first mathematical development stage now includes a written theorem/adaptor in **every indexed calculus entry** and the associated geometry/topology route. Common foundation: [MCC-1–5 multi-cut composition and compulsory memory](00-recognition-residue/MULTICUT_COMPOSITION.md). It proves the exact correction to composition after forgotten sectors, associative defect identity, minimum target-memory rank, and a positive-comparison Gram diagnostic when that carrier is separately admitted.
+
+- [MCC-1–5 — general multi-cut ordered composition, exact recognition defect, minimal memory and positive comparison test](00-recognition-residue/MULTICUT_COMPOSITION.md)
+- [Exact clock-free composition ledger and transported corrections](01-recognition-seam/DEVELOPMENT_01.md)
+- [Minimum sector-sensitive target memory](02-morphic/DEVELOPMENT_01.md)
+- [Exact iterated jump and higher mixed-channel inversion](03-singularity/DEVELOPMENT_01.md)
+- [Sector-forgetting correction to native connection curvature](04-emk-connection/DEVELOPMENT_01.md)
+- [Complementary vector/tensor contraction and derivative](05-emk-vector-tensor/DEVELOPMENT_01.md)
+- [Exact bilateral jet correction after cut refinement](06-lambda-jet-flow/DEVELOPMENT_01.md)
+- [Transported recursion and explicit correction tail](07-madhava-smriti/DEVELOPMENT_01.md)
+- [Outward enclosure of the mixed-cut defect](08-directed-arithmetic/DEVELOPMENT_01.md)
+- [Guarded-rule sector blindness and outcome agreement](09-paninian-rewrite/DEVELOPMENT_01.md)
+- [Positive shared-metric response variance law](10-thermodynamic-response/DEVELOPMENT_01.md)
+- [Finite target-faithful evidence across actual contexts](11-mimamsa-pramana/DEVELOPMENT_01.md)
+- [CPI-1–4 — necessary signed memory versus causal prime innovation](12-prime-change/CAUSAL_INNOVATION.md)
+- [Nonvanishing phase-carrier exit and strict strain criterion](geometry-topology/DEVELOPMENT_01.md)
+
+The actual prime development CPI-1–4 derives unnormalized causal innovation, including its exact nonzero first plateau and finite-depth stability. This is a new necessary-memory separation, not a spectral radial neutrality theorem. Existing certificates are unchanged; these are written results with symbolic controls.
+
 ## Inventory and count
 
 **11 calculus families/subfamilies**, plus **one new written prime-sector calculus extension** and **one parent language (RRC)** = **13 indexed calculus entries**. This is a practical taxonomy, not a claim of 13 mutually independent theories. Clock-free RSC is counted with seam calculus; Madhava–Smriti is kept distinct as a named jet/tail subfamily. EMK connection and vector/tensor calculus are two distinct published constructions. RNKE is the operational engine, not an extra calculus. Topology, geometry and algebra are mapped separately, not counted again.

@@ -1,5 +1,7 @@
 # Geometry, topology and algebra associated with the calculus
 
+**Development 01 — [Nonvanishing phase-carrier exit and strict strain criterion](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md). This is a related mathematical foundation map, **not additional calculus entries**. The topology of a typed cut is distinct from its metric realization; winding, orientation/branch history, connection curvature, distributional curvature and radial deformation have different types.
 
 - [Recognition topology RT-01–04](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/2d93a432fa170a5c3d7d4db54ce8b7355c10ccec/theorum/recognition_topology/README.md) — `Recognition-Kernel-Framework/theorum/recognition_topology/README.md@2d93a432fa17`

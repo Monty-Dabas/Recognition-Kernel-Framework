@@ -1,5 +1,7 @@
 # Typed EMK vector, covector and tensor calculus
 
+**Development 01 — [Complementary vector/tensor contraction and derivative](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md) · geometry calculus.
 
 ## What it calculates

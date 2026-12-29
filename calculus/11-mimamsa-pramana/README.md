@@ -1,5 +1,7 @@
 # Mīmāṃsā–pramāṇa obligation/evidence calculus
 
+**Development 01 — [Finite target-faithful evidence across actual contexts](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md) · logic calculus.
 
 ## What it calculates

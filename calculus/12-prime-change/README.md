@@ -1,5 +1,7 @@
 # Actual prime-change / signed sector calculus (TCM extension)
 
+**Development 01 — [CPI-1–4 — necessary signed memory versus causal prime innovation](CAUSAL_INNOVATION.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md) · written draft extension.
 
 ## What it calculates

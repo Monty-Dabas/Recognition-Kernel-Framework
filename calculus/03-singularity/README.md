@@ -1,5 +1,7 @@
 # Singularity / stratified seam calculus
 
+**Development 01 — [Exact iterated jump and higher mixed-channel inversion](DEVELOPMENT_01.md).** Exact written derivation; existing source status unchanged.
+
 [Return to the calculus collection](../README.md) · foundational calculus.
 
 ## What it calculates
