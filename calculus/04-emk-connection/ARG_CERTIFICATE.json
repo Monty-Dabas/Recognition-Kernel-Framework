@@ -1,0 +1,76 @@
+{
+  "balanced_pair": {
+    "alpha_open": [
+      "1/30",
+      "29/30"
+    ],
+    "beta_2": "1/64",
+    "beta_3_max": "7/30",
+    "beta_3_simultaneous": "7/60"
+  },
+  "basis": "Recognition-Kernel-Framework@9a9d7b219d5a265163ada9848c37fbb87d868f59",
+  "cases": {
+    "direct_contractions": 58,
+    "emk_inclusions": 7,
+    "fixed_cube_chains": 8,
+    "fixed_gram_chains": 8,
+    "fixed_y_chains": 6
+  },
+  "checks": 1949,
+  "depth_three_for_y_half_gram_1_over_16": {
+    "depth": 3,
+    "further_growth_possible": true,
+    "simultaneous": [
+      [
+        "3/8192"
+      ]
+    ],
+    "simultaneous_cubic": [
+      [
+        "7/32"
+      ]
+    ],
+    "single_depth_max": [
+      [
+        "3/4096"
+      ]
+    ]
+  },
+  "groups": {
+    "balanced_admission": 18,
+    "balanced_bound": 1,
+    "balanced_curve": 11,
+    "balanced_record": 1,
+    "capacity": 58,
+    "chain_contraction": 22,
+    "chain_fourth": 22,
+    "cross_term": 34,
+    "direct_fourth": 58,
+    "direct_hidden": 58,
+    "direct_leading_gram": 94,
+    "emk_word_returns": 882,
+    "first_row": 34,
+    "growth": 21,
+    "half_all_depths": 61,
+    "initial_gram": 22,
+    "isometry": 14,
+    "lower_fourth": 58,
+    "minimum_probes": 232,
+    "noncommuting": 1,
+    "normalized_symmetry": 22,
+    "ordered_product": 7,
+    "partial_saturation": 1,
+    "rank": 58,
+    "rejected_controls": 13,
+    "saturated_endpoint": 11,
+    "saturation": 1,
+    "scalar_ambiguity": 2,
+    "scalar_interval": 1,
+    "separate_optima": 11,
+    "source": 58,
+    "specialization": 3,
+    "upper_fourth": 58,
+    "worked_horizon": 1
+  },
+  "scope": "Synthetic finite rational examples. All-depth assertions use the written proofs."
+}

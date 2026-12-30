@@ -6,6 +6,8 @@
 
 **How much does a recognition cut need to add?** [Adaptive EMK geometry](calculus/04-emk-connection/ADAPTIVE_EMK_GEOMETRY.md) computes the least number of new directions from the missing responses. [Recognition-dependent tensor calculus](calculus/05-emk-vector-tensor/RECOGNITION_DEPENDENT_TENSORS.md) shows why paired vector and dual readings can leave an entire interval of answers. [Try the rational decoder](calculus/05-emk-vector-tensor/tensor_decoder.py) · [Verify the examples](calculus/05-emk-vector-tensor/verify_adaptive.py).
 
+**When can a cut predict its own next step?** [Autonomous recognition geometry](calculus/04-emk-connection/AUTONOMOUS_RECOGNITION_GEOMETRY.md) recovers all reachable EMK words from the compressed actions and the pairing between their residues. For a positive contraction, it counts the missing readings and proves a sharp trade-off between maximizing one depth and retaining half the attainable squared residue at every depth. [Try the calculator](calculus/04-emk-connection/autonomous_geometry.py) · [Replay the examples](calculus/04-emk-connection/verify_arg.py).
+
 ## The future we are building — trust you can check
 
 **Imagine a world where an AI answer, a payment record, a school certificate or a message arrives with evidence you can verify yourself.** Where communities with intermittent connectivity can still exchange useful information, and scientists can share a result together with the checks needed to reproduce it. This is the human promise of the Recognition Kernel Framework: make trust computable, and let knowledge travel with evidence.
