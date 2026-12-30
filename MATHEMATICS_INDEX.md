@@ -1,5 +1,8 @@
 # Canonical Mathematics Index
 
+**30 December — [PG-RC-1–6: Pāṇinian recognition and mantra operator composition](research/panini_grammar/recognition_upgrade/README.md).** Additive bounded domain adapter: seven supplied semantic-role labels, exact adaptive context recognition (9 readings vs 14 acquire-all, 7 if active context is freely selectable), marked complementary seam return, and source-bound ordered Gāyatrī operator paths. Python 3.12 finite replay: 18 checks. PG1001 and all 3,983 corpus IDs unchanged, with zero word-position credits; broader semantic/source gates remain open.
+
+
 **Foundational topology — [EMK Topology (Cut Topology)](https://github.com/Parveen117/Publications/blob/main/EMK_CUT_TOPOLOGY.md).** Start with [zero as cut](mp_gold/07_zero_as_cut_topology.md), [recognition topology](theorum/recognition_topology/README.md) and the public [RST-1/RST-2 and EMK-TOP-1 certificates](https://github.com/Parveen117/Publications/tree/main/papers/recognition-seam-topology) for cut-stable topology, sheet orientation, seam cohomology, winding and retained memory. Read alongside Morphic Algebra, Morphic Calculus, EMK geometry and UGD; preserve the distinct hypotheses and open boundaries.
 
 **Foundational calculus — [Recognition Residue Calculus (RRC)](RECOGNITION_RESIDUE_CALCULUS.md).** The public terminology distinguishes RRC (parent recognition, residue, compensation and memory logic), Recognition-Seam Calculus (cut and transition calculus), and RNKE (operational evaluator). Start with the exact clock-free transition/composition laws and typed-residue and memory theorems; keep their assumptions and proof boundaries explicit.
