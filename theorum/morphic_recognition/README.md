@@ -1,5 +1,7 @@
 # Morphic Recognition Theorem Spine
 
+**Written extension — [two-sided paired morphisms](../TWO_SIDED_CHANGE_MEMORY.md#1-recognition-and-morphic-calculus-paired-transport-is-compositional).** Exact ordered composition, common/jump cross terms, and MR-02 target-dependent minimal repair; no new certificate or universal path recovery claim.
+
 This folder is the canonical development surface for morphism-first, clock-free recognition theorems derived from the Recognition-Seam / morphic programme.
 
 The order is deliberately theorem-first:

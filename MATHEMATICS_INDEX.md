@@ -1,5 +1,19 @@
 # Canonical Mathematics Index
 
+**[Four mathematical horizons — development 04](calculus/README.md#foundational-development-04--four-actual-mathematical-horizons).** TH cut topology and discrete shadow, CH finite/inner/distributional calculus, GH global metric quotient/completion, HH branch cocycle and helical-memory return; exact source sign audit. Written derivations, no new replay.
+
+**[MH-1–6 — actual infinite mass-to-Hilbert horizon](calculus/00-recognition-residue/MASS_TO_HILBERT_HORIZON.md).** On N07's absolute mass-summable path algebra: faithful bounded map, exact unitized-compact operator closure, strict norm distinction, two-sided native kernel repair and spectral invariance. Written proof; no universal Hilbert claim.
+
+**[Representation Horizon RHT-1–8](calculus/00-recognition-residue/REPRESENTATION_HORIZON.md).** General typed contextual closure and native-to-conventional recovery criteria; actual EMK algebra bridge, topology, differential/holonomy, and Hilbert-completion boundaries. Written proofs, conjecture-independent; no universal physical or mathematical coverage claim.
+
+**[URRC-1–7 — Universal Recognition and Representation Closure](calculus/00-recognition-residue/UNIVERSAL_REPRESENTATION_CLOSURE.md).** Synthesis of T24/T27, MR-01–06 and multi-cut composition: terminal future-response quotient, exact joint target compatibility, linear fibre-product gluing, minimal Smriti, and limit obstruction. Written derivation, no new replay.
+
+**[Calculus development 01](calculus/README.md#development-stage-01--exact-composition-across-the-collection).** MCC-1–5 exact multi-cut composition/recognition defect, all typed calculus adapters, CPI-1–4 causal prime memory separation. Written proofs and controls; no new replay or RH claim.
+
+**[Calculus collection](calculus/README.md).** Unified source, theorem and evidence navigation for all 13 indexed calculus entries: 11 families/subfamilies, RRC parent, one written prime-sector extension. Related geometry and topology are not double-counted.
+
+**Two-sided change extension (29 December) — [ordered transport and cut-cube calculus](theorum/TWO_SIDED_CHANGE_MEMORY.md).** Exact composition in common/jump coordinates, target-specific minimum memory, finite normal-crossing sector inversion, exact actual prime-divisibility signed refinement, and topology/EMK adapters. Written proof; arithmetic-to-radial rigidity remains open.
+
 **Foundational topology — [EMK Topology (Cut Topology)](https://github.com/Parveen117/Publications/blob/main/EMK_CUT_TOPOLOGY.md).** Start with [zero as cut](mp_gold/07_zero_as_cut_topology.md), [recognition topology](theorum/recognition_topology/README.md) and the public [RST-1/RST-2 and EMK-TOP-1 certificates](https://github.com/Parveen117/Publications/tree/main/papers/recognition-seam-topology) for cut-stable topology, sheet orientation, seam cohomology, winding and retained memory. Read alongside Morphic Algebra, Morphic Calculus, EMK geometry and UGD; preserve the distinct hypotheses and open boundaries.
 
 **Foundational calculus — [Recognition Residue Calculus (RRC)](RECOGNITION_RESIDUE_CALCULUS.md).** The public terminology distinguishes RRC (parent recognition, residue, compensation and memory logic), Recognition-Seam Calculus (cut and transition calculus), and RNKE (operational evaluator). Start with the exact clock-free transition/composition laws and typed-residue and memory theorems; keep their assumptions and proof boundaries explicit.

@@ -1,0 +1,708 @@
+{
+  "date": "2026-12-29",
+  "scope": "Public calculus reading collection; draft references explicit",
+  "counts": {
+    "parent": 1,
+    "calculus_families_and_subfamilies": 11,
+    "written_draft_extension": 1,
+    "total_entries": 13
+  },
+  "entries": [
+    {
+      "id": "00",
+      "folder": "00-recognition-residue",
+      "name": "Recognition Residue Calculus (RRC)",
+      "classification": "parent",
+      "sources": [
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "RECOGNITION_RESIDUE_CALCULUS.md",
+          "label": "Controlled parent calculus guide",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "MATHEMATICS_INDEX_2026_09_16.md",
+          "label": "Complete preserved mathematics register",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/24_clock_free_recognition_seam_cut_calculus.md",
+          "label": "Clock-free transition definition",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/morphic_recognition/README.md",
+          "label": "Target-faithful recognition and typed residue",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "522874db2ca99bbf2dedd363582258b1b085fd54",
+          "path": "theorum/TWO_SIDED_CHANGE_MEMORY.md",
+          "label": "Two-sided change extension",
+          "state": "draft PR #11"
+        }
+      ]
+    },
+    {
+      "id": "01",
+      "folder": "01-recognition-seam",
+      "name": "Recognition-Seam / clock-free cut calculus (RSC)",
+      "classification": "foundational calculus",
+      "sources": [
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/24_clock_free_recognition_seam_cut_calculus.md",
+          "label": "T24 clock-free calculus",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/26_rsc_source_mapping.md",
+          "label": "T26 source mapping",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/27_rsc_primitive_to_completion_hierarchy.md",
+          "label": "T27 primitive-to-completion",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/28_recognition_complete_finite_to_infinite_cut_theorem.md",
+          "label": "T28 infinite completion",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/32_cut_covariance_event_realization_theorem.md",
+          "label": "T32 covariance",
+          "state": "main"
+        },
+        {
+          "repo": "recognition-seam-calculus",
+          "revision": "b0fcd907477273c36243a36fcb0f370c73aefc3b",
+          "path": "README.md",
+          "label": "Dedicated seam-calculus executable examples",
+          "state": "main"
+        },
+        {
+          "repo": "recognition-seam-calculus",
+          "revision": "b0fcd907477273c36243a36fcb0f370c73aefc3b",
+          "path": "docs/SIGNED_HISTORY.md",
+          "label": "SH-1 signed reduced-history completion",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "522874db2ca99bbf2dedd363582258b1b085fd54",
+          "path": "theorum/TWO_SIDED_CHANGE_MEMORY.md",
+          "label": "Paired change and composition",
+          "state": "draft PR #11"
+        },
+        {
+          "repo": "recognition-seam-calculus",
+          "revision": "c189ccd438d0b9e7cce7767fe10f37c2e3b9d776",
+          "path": "docs/TWO_SIDED_CHANGE.md",
+          "label": "Dedicated paired-seam transfer",
+          "state": "draft PR #6"
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "folder": "02-morphic",
+      "name": "Morphic Calculus",
+      "classification": "foundational calculus",
+      "sources": [
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/morphic_calculus/README.md",
+          "label": "Canonical calculus archive and status",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/morphic_calculus/main.tex",
+          "label": "Audited Morphic Calculus manuscript",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/morphic_calculus/RNKE_CERTIFICATE.json",
+          "label": "Claim ledger",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/morphic_recognition/README.md",
+          "label": "MR-01–07 theorem spine",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/morphic_geometry/README.md",
+          "label": "Morphic Operator Geometry",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "522874db2ca99bbf2dedd363582258b1b085fd54",
+          "path": "theorum/TWO_SIDED_CHANGE_MEMORY.md",
+          "label": "Ordered common/jump composition and minimum repair",
+          "state": "draft PR #11"
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "folder": "03-singularity",
+      "name": "Singularity / stratified seam calculus",
+      "classification": "foundational calculus",
+      "sources": [
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/singularity_calculus/README.md",
+          "label": "SC-01–18 complete archive",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/singularity_calculus/03_distributional_seam_curvature.md",
+          "label": "SC-03 distributional curvature",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/singularity_calculus/12_normal_crossing_no_spurious_double_delta.md",
+          "label": "SC-12 four-sector identity",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/singularity_calculus/16_general_normal_crossing_jump_complex.md",
+          "label": "SC-16 jump complex",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/singularity_calculus/17_total_stratified_differential.md",
+          "label": "SC-17 stratified differential",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/stratified_recognition/README.md",
+          "label": "Stratified recognition",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "522874db2ca99bbf2dedd363582258b1b085fd54",
+          "path": "theorum/TWO_SIDED_CHANGE_MEMORY.md",
+          "label": "Finite cut-cube inversion",
+          "state": "draft PR #11"
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "folder": "04-emk-connection",
+      "name": "EMK connection and seam-curvature calculus",
+      "classification": "geometry calculus",
+      "sources": [
+        {
+          "repo": "Publications",
+          "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+          "path": "papers/emk-ugd-algebra/CONNECTION_CALCULUS.md",
+          "label": "EMK-C1 native connection calculus",
+          "state": "main"
+        },
+        {
+          "repo": "Publications",
+          "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+          "path": "SEAM_CURVATURE.md",
+          "label": "Controlled seam-curvature terminology",
+          "state": "main"
+        },
+        {
+          "repo": "Publications",
+          "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+          "path": "papers/emk-recognition-geometry/README.md",
+          "label": "EMK-G1 recognition geometry",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/48_emk_algebra_cut_graded_curvature_theorem.md",
+          "label": "T48 cut-graded EMK curvature",
+          "state": "main"
+        },
+        {
+          "repo": "Publications",
+          "revision": "54393ba33e8de6af08a0e32e189bfd9971c39961",
+          "path": "papers/layered-shunya/prime-gamma-flux/TWO_SIDED_CHANGE_AND_PRIME_MEMORY.md",
+          "label": "TCM radial/orientation separation",
+          "state": "draft PR #400"
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "folder": "05-emk-vector-tensor",
+      "name": "Typed EMK vector, covector and tensor calculus",
+      "classification": "geometry calculus",
+      "sources": [
+        {
+          "repo": "Publications",
+          "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+          "path": "papers/emk-typed-vector-factor-calculus/README.md",
+          "label": "Typed vector calculus entry",
+          "state": "main"
+        },
+        {
+          "repo": "Publications",
+          "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+          "path": "papers/emk-typed-vector-factor-calculus/THEOREM.md",
+          "label": "Exact written proofs",
+          "state": "main"
+        },
+        {
+          "repo": "Publications",
+          "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+          "path": "papers/emk-typed-vector-factor-calculus/SOURCE_MAP.md",
+          "label": "Source and claim map",
+          "state": "main"
+        },
+        {
+          "repo": "Publications",
+          "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+          "path": "papers/emk-typed-vector-factor-calculus/CERTIFICATE.json",
+          "label": "Finite certificate",
+          "state": "main"
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "folder": "06-lambda-jet-flow",
+      "name": "Cut-graded Lambda–Jacobian and bilateral jet-flow calculus",
+      "classification": "differential calculus",
+      "sources": [
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/42_cut_graded_lambda_jacobian_tower_theorem.md",
+          "label": "T42 Lambda–Jacobian tower",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/43_bilateral_jet_flow_recognition_capstone_theorem.md",
+          "label": "T43 bilateral jet-flow",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/46_first_visible_jet_seam_quotient_theorem.md",
+          "label": "T46 first-visible seam quotient",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/51_odd_channel_exchange_law_theorem.md",
+          "label": "T51 odd exchange flow",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/57_loop_residue_first_visible_jet_binding_theorem.md",
+          "label": "T57 loop-to-jet binding",
+          "state": "main"
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "folder": "07-madhava-smriti",
+      "name": "Madhava–Smriti corrected-recursion and tail calculus",
+      "classification": "differential subfamily",
+      "sources": [
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/44_madhava_smriti_bilateral_jet_flow_closure_theorem.md",
+          "label": "T44 Madhava–Smriti closure",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/43_bilateral_jet_flow_recognition_capstone_theorem.md",
+          "label": "T43 jet remainder",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/28_recognition_complete_finite_to_infinite_cut_theorem.md",
+          "label": "T28 outward completion",
+          "state": "main"
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "folder": "08-directed-arithmetic",
+      "name": "Directed arithmetic-analytic and proof-bearing numerical calculus",
+      "classification": "validation calculus",
+      "sources": [
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/45_directed_arithmetic_analytic_closure_theorem.md",
+          "label": "T45 directed arithmetic-analytic closure",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/47_source_bound_proof_carrying_numerical_validation_theorem.md",
+          "label": "T47 proof-carrying numerical validation",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/46_first_visible_jet_seam_quotient_theorem.md",
+          "label": "T46 quotient conditions",
+          "state": "main"
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "folder": "09-paninian-rewrite",
+      "name": "Pāṇinian seam / rewrite calculus",
+      "classification": "symbolic calculus",
+      "sources": [
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/58_paninian_seam_calculus_theorem.md",
+          "label": "T58 Pāṇinian seam calculus",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/59_prime_letter_operators_theorem.md",
+          "label": "T59 prime-letter operators",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/60_seam_compensated_confluence_verdict_theorem.md",
+          "label": "T60 compensated confluence",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/61_rewrite_rules_as_cut_module_operators_theorem.md",
+          "label": "T61 cut-module rule operators",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/67_pada_to_line_external_sandhi_theorem.md",
+          "label": "T67 external sandhi",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "MATHEMATICS_INDEX_2026_09_16.md",
+          "label": "Full T58–73 register",
+          "state": "main"
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "folder": "10-thermodynamic-response",
+      "name": "Thermodynamic response and Lambda-geometry calculus",
+      "classification": "domain calculus",
+      "sources": [
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/thermodynamics/README.md",
+          "label": "Thermodynamic response archive",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/thermodynamics/lambda_geometry/README.md",
+          "label": "Lambda geometry archive",
+          "state": "main"
+        },
+        {
+          "repo": "Publications",
+          "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+          "path": "papers/native-thermodynamic-curvature/THEOREM.md",
+          "label": "Native thermodynamic curvature",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/42_cut_graded_lambda_jacobian_tower_theorem.md",
+          "label": "T42 response differentiation",
+          "state": "main"
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "folder": "11-mimamsa-pramana",
+      "name": "Mīmāṃsā–pramāṇa obligation/evidence calculus",
+      "classification": "logic calculus",
+      "sources": [
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/69_mimamsa_obligation_closure_theorem.md",
+          "label": "T69 obligation closure",
+          "state": "main"
+        },
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+          "path": "theorum/70_angatva_pramana_ladder_theorem.md",
+          "label": "T70 pramāṇa ladder",
+          "state": "main"
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "folder": "12-prime-change",
+      "name": "Actual prime-change / signed sector calculus (TCM extension)",
+      "classification": "written draft extension",
+      "sources": [
+        {
+          "repo": "Recognition-Kernel-Framework",
+          "revision": "522874db2ca99bbf2dedd363582258b1b085fd54",
+          "path": "theorum/TWO_SIDED_CHANGE_MEMORY.md",
+          "label": "Two-sided change theorem extension",
+          "state": "draft PR #11"
+        },
+        {
+          "repo": "Publications",
+          "revision": "54393ba33e8de6af08a0e32e189bfd9971c39961",
+          "path": "papers/layered-shunya/prime-gamma-flux/TWO_SIDED_CHANGE_AND_PRIME_MEMORY.md",
+          "label": "TCM 1–6 prime transport proofs",
+          "state": "draft PR #400"
+        },
+        {
+          "repo": "recognition-seam-calculus",
+          "revision": "c189ccd438d0b9e7cce7767fe10f37c2e3b9d776",
+          "path": "docs/TWO_SIDED_CHANGE.md",
+          "label": "Dedicated seam calculus transfer",
+          "state": "draft PR #6"
+        },
+        {
+          "repo": "Publications",
+          "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+          "path": "papers/layered-shunya/prime-gamma-flux/RELATIVE_SHUNYA_PRIME_TRANSPORT.md",
+          "label": "RPT actual source and comparison carrier",
+          "state": "main"
+        },
+        {
+          "repo": "Publications",
+          "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+          "path": "papers/lambda-tower-necessity/THEOREM.md",
+          "label": "LTN source criterion",
+          "state": "main"
+        }
+      ]
+    }
+  ],
+  "related_geometry_topology": [
+    {
+      "repo": "Recognition-Kernel-Framework",
+      "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+      "path": "theorum/recognition_topology/README.md",
+      "label": "Recognition topology RT-01–04",
+      "state": "main"
+    },
+    {
+      "repo": "Recognition-Kernel-Framework",
+      "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+      "path": "theorum/morphic_geometry/README.md",
+      "label": "Morphic operator geometry",
+      "state": "main"
+    },
+    {
+      "repo": "Recognition-Kernel-Framework",
+      "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+      "path": "theorum/morphic_algebra/README.md",
+      "label": "Morphic algebra",
+      "state": "main"
+    },
+    {
+      "repo": "Recognition-Kernel-Framework",
+      "revision": "2d93a432fa170a5c3d7d4db54ce8b7355c10ccec",
+      "path": "theorum/stratified_recognition/README.md",
+      "label": "Stratified recognition",
+      "state": "main"
+    },
+    {
+      "repo": "Publications",
+      "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+      "path": "EMK_CUT_TOPOLOGY.md",
+      "label": "EMK cut topology",
+      "state": "main"
+    },
+    {
+      "repo": "Publications",
+      "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+      "path": "SEAM_CURVATURE.md",
+      "label": "EMK seam curvature",
+      "state": "main"
+    },
+    {
+      "repo": "Publications",
+      "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+      "path": "papers/emk-recognition-geometry/README.md",
+      "label": "EMK recognition geometry",
+      "state": "main"
+    },
+    {
+      "repo": "Publications",
+      "revision": "ec6d4a7eb782cde83b89878ccd877118d9ec40d7",
+      "path": "papers/recognition-seam-topology/README.md",
+      "label": "Recognition seam topology",
+      "state": "main"
+    }
+  ],
+  "access_controlled_historical_register": "https://github.com/Parveen117/Vedic/blob/0c347b895e67206e09ef0d0c76d4bc18fb44b527/CALCULUS_SOURCE_REGISTER.md",
+  "development_01": {
+    "status": "exact written proofs; no new certificate",
+    "core": "calculus/00-recognition-residue/MULTICUT_COMPOSITION.md",
+    "paths": [
+      "calculus/00-recognition-residue/MULTICUT_COMPOSITION.md",
+      "calculus/01-recognition-seam/DEVELOPMENT_01.md",
+      "calculus/02-morphic/DEVELOPMENT_01.md",
+      "calculus/03-singularity/DEVELOPMENT_01.md",
+      "calculus/04-emk-connection/DEVELOPMENT_01.md",
+      "calculus/05-emk-vector-tensor/DEVELOPMENT_01.md",
+      "calculus/06-lambda-jet-flow/DEVELOPMENT_01.md",
+      "calculus/07-madhava-smriti/DEVELOPMENT_01.md",
+      "calculus/08-directed-arithmetic/DEVELOPMENT_01.md",
+      "calculus/09-paninian-rewrite/DEVELOPMENT_01.md",
+      "calculus/10-thermodynamic-response/DEVELOPMENT_01.md",
+      "calculus/11-mimamsa-pramana/DEVELOPMENT_01.md",
+      "calculus/12-prime-change/CAUSAL_INNOVATION.md",
+      "calculus/geometry-topology/DEVELOPMENT_01.md"
+    ]
+  },
+  "development_02": {
+    "status": "exact written theorem and counterexamples, no new certificate",
+    "core": "calculus/00-recognition-residue/UNIVERSAL_REPRESENTATION_CLOSURE.md",
+    "inputs": [
+      "T24",
+      "T27",
+      "T28 (conditional completion only)",
+      "MR-01",
+      "MR-02",
+      "MR-04",
+      "MR-05",
+      "MR-06",
+      "MCC"
+    ]
+  },
+  "development_03": {
+    "core": "calculus/00-recognition-residue/REPRESENTATION_HORIZON.md",
+    "status": "exact written proof and source examples; no new replay",
+    "scope": "Typed operation closure and native-to-conventional structure-preservation criteria independent of individual conjectures",
+    "inputs": [
+      "URRC",
+      "MCC",
+      "T24",
+      "T27",
+      "MR-01/02/05/06",
+      "N01–N11",
+      "T48",
+      "REP-0",
+      "EMK-G1–G3",
+      "NT-4"
+    ],
+    "actual_infinite_bridge": {
+      "path": "calculus/00-recognition-residue/MASS_TO_HILBERT_HORIZON.md",
+      "status": "exact written proof on N07–N08 inherited mass algebra",
+      "results": [
+        "faithful algebra/dagger representation",
+        "operator-norm compact unitization",
+        "strict image and norm gap",
+        "two-sided sandwich bound",
+        "inverse-closedness",
+        "full spectral correspondence"
+      ]
+    }
+  },
+  "development_04": {
+    "status": "exact written proofs, source audit, no new replay",
+    "paths": [
+      "calculus/geometry-topology/TOPOLOGY_HORIZON.md",
+      "calculus/01-recognition-seam/CALCULUS_HORIZON.md",
+      "calculus/geometry-topology/GEOMETRY_HORIZON.md",
+      "calculus/geometry-topology/HOLONOMY_HORIZON.md"
+    ],
+    "inputs": [
+      "RST-1",
+      "EMK-G1/G2/G3",
+      "T24",
+      "T48/T55",
+      "EMK-C1",
+      "SC-03",
+      "RT-02/03",
+      "MR-03",
+      "RHT"
+    ],
+    "audit": "G3 actual T1 inverse deck vs T2 positive fibre shift; historical certificates not modified"
+  }
+}

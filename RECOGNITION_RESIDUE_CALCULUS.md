@@ -1,5 +1,7 @@
 # Recognition Residue Calculus — foundational reading route
 
+**[Two-sided change extension](theorum/TWO_SIDED_CHANGE_MEMORY.md).** The paired morphism composes with both common memory and signed residue, and a returned difference need not erase the path. Includes four-sector and k-cut cube calculus.
+
 **22 December 2026 · public-source guide, not a new theorem or manuscript release.**
 
 The [controlled terminology](TERMINOLOGY_AND_FILING_ALIGNMENT.md) distinguishes three complementary layers:

@@ -1,5 +1,7 @@
 # Singularity Calculus
 
+**Written extension — [two-sided traces and finite cut-cube inversion](../TWO_SIDED_CHANGE_MEMORY.md#2-singularity-calculus-four-sectors-as-a-lossless-cut-cube).** SC-12 mixed jump equals four times the signed interaction coefficient; all jumps vanish independently of the common trace. No new delta source or new certificate is asserted.
+
 This folder contains the audited and theorem-grade Singularity Calculus layer of
 the Recognition Kernel Framework.
 

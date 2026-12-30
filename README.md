@@ -1,5 +1,19 @@
 # Recognition Kernel Framework
 
+**[Four native-to-conventional mathematical horizons](calculus/README.md#foundational-development-04--four-actual-mathematical-horizons).** Exact topology, calculus, geometric length and holonomy correspondences on inherited carriers; source-grounded helical deck sign correction. Written proofs; no new certificate.
+
+**[Actual infinite-dimensional representation bridge (MH-1–6)](calculus/00-recognition-residue/MASS_TO_HILBERT_HORIZON.md).** The N07 native operator algebra embeds faithfully into conventional Hilbert operators; its norm closure is the unitized compact ideal, and inverse-closedness proves exact spectral correspondence despite different completions. Scoped written theorem.
+
+**[Representation Horizon — native mathematics to conventional representation](calculus/00-recognition-residue/REPRESENTATION_HORIZON.md).** Exact structural correspondence principle with contextual congruence, generator/term tests, faithful quotient versus isomorphism, EMK algebra example and rigorous topology/analysis boundaries. A written foundational development, not a blanket proof of every conventional structure.
+
+**[Universal Recognition and Representation Closure (URRC-1–7)](calculus/00-recognition-residue/UNIVERSAL_REPRESENTATION_CLOSURE.md).** Written general universal property of canonical future-response recognition, unique source-compatible representation, joint gluing and minimum Smriti; explicit finite/infinite boundaries. A theorem of declared representation closure, not unrestricted universality or a proof of RH.
+
+**[Calculus development 01](calculus/README.md#development-stage-01--exact-composition-across-the-collection).** New multi-cut compositional identities and 13 typed calculus development routes, actual prime causal innovation and separate topology/geometry controls. Written proofs, not new executable certificates or an RH proof.
+
+**[All calculus families — central collection](calculus/README.md).** Eleven calculus families/subfamilies, the Recognition Residue Calculus parent language and the latest written prime-sector extension; exact source maps, with EMK geometry and topology separately indexed.
+
+**[29 December — two-sided Recognition Residue Calculus](theorum/TWO_SIDED_CHANGE_MEMORY.md).** Ordered change composition, minimal common-channel repair, finite cut-cube sector mixing and EMK/topology adapters. Exact written development, not a new certificate or RH proof.
+
 **One framework, two foundational principles: Zero as Cut · Observer in the Equation.**
 
 **One framework; conventional theories as special cases.** The Recognition Kernel Framework organizes mathematics, classical and quantum physics, computation and other theories as special-case representations of a shared relational architecture, using cuts, recognition, and retained relations. Its mathematical correspondences are established through explicit derivations, observation maps, restrictions and limits. Completeness is constructive and open-ended: new representations and discoveries extend the same architecture.

@@ -1,0 +1,7 @@
+# Development 01 — target-faithful evidence across actual contexts
+
+29 December 2026 (IST) · Exact written development. [Collection](../README.md) · [Core multi-cut law](../00-recognition-residue/MULTICUT_COMPOSITION.md). Prior sources and their claim boundaries are retained; no new certificate replay or physical validation.
+
+In T69/T70's finite admitted contexts, encode the full typed resolver output (obligation, prohibition, lawful option set, unresolved witness, and target-relevant authority/exception record) as a distinct formal basis label. Let E be a declared finite positive-weight readout over actual contexts. The set of outputs occurring is exactly the support of the mean label vector: each attained label has coefficient equal to its positive total weight. Therefore a single-output target can be admitted across the fibre iff that support is a singleton, and it must be the corresponding typed label. If the target is a family of lawful options, the option-set label is not a contradiction or an autonomous choice. An additional selector would need its own lawful evidence.
+
+This is a precise finite evidence-mixing criterion, not a replacement for the existing priority or delay resolver. If contexts disagree, a single aggregate score can be blind; retain the outcome/context relation, and use MR-02 only for a declared linear target. No universal theorem about interpretation follows from a finite encoding.
