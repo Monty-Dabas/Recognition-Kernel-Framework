@@ -1,0 +1,226 @@
+{
+  "evidence": "exact synthetic passive model",
+  "fine_margin_bounded_noise": {
+    "cases": 19521,
+    "joint_exact_ties_rectangular": 18225,
+    "joint_strictly_better_than_legacy": 2754,
+    "matched_conventional_convex_cases": 19521,
+    "methods": {
+      "joint": {
+        "budgeted_useful_fraction": {
+          "decimal": 0.4585936157,
+          "exact": "8002/17449"
+        },
+        "maximum_regret": {
+          "decimal": 0.046875,
+          "exact": "3/64"
+        },
+        "mean_pilots": {
+          "decimal": 1.867219917,
+          "exact": "450/241"
+        },
+        "mean_received_fraction": {
+          "decimal": 0.5188018672,
+          "exact": "4001/7712"
+        },
+        "oracle_ties": 15390,
+        "worse_than_fixed": 0
+      },
+      "legacy": {
+        "budgeted_useful_fraction": {
+          "decimal": 0.4522572913,
+          "exact": "1132/2503"
+        },
+        "maximum_regret": {
+          "decimal": 0.0625,
+          "exact": "1/16"
+        },
+        "mean_pilots": {
+          "decimal": 1.9336099585,
+          "exact": "466/241"
+        },
+        "mean_received_fraction": {
+          "decimal": 0.5137448133,
+          "exact": "1981/3856"
+        },
+        "oracle_ties": 12960,
+        "worse_than_fixed": 0
+      },
+      "rectangular": {
+        "budgeted_useful_fraction": {
+          "decimal": 0.4567090919,
+          "exact": "8002/17521"
+        },
+        "maximum_regret": {
+          "decimal": 0.046875,
+          "exact": "3/64"
+        },
+        "mean_pilots": {
+          "decimal": 1.9336099585,
+          "exact": "466/241"
+        },
+        "mean_received_fraction": {
+          "decimal": 0.5188018672,
+          "exact": "4001/7712"
+        },
+        "oracle_ties": 15390,
+        "worse_than_fixed": 0
+      }
+    },
+    "pilot_counts": [
+      1296,
+      0,
+      18225
+    ]
+  },
+  "fine_margin_channels": 241,
+  "frozen_adaptive_sha256": "8ff16a7a91d1b8a93b2e6eeb2debf5380ee2463f38a6ad05929086b956e119a5",
+  "frozen_bounded_noise": {
+    "cases": 35073,
+    "joint_exact_ties_rectangular": 35073,
+    "joint_strictly_better_than_legacy": 486,
+    "matched_conventional_convex_cases": 35073,
+    "methods": {
+      "joint": {
+        "budgeted_useful_fraction": {
+          "decimal": 0.5634123943,
+          "exact": "17792/31579"
+        },
+        "maximum_regret": {
+          "decimal": 0.0,
+          "exact": "0"
+        },
+        "mean_pilots": {
+          "decimal": 1.9846035412,
+          "exact": "2578/1299"
+        },
+        "mean_received_fraction": {
+          "decimal": 0.6420323326,
+          "exact": "278/433"
+        },
+        "oracle_ties": 35073,
+        "worse_than_fixed": 0
+      },
+      "legacy": {
+        "budgeted_useful_fraction": {
+          "decimal": 0.5626523956,
+          "exact": "17768/31579"
+        },
+        "maximum_regret": {
+          "decimal": 0.0625,
+          "exact": "1/16"
+        },
+        "mean_pilots": {
+          "decimal": 1.9846035412,
+          "exact": "2578/1299"
+        },
+        "mean_received_fraction": {
+          "decimal": 0.6411662818,
+          "exact": "2221/3464"
+        },
+        "oracle_ties": 34587,
+        "worse_than_fixed": 0
+      },
+      "rectangular": {
+        "budgeted_useful_fraction": {
+          "decimal": 0.5634123943,
+          "exact": "17792/31579"
+        },
+        "maximum_regret": {
+          "decimal": 0.0,
+          "exact": "0"
+        },
+        "mean_pilots": {
+          "decimal": 1.9846035412,
+          "exact": "2578/1299"
+        },
+        "mean_received_fraction": {
+          "decimal": 0.6420323326,
+          "exact": "278/433"
+        },
+        "oracle_ties": 35073,
+        "worse_than_fixed": 0
+      }
+    },
+    "pilot_counts": [
+      0,
+      540,
+      34533
+    ]
+  },
+  "frozen_certificate_sha256": "6a87d7b1d8a99c886fe1f53dfab4dee15faaacc8628a30051613cb963253e256",
+  "frozen_noiseless": {
+    "cases": 433,
+    "joint_exact_ties_rectangular": 433,
+    "joint_strictly_better_than_legacy": 0,
+    "matched_conventional_convex_cases": 433,
+    "methods": {
+      "joint": {
+        "budgeted_useful_fraction": {
+          "decimal": 0.5644849139,
+          "exact": "17792/31519"
+        },
+        "maximum_regret": {
+          "decimal": 0.0,
+          "exact": "0"
+        },
+        "mean_pilots": {
+          "decimal": 1.9538106236,
+          "exact": "846/433"
+        },
+        "mean_received_fraction": {
+          "decimal": 0.6420323326,
+          "exact": "278/433"
+        },
+        "oracle_ties": 433,
+        "worse_than_fixed": 0
+      },
+      "legacy": {
+        "budgeted_useful_fraction": {
+          "decimal": 0.5644849139,
+          "exact": "17792/31519"
+        },
+        "maximum_regret": {
+          "decimal": 0.0,
+          "exact": "0"
+        },
+        "mean_pilots": {
+          "decimal": 1.9538106236,
+          "exact": "846/433"
+        },
+        "mean_received_fraction": {
+          "decimal": 0.6420323326,
+          "exact": "278/433"
+        },
+        "oracle_ties": 433,
+        "worse_than_fixed": 0
+      },
+      "rectangular": {
+        "budgeted_useful_fraction": {
+          "decimal": 0.5644849139,
+          "exact": "17792/31519"
+        },
+        "maximum_regret": {
+          "decimal": 0.0,
+          "exact": "0"
+        },
+        "mean_pilots": {
+          "decimal": 1.9538106236,
+          "exact": "846/433"
+        },
+        "mean_received_fraction": {
+          "decimal": 0.6420323326,
+          "exact": "278/433"
+        },
+        "oracle_ties": 433,
+        "worse_than_fixed": 0
+      }
+    },
+    "pilot_counts": [
+      0,
+      20,
+      413
+    ]
+  },
+  "schema": "WPT-joint-2026-12-30/1"
+}
