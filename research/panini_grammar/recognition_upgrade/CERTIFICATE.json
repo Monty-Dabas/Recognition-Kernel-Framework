@@ -1,0 +1,1203 @@
+{
+  "adaptive": {
+    "both_contexts_baseline": 14,
+    "extra": 2,
+    "initial": 7,
+    "total": 9
+  },
+  "checks": {
+    "adaptive_probe_resolves_every_admitted_role": true,
+    "all_trace_payloads_have_unit_zero_reading": true,
+    "case_only_wrongly_identifies_roles_control": true,
+    "complementary_residue_nonzero": true,
+    "five_derived_and_five_supplied_preserved": true,
+    "gayatri_cases_match_frozen_oracle": true,
+    "guard_erasure_exposes_wrong_case": true,
+    "implicit_agent_retained_no_pada": true,
+    "impossible_joint_reading_refused": true,
+    "ledger_replay": true,
+    "minimum_one_extra_binary_label_for_collision": true,
+    "ordered_composition_for_every_split": true,
+    "passive_case_collision_abstains": true,
+    "rehash_mutation_rejected": true,
+    "seam_correction_exact": true,
+    "seven_roles_distinguished_by_joint_context": true,
+    "two_mantra_lines_recognized": true,
+    "word_order_not_erased": true
+  },
+  "frozen_credit": {
+    "PG": 0,
+    "sutras": 0,
+    "word_positions": 0
+  },
+  "mantra": [
+    {
+      "head": "1cd12ade63f054575d1440af64153e70ef129bf484a01f34b2edd617448135dd",
+      "header": {
+        "initial": [
+          [
+            "t",
+            "a",
+            "t"
+          ],
+          [
+            "s",
+            "a",
+            "v",
+            "i",
+            "t",
+            "u",
+            "r"
+          ],
+          [
+            "v",
+            "a",
+            "r",
+            "e",
+            "N",
+            "y",
+            "a",
+            "m"
+          ],
+          [
+            "bh",
+            "a",
+            "r",
+            "g",
+            "a",
+            "s"
+          ],
+          [
+            "d",
+            "e",
+            "v",
+            "a",
+            "s",
+            "y",
+            "a"
+          ],
+          [
+            "dh",
+            "I",
+            "m",
+            "a",
+            "h",
+            "i"
+          ]
+        ],
+        "line": "line1",
+        "output": "tat savitur vareNyaM bhargo devasya dhImahi",
+        "padas": [
+          "tat",
+          "savitur",
+          "vareNyam",
+          "bhargas",
+          "devasya",
+          "dhImahi"
+        ],
+        "provenance": [
+          "DERIVED theorum/65",
+          "DERIVED theorum/65 (before 8.3.15)",
+          "DERIVED theorum/65",
+          "DERIVED theorum/65 (before 8.2.66)",
+          "DERIVED theorum/65",
+          "GIVEN: chandasi bahulam (theorum/66)"
+        ],
+        "source": "dbf58ed0b798a1939c909122d320d4352d7b0172"
+      },
+      "rows": [
+        {
+          "event": {
+            "after": [
+              [
+                "t",
+                "a",
+                "t"
+              ],
+              [
+                "s",
+                "a",
+                "v",
+                "i",
+                "t",
+                "u",
+                "r"
+              ],
+              [
+                "v",
+                "a",
+                "r",
+                "e",
+                "N",
+                "y",
+                "a",
+                "m"
+              ],
+              [
+                "bh",
+                "a",
+                "r",
+                "g",
+                "a",
+                "ru"
+              ],
+              [
+                "d",
+                "e",
+                "v",
+                "a",
+                "s",
+                "y",
+                "a"
+              ],
+              [
+                "dh",
+                "I",
+                "m",
+                "a",
+                "h",
+                "i"
+              ]
+            ],
+            "before": [
+              [
+                "t",
+                "a",
+                "t"
+              ],
+              [
+                "s",
+                "a",
+                "v",
+                "i",
+                "t",
+                "u",
+                "r"
+              ],
+              [
+                "v",
+                "a",
+                "r",
+                "e",
+                "N",
+                "y",
+                "a",
+                "m"
+              ],
+              [
+                "bh",
+                "a",
+                "r",
+                "g",
+                "a",
+                "s"
+              ],
+              [
+                "d",
+                "e",
+                "v",
+                "a",
+                "s",
+                "y",
+                "a"
+              ],
+              [
+                "dh",
+                "I",
+                "m",
+                "a",
+                "h",
+                "i"
+              ]
+            ],
+            "rule": "8.2.66"
+          },
+          "hash": "264ee8b985ca509f91d7472a2c66d01bd75bbf19b677ba0e73848581d76b8f27",
+          "previous": "85bedaff9d06d5bae9e66713237054af82f8c3fbc6f9028aa3bcbcb08d301e28"
+        },
+        {
+          "event": {
+            "after": [
+              [
+                "t",
+                "a",
+                "t"
+              ],
+              [
+                "s",
+                "a",
+                "v",
+                "i",
+                "t",
+                "u",
+                "r"
+              ],
+              [
+                "v",
+                "a",
+                "r",
+                "e",
+                "N",
+                "y",
+                "a",
+                "m"
+              ],
+              [
+                "bh",
+                "a",
+                "r",
+                "g",
+                "a",
+                "u"
+              ],
+              [
+                "d",
+                "e",
+                "v",
+                "a",
+                "s",
+                "y",
+                "a"
+              ],
+              [
+                "dh",
+                "I",
+                "m",
+                "a",
+                "h",
+                "i"
+              ]
+            ],
+            "before": [
+              [
+                "t",
+                "a",
+                "t"
+              ],
+              [
+                "s",
+                "a",
+                "v",
+                "i",
+                "t",
+                "u",
+                "r"
+              ],
+              [
+                "v",
+                "a",
+                "r",
+                "e",
+                "N",
+                "y",
+                "a",
+                "m"
+              ],
+              [
+                "bh",
+                "a",
+                "r",
+                "g",
+                "a",
+                "ru"
+              ],
+              [
+                "d",
+                "e",
+                "v",
+                "a",
+                "s",
+                "y",
+                "a"
+              ],
+              [
+                "dh",
+                "I",
+                "m",
+                "a",
+                "h",
+                "i"
+              ]
+            ],
+            "rule": "6.1.114"
+          },
+          "hash": "976f38a6d198fdece549b74f0cde51f633e9179793cfde3f545c9e33c8dceaaa",
+          "previous": "264ee8b985ca509f91d7472a2c66d01bd75bbf19b677ba0e73848581d76b8f27"
+        },
+        {
+          "event": {
+            "after": [
+              [
+                "t",
+                "a",
+                "t"
+              ],
+              [
+                "s",
+                "a",
+                "v",
+                "i",
+                "t",
+                "u",
+                "r"
+              ],
+              [
+                "v",
+                "a",
+                "r",
+                "e",
+                "N",
+                "y",
+                "a",
+                "m"
+              ],
+              [
+                "bh",
+                "a",
+                "r",
+                "g",
+                "o"
+              ],
+              [
+                "d",
+                "e",
+                "v",
+                "a",
+                "s",
+                "y",
+                "a"
+              ],
+              [
+                "dh",
+                "I",
+                "m",
+                "a",
+                "h",
+                "i"
+              ]
+            ],
+            "before": [
+              [
+                "t",
+                "a",
+                "t"
+              ],
+              [
+                "s",
+                "a",
+                "v",
+                "i",
+                "t",
+                "u",
+                "r"
+              ],
+              [
+                "v",
+                "a",
+                "r",
+                "e",
+                "N",
+                "y",
+                "a",
+                "m"
+              ],
+              [
+                "bh",
+                "a",
+                "r",
+                "g",
+                "a",
+                "u"
+              ],
+              [
+                "d",
+                "e",
+                "v",
+                "a",
+                "s",
+                "y",
+                "a"
+              ],
+              [
+                "dh",
+                "I",
+                "m",
+                "a",
+                "h",
+                "i"
+              ]
+            ],
+            "rule": "6.1.87"
+          },
+          "hash": "68f831bdbfee209feb0a1025da88b611a99c4d752157f10c1f6b8bce40026de3",
+          "previous": "976f38a6d198fdece549b74f0cde51f633e9179793cfde3f545c9e33c8dceaaa"
+        },
+        {
+          "event": {
+            "after": [
+              [
+                "t",
+                "a",
+                "t"
+              ],
+              [
+                "s",
+                "a",
+                "v",
+                "i",
+                "t",
+                "u",
+                "r"
+              ],
+              [
+                "v",
+                "a",
+                "r",
+                "e",
+                "N",
+                "y",
+                "a",
+                "M"
+              ],
+              [
+                "bh",
+                "a",
+                "r",
+                "g",
+                "o"
+              ],
+              [
+                "d",
+                "e",
+                "v",
+                "a",
+                "s",
+                "y",
+                "a"
+              ],
+              [
+                "dh",
+                "I",
+                "m",
+                "a",
+                "h",
+                "i"
+              ]
+            ],
+            "before": [
+              [
+                "t",
+                "a",
+                "t"
+              ],
+              [
+                "s",
+                "a",
+                "v",
+                "i",
+                "t",
+                "u",
+                "r"
+              ],
+              [
+                "v",
+                "a",
+                "r",
+                "e",
+                "N",
+                "y",
+                "a",
+                "m"
+              ],
+              [
+                "bh",
+                "a",
+                "r",
+                "g",
+                "o"
+              ],
+              [
+                "d",
+                "e",
+                "v",
+                "a",
+                "s",
+                "y",
+                "a"
+              ],
+              [
+                "dh",
+                "I",
+                "m",
+                "a",
+                "h",
+                "i"
+              ]
+            ],
+            "rule": "8.3.23"
+          },
+          "hash": "1cd12ade63f054575d1440af64153e70ef129bf484a01f34b2edd617448135dd",
+          "previous": "68f831bdbfee209feb0a1025da88b611a99c4d752157f10c1f6b8bce40026de3"
+        }
+      ]
+    },
+    {
+      "head": "83c5f94820b9c4580ca62957b09eefb8220891a1c84d447fb69a5baf85b4acd8",
+      "header": {
+        "initial": [
+          [
+            "dh",
+            "i",
+            "y",
+            "a",
+            "s"
+          ],
+          [
+            "y",
+            "a",
+            "s"
+          ],
+          [
+            "n",
+            "a",
+            "s"
+          ],
+          [
+            "p",
+            "r",
+            "a",
+            "c",
+            "o",
+            "d",
+            "a",
+            "y",
+            "A",
+            "t"
+          ]
+        ],
+        "line": "line2",
+        "output": "dhiyo yo naH pracodayAt",
+        "padas": [
+          "dhiyas",
+          "yas",
+          "nas",
+          "pracodayAt"
+        ],
+        "provenance": [
+          "GIVEN: ī-stem + śas, 6.4.77 iyaṅ not modelled",
+          "GIVEN: sarvanāma yad + su (7.2.102/7.2.106) masc not modelled",
+          "GIVEN: asmad + śas → nas (8.1.21) not modelled",
+          "GIVEN: ṇic + loṭ/liṅ (āśīrliṅ pracodayāt) not modelled"
+        ],
+        "source": "dbf58ed0b798a1939c909122d320d4352d7b0172"
+      },
+      "rows": [
+        {
+          "event": {
+            "after": [
+              [
+                "dh",
+                "i",
+                "y",
+                "a",
+                "ru"
+              ],
+              [
+                "y",
+                "a",
+                "s"
+              ],
+              [
+                "n",
+                "a",
+                "s"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "before": [
+              [
+                "dh",
+                "i",
+                "y",
+                "a",
+                "s"
+              ],
+              [
+                "y",
+                "a",
+                "s"
+              ],
+              [
+                "n",
+                "a",
+                "s"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "rule": "8.2.66"
+          },
+          "hash": "4617cf1dd738153118dfa6dca57bc8c74bf3a89b1b0e33aa7e305f892e9333f8",
+          "previous": "eb0528360993a2ca8b970213a1fc47feb3003ecd81a9a70d45c467d0b967acff"
+        },
+        {
+          "event": {
+            "after": [
+              [
+                "dh",
+                "i",
+                "y",
+                "a",
+                "u"
+              ],
+              [
+                "y",
+                "a",
+                "s"
+              ],
+              [
+                "n",
+                "a",
+                "s"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "before": [
+              [
+                "dh",
+                "i",
+                "y",
+                "a",
+                "ru"
+              ],
+              [
+                "y",
+                "a",
+                "s"
+              ],
+              [
+                "n",
+                "a",
+                "s"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "rule": "6.1.114"
+          },
+          "hash": "c8133e7ed060360c57bfd2d2514fa6548aa3efc77442641b9e5c1105e794f343",
+          "previous": "4617cf1dd738153118dfa6dca57bc8c74bf3a89b1b0e33aa7e305f892e9333f8"
+        },
+        {
+          "event": {
+            "after": [
+              [
+                "dh",
+                "i",
+                "y",
+                "o"
+              ],
+              [
+                "y",
+                "a",
+                "s"
+              ],
+              [
+                "n",
+                "a",
+                "s"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "before": [
+              [
+                "dh",
+                "i",
+                "y",
+                "a",
+                "u"
+              ],
+              [
+                "y",
+                "a",
+                "s"
+              ],
+              [
+                "n",
+                "a",
+                "s"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "rule": "6.1.87"
+          },
+          "hash": "6d709ee549031c55ec7a470a16c776034e0f85a26211bec413db4bc91fa1de2b",
+          "previous": "c8133e7ed060360c57bfd2d2514fa6548aa3efc77442641b9e5c1105e794f343"
+        },
+        {
+          "event": {
+            "after": [
+              [
+                "dh",
+                "i",
+                "y",
+                "o"
+              ],
+              [
+                "y",
+                "a",
+                "ru"
+              ],
+              [
+                "n",
+                "a",
+                "s"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "before": [
+              [
+                "dh",
+                "i",
+                "y",
+                "o"
+              ],
+              [
+                "y",
+                "a",
+                "s"
+              ],
+              [
+                "n",
+                "a",
+                "s"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "rule": "8.2.66"
+          },
+          "hash": "a62cc2efceb70ed7a5316373494cd336b12a04342452b87b51a6f6a4c2198427",
+          "previous": "6d709ee549031c55ec7a470a16c776034e0f85a26211bec413db4bc91fa1de2b"
+        },
+        {
+          "event": {
+            "after": [
+              [
+                "dh",
+                "i",
+                "y",
+                "o"
+              ],
+              [
+                "y",
+                "a",
+                "u"
+              ],
+              [
+                "n",
+                "a",
+                "s"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "before": [
+              [
+                "dh",
+                "i",
+                "y",
+                "o"
+              ],
+              [
+                "y",
+                "a",
+                "ru"
+              ],
+              [
+                "n",
+                "a",
+                "s"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "rule": "6.1.114"
+          },
+          "hash": "f2789ba95c705f09d42d6e07f09b34657c5bfa2941f5f5b6c6f822c96ef0fceb",
+          "previous": "a62cc2efceb70ed7a5316373494cd336b12a04342452b87b51a6f6a4c2198427"
+        },
+        {
+          "event": {
+            "after": [
+              [
+                "dh",
+                "i",
+                "y",
+                "o"
+              ],
+              [
+                "y",
+                "o"
+              ],
+              [
+                "n",
+                "a",
+                "s"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "before": [
+              [
+                "dh",
+                "i",
+                "y",
+                "o"
+              ],
+              [
+                "y",
+                "a",
+                "u"
+              ],
+              [
+                "n",
+                "a",
+                "s"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "rule": "6.1.87"
+          },
+          "hash": "e2934b073247ef8b9f6f63749b39cfd69ca5ce4e0fbeccb52eb48ff4e77e108f",
+          "previous": "f2789ba95c705f09d42d6e07f09b34657c5bfa2941f5f5b6c6f822c96ef0fceb"
+        },
+        {
+          "event": {
+            "after": [
+              [
+                "dh",
+                "i",
+                "y",
+                "o"
+              ],
+              [
+                "y",
+                "o"
+              ],
+              [
+                "n",
+                "a",
+                "ru"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "before": [
+              [
+                "dh",
+                "i",
+                "y",
+                "o"
+              ],
+              [
+                "y",
+                "o"
+              ],
+              [
+                "n",
+                "a",
+                "s"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "rule": "8.2.66"
+          },
+          "hash": "cc49a37fe40680072b285329b5f86c19e92355b8486573baa19de12b2ffaa4e8",
+          "previous": "e2934b073247ef8b9f6f63749b39cfd69ca5ce4e0fbeccb52eb48ff4e77e108f"
+        },
+        {
+          "event": {
+            "after": [
+              [
+                "dh",
+                "i",
+                "y",
+                "o"
+              ],
+              [
+                "y",
+                "o"
+              ],
+              [
+                "n",
+                "a",
+                "H"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "before": [
+              [
+                "dh",
+                "i",
+                "y",
+                "o"
+              ],
+              [
+                "y",
+                "o"
+              ],
+              [
+                "n",
+                "a",
+                "ru"
+              ],
+              [
+                "p",
+                "r",
+                "a",
+                "c",
+                "o",
+                "d",
+                "a",
+                "y",
+                "A",
+                "t"
+              ]
+            ],
+            "rule": "8.3.15"
+          },
+          "hash": "83c5f94820b9c4580ca62957b09eefb8220891a1c84d447fb69a5baf85b4acd8",
+          "previous": "cc49a37fe40680072b285329b5f86c19e92355b8486573baa19de12b2ffaa4e8"
+        }
+      ]
+    }
+  ],
+  "open_gates": [
+    "general lexical meaning",
+    "Vedic accent",
+    "five supplied padas",
+    "source transmission S1-S7",
+    "independent linguistic review",
+    "whole grammar closure"
+  ],
+  "passive_case_3": {
+    "candidates": [
+      "agent",
+      "instrument"
+    ],
+    "probes": [
+      "kartari"
+    ],
+    "status": "REQUEST_EVIDENCE"
+  },
+  "path_lengths": [
+    4,
+    8
+  ],
+  "payload_terms": [
+    16,
+    256
+  ],
+  "role_table": {
+    "agent": {
+      "karmaṇi": 3,
+      "kartari": 1
+    },
+    "instrument": {
+      "karmaṇi": 3,
+      "kartari": 3
+    },
+    "locus": {
+      "karmaṇi": 7,
+      "kartari": 7
+    },
+    "patient": {
+      "karmaṇi": 1,
+      "kartari": 2
+    },
+    "recipient": {
+      "karmaṇi": 4,
+      "kartari": 4
+    },
+    "source": {
+      "karmaṇi": 5,
+      "kartari": 5
+    },
+    "śeṣa": {
+      "karmaṇi": 6,
+      "kartari": 6
+    }
+  },
+  "schema": "rkf.pg-recognition-adapter.v1",
+  "seam_correction": [
+    [
+      "1/2",
+      "1/2"
+    ],
+    [
+      "1/2",
+      "1/2"
+    ]
+  ],
+  "source": "dbf58ed0b798a1939c909122d320d4352d7b0172",
+  "status": "PASS_FINITE_ADAPTER"
+}
