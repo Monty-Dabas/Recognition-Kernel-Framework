@@ -10,6 +10,8 @@
 
 **Does preserving both channels force a half?** [Complementary recognition and first returns](calculus/04-emk-connection/COMPLEMENTARY_RECOGNITION_RETURNS.md) shows exactly when the half holds at every depth for a fixed visible compression. The absolute IRH channel instead recovers the entire outgoing squared norm through delayed first returns, while its relative leading response tends to zero. [Test a return sequence](calculus/04-emk-connection/return_memory.py) · [Finite checks](calculus/04-emk-connection/CRF_CERTIFICATE.json).
 
+**When do identical readings hide different futures?** [Intrinsic memory-dependent calculus](calculus/04-emk-connection/INTRINSIC_MEMORY_CALCULUS.md) counts the minimum linear memory needed to predict future readings. On the absolute IRH bank one shared direction couples all distinct visible eigenmodes at the second return. Repeated erasure suppresses the visible signal while coherent returns revive. [Find a history collision](calculus/04-emk-connection/intrinsic_memory.py) · [Exact examples](calculus/04-emk-connection/IMC_CERTIFICATE.json).
+
 ## The future we are building — trust you can check
 
 **Imagine a world where an AI answer, a payment record, a school certificate or a message arrives with evidence you can verify yourself.** Where communities with intermittent connectivity can still exchange useful information, and scientists can share a result together with the checks needed to reproduce it. This is the human promise of the Recognition Kernel Framework: make trust computable, and let knowledge travel with evidence.
