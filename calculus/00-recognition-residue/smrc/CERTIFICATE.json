@@ -1,0 +1,164 @@
+{
+  "date": "2026-12-30",
+  "exact_checks": 8046,
+  "groups": {
+    "SMRC1_blind_space": 256,
+    "SMRC1_blind_witness": 196,
+    "SMRC1_decoder": 60,
+    "SMRC2_innovation_exact_sequence": 256,
+    "SMRC2_measurable_target_intersection": 256,
+    "SMRC3_moving_target_balance": 256,
+    "SMRC3_overlap": 256,
+    "SMRC4_migration": 1419,
+    "SMRC4_mixed_deficit": 1419,
+    "SMRC4_tensor_intersection": 1419,
+    "SMRC5_affine_policy_equivalence": 272,
+    "SMRC5_catalogue_refusal": 1,
+    "SMRC5_joint_probe_plan": 1,
+    "SMRC6_exact_gram_recovery": 495,
+    "SMRC6_fixed_coordinate_lower_bound": 120,
+    "SMRC6_native_AEG_Gram": 1,
+    "SMRC6_query_bound": 495,
+    "SMRC6_rank_one_diagonal_first": 363,
+    "SMRC6_residual_rank_progress": 495,
+    "SMRC7_repair_uses_oracle": 1,
+    "negative_PSD_promise_needed": 1,
+    "negative_empty_fibre": 1,
+    "negative_joint_not_rectangle": 1,
+    "negative_nonaffine_adaptive_boundary": 1,
+    "negative_nonpositive_diag": 1,
+    "negative_rank_cap_violation": 1,
+    "negative_schur_inconsistent": 1,
+    "negative_single_probe_greedy": 2
+  },
+  "hashes": {
+    "THEOREM.md": "08f5bbd2102646ab62c678d1e844565248bf5ed2099c35a520e590e43a00286b",
+    "self_recognition.py": "8a0d0390eeeb489e50e6763a301a6e3a16c9ce676477c1b140338abe5663212b",
+    "verify.py": "2cffd91acbe767d9e6876756af7a4c402b9c5480db2e9cd344e742dffab474cc"
+  },
+  "query_benchmarks": [
+    {
+      "adaptive_actual": 15,
+      "adaptive_bound_actual_rank": 15,
+      "avoided_queries": 21,
+      "case": "rational_Vandermonde_Gram_8x8_rank_1",
+      "dimension": 8,
+      "fixed_coordinate_min": 36,
+      "rank": 1,
+      "rank_cap": 1
+    },
+    {
+      "adaptive_actual": 21,
+      "adaptive_bound_actual_rank": 21,
+      "avoided_queries": 15,
+      "case": "rational_Vandermonde_Gram_8x8_rank_2",
+      "dimension": 8,
+      "fixed_coordinate_min": 36,
+      "rank": 2,
+      "rank_cap": 2
+    },
+    {
+      "adaptive_actual": 31,
+      "adaptive_bound_actual_rank": 31,
+      "avoided_queries": 105,
+      "case": "rational_Vandermonde_Gram_16x16_rank_1",
+      "dimension": 16,
+      "fixed_coordinate_min": 136,
+      "rank": 1,
+      "rank_cap": 1
+    },
+    {
+      "adaptive_actual": 45,
+      "adaptive_bound_actual_rank": 45,
+      "avoided_queries": 91,
+      "case": "rational_Vandermonde_Gram_16x16_rank_2",
+      "dimension": 16,
+      "fixed_coordinate_min": 136,
+      "rank": 2,
+      "rank_cap": 2
+    },
+    {
+      "adaptive_actual": 70,
+      "adaptive_bound_actual_rank": 70,
+      "avoided_queries": 66,
+      "case": "rational_Vandermonde_Gram_16x16_rank_4",
+      "dimension": 16,
+      "fixed_coordinate_min": 136,
+      "rank": 4,
+      "rank_cap": 4
+    },
+    {
+      "adaptive_actual": 150,
+      "adaptive_bound_actual_rank": 150,
+      "avoided_queries": 378,
+      "case": "rational_Vandermonde_Gram_32x32_rank_4",
+      "dimension": 32,
+      "fixed_coordinate_min": 528,
+      "rank": 4,
+      "rank_cap": 4
+    },
+    {
+      "adaptive_actual": 45,
+      "adaptive_bound_actual_rank": 45,
+      "avoided_queries": 91,
+      "case": "AEG_marked_16_letters_2_complement_directions",
+      "dimension": 16,
+      "fixed_coordinate_min": 136,
+      "rank": 2,
+      "rank_cap": 2
+    }
+  ],
+  "schema": "rkf.smrc.exact.v1",
+  "scope": "finite synthetic rational/finite-field controls, exact ideal coordinate queries; no new actual-source positivity or hardware tests",
+  "status": "PASS_SCOPED_EXACT_CONTROLS",
+  "witnesses": {
+    "PSD_promise_needed": {
+      "matrix": [
+        [
+          0,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "observed_diagonal": [
+        0,
+        0
+      ],
+      "status": "out_of_contract; no positive completion guarantee"
+    },
+    "greedy_stall": {
+      "catalogue": [
+        "x+y",
+        "y"
+      ],
+      "joint_cost": 2,
+      "single_gain": [
+        0,
+        0
+      ],
+      "target": "x"
+    },
+    "mixed_context": {
+      "joint_rank": 2,
+      "missing": [
+        "A12",
+        "A21"
+      ],
+      "new": "A22",
+      "old": "A11"
+    },
+    "nonaffine_boundary": {
+      "adaptive": 2,
+      "fixed": 3
+    },
+    "target_change": {
+      "acquired": "y",
+      "new_target": "(x,y)",
+      "old_target": "x",
+      "overlap": 1
+    }
+  }
+}
