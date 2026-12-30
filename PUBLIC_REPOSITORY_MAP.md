@@ -22,7 +22,7 @@ This is the public entry map for the **18 public repositories visible on 8 Decem
 | [Recognition-Kernel-Framework](https://github.com/Parveen117/Recognition-Kernel-Framework) | Native definitions, Morphic Algebra/Calculus, operator engine, Pāṇini grammar, claim boundaries and AI guide. |
 | [Publications](https://github.com/Parveen117/Publications) | Papers, derivations, source indices, evidence records and scoped open-problem work, including geometry, information-curvature and physics. |
 | [Parveen117](https://github.com/Parveen117/Parveen117) | Owner profile and high-level programme navigation. |
-| [recognition-seam-calculus](https://github.com/Parveen117/recognition-seam-calculus) | Finite, reproducible examples for recognition-seam calculus. |
+| [recognition-seam-calculus](https://github.com/Parveen117/recognition-seam-calculus) | **Legacy calculus release** (30 December 2026): finite reproducible examples retained; current mathematics is in [Publications](https://github.com/Monty-Dabas/Publications/blob/main/MATHEMATICAL_FOUNDATION.md) and [the active calculus folder](calculus/). |
 | [quantum-classical-provisional](https://github.com/Parveen117/quantum-classical-provisional) | Quantum calculator and related software, experiment and integration research; inspect its capability limits. |
 | [Quantum-Classical-public](https://github.com/Parveen117/Quantum-Classical-public) | Public quantum/classical validation and reproducibility layer. |
 | [Artificial-intelligence](https://github.com/Parveen117/Artificial-intelligence) | Recognition Null Kernel Engine and AI research implementations. |
@@ -31,7 +31,7 @@ This is the public entry map for the **18 public repositories visible on 8 Decem
 | [Cryptography-Recognition-Ledger-Systems](https://github.com/Parveen117/Cryptography-Recognition-Ledger-Systems) | Cryptographic recognition and ledger applications. |
 | [ECL-pulic](https://github.com/Parveen117/ECL-pulic) | Closure-aware event certification framework (repository spelling retained). |
 | [Atomic-validation-public](https://github.com/Parveen117/Atomic-validation-public) | Scoped atomic model and binding-energy validation. |
-| [EMK-material-response-public](https://github.com/Parveen117/EMK-material-response-public) | EMK material-response models and evidence. |
+| [EMK-material-response-public](https://github.com/Parveen117/EMK-material-response-public) | Active bounded material-response validation release; v1–v9 screening baseline is historical, with a later signed-response audit. Current general geometry and tensor calculus are in [the active calculus folder](calculus/). |
 | [Thermodynamics-Reproducibility](https://github.com/Parveen117/Thermodynamics-Reproducibility) | Thermodynamic model reproducibility and checks. |
 | [Red-team-Challenge](https://github.com/Parveen117/Red-team-Challenge) | Adversarial challenges and bounded mathematical checks. |
 | [Bio-tech](https://github.com/Parveen117/Bio-tech) | Biotechnology research applications and their stated evidence boundaries. |
