@@ -1,5 +1,7 @@
 # Canonical Mathematics Index
 
+**[Universal Recognition Calculus](calculus/00-recognition-residue/UNIVERSAL_RECOGNITION_CALCULUS.md) and [dynamic EMK geometry](calculus/04-emk-connection/DYNAMIC_RECOGNITION_GEOMETRY.md).** URC-1–6 and DEG-1–6 give a finite integral, minimum common repair and a sharp two-reading inverse for cyclic recognition. [Exact rational decoder](calculus/04-emk-connection/recognition_curvature.py) and [finite controls](calculus/04-emk-connection/URC_CERTIFICATE.json).
+
 **[Four mathematical horizons — development 04](calculus/README.md#foundational-development-04--four-actual-mathematical-horizons).** TH cut topology and discrete shadow, CH finite/inner/distributional calculus, GH global metric quotient/completion, HH branch cocycle and helical-memory return; exact source sign audit. Written derivations, no new replay.
 
 **[MH-1–6 — actual infinite mass-to-Hilbert horizon](calculus/00-recognition-residue/MASS_TO_HILBERT_HORIZON.md).** On N07's absolute mass-summable path algebra: faithful bounded map, exact unitized-compact operator closure, strict norm distinction, two-sided native kernel repair and spectral invariance. Written proof; no universal Hilbert claim.
