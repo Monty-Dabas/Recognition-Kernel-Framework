@@ -1,0 +1,402 @@
+{
+  "contracts": 30,
+  "fixture_kind": "synthetic",
+  "multiplexer": {
+    "adaptive": 2,
+    "fixed": 3
+  },
+  "release_authorized": false,
+  "rows": {
+    "agriculture.irrigation_excess": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "agriculture.soil_sample_link": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "insufficient_evidence"
+      ]
+    },
+    "ai.claim_source_link": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "insufficient_evidence"
+      ]
+    },
+    "ai.sum_reconciliation": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "needs_review",
+        "accepted"
+      ]
+    },
+    "climate.model_spread": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "climate.storm_outcome": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "needs_review",
+        "accepted"
+      ]
+    },
+    "disaster.flood_warning_outcome": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "disaster.slope_displacement": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "needs_review",
+        "accepted"
+      ]
+    },
+    "environment.air_quality_error": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "environment.emissions_balance": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "needs_review",
+        "accepted"
+      ]
+    },
+    "finance.duplicate_transaction_id": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "finance.stress_forecast_error": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "food.assay_batch_link": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "insufficient_evidence"
+      ]
+    },
+    "food.cold_chain_excursion": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "needs_review",
+        "accepted"
+      ]
+    },
+    "food_security.crop_forecast_error": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "needs_review",
+        "accepted"
+      ]
+    },
+    "food_security.inventory_balance": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "grid.capacity_change": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "grid.warning_outcome": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "needs_review",
+        "accepted"
+      ]
+    },
+    "health.monitoring_gap": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "health.report_evidence_link": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "insufficient_evidence"
+      ]
+    },
+    "logistics.custody_sequence": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "logistics.delivery_delay": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "needs_review",
+        "accepted"
+      ]
+    },
+    "quantum.error_count_excess": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "needs_review",
+        "accepted"
+      ]
+    },
+    "quantum.shot_reconciliation": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "research.calibration_link": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "insufficient_evidence"
+      ]
+    },
+    "research.product_reconciliation": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "security.issuer_sequence": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "needs_review",
+        "accepted"
+      ]
+    },
+    "security.transcript_binding": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "water.groundwater_forecast_error": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "accepted",
+        "needs_review"
+      ]
+    },
+    "water.paired_lab_difference": {
+      "adaptive": 1,
+      "baseline_all": 2,
+      "blind_witness": [
+        0,
+        1
+      ],
+      "fixed": 1,
+      "statuses": [
+        "needs_review",
+        "accepted"
+      ]
+    }
+  },
+  "schema": "global-adaptive-recognition/1"
+}

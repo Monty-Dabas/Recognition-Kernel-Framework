@@ -1,0 +1,22 @@
+name: Global adaptive recognition
+on:
+  pull_request:
+    paths:
+      - 'applications/recognition_ops/**'
+      - '.github/workflows/global-adaptive-recognition.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B -m unittest applications.recognition_ops.test_contracts applications.recognition_ops.test_phase2_planner
+      - run: python -OB -m unittest applications.recognition_ops.test_contracts applications.recognition_ops.test_phase2_planner
+      - run: |
+          python -B -m applications.recognition_ops.test_phase2_planner > /tmp/phase2.json
+          diff -u applications/recognition_ops/PHASE2_CERTIFICATE.json /tmp/phase2.json
