@@ -1,0 +1,387 @@
+{
+  "date": "2026-12-30",
+  "exact_checks": 2774,
+  "groups": {
+    "ROML1_minimum_memory": 148,
+    "ROML2_all_depth_equivalence": 148,
+    "ROML3_Schur_rank_innovation": 256,
+    "ROML3_actual_query_cache": 148,
+    "ROML3_rank_growth_terminates": 148,
+    "ROML4_delayed_impulse_recovered": 8,
+    "ROML4_positive_models_distinguished": 8,
+    "ROML4_sharp_distinguishing_depth": 8,
+    "ROML4_sharp_matching_prefix": 64,
+    "ROML4_strict_positive_atoms": 8,
+    "ROML5_algebra_independent": 89,
+    "ROML5_basis_words": 44,
+    "ROML5_complete_right_relations": 165,
+    "ROML5_finite_basis_bound": 44,
+    "ROML5_multiplication_table": 504,
+    "ROML5_two_sided_context": 72,
+    "ROML5_zero_algebra": 45,
+    "ROML6_discovered_EMK_algebra": 1,
+    "ROML7_guarded_all_depth_equivalence": 282,
+    "ROML7_minimal_guarded_classes": 282,
+    "ROML7_query_depth": 282,
+    "ROML8_new_manifest_rank_growth": 1,
+    "ROML8_old_relation_refined": 1,
+    "ROML8_retained_raw_records": 1,
+    "negative_cap_zero": 1,
+    "negative_duplicate_manifest": 1,
+    "negative_no_finite_contract": 1,
+    "negative_nonabsorbing_refusal": 1,
+    "negative_noncommuting_order": 1,
+    "negative_singular_seed": 1,
+    "negative_unbounded_delayed_impulse": 8,
+    "negative_understated_state_cap": 1,
+    "negative_unlearned_token": 1,
+    "negative_unseen_manifest": 1
+  },
+  "hashes": {
+    "../smrc/self_recognition.py": "8a0d0390eeeb489e50e6763a301a6e3a16c9ce676477c1b140338abe5663212b",
+    "LEARNER.py": "64ce956b99705c90f1c81b5ba065dcf46f632e568227171db6532a09cb6e471e",
+    "THEOREM.md": "b011a26dfd8358c9138f25b09814543035668663355fbc12b5728e5e594582fb",
+    "verify.py": "445b9d5c1928f2632562cca42facef3e5720df62cca1b75fa400bb9b5e9cce05"
+  },
+  "query_benchmarks": [
+    {
+      "actual_word_queries": 8,
+      "case": "rational_2d_0",
+      "full_rectangle_horizon_words": 15,
+      "hidden_dimension": 2,
+      "learned_algebra_dimension": 4,
+      "learned_dimension": 2,
+      "max_queried_length": 3,
+      "rank_cap": 2
+    },
+    {
+      "actual_word_queries": 15,
+      "case": "rational_3d_0",
+      "full_rectangle_horizon_words": 63,
+      "hidden_dimension": 3,
+      "learned_algebra_dimension": 9,
+      "learned_dimension": 3,
+      "max_queried_length": 3,
+      "rank_cap": 3
+    },
+    {
+      "actual_word_queries": 24,
+      "case": "rational_4d_0",
+      "full_rectangle_horizon_words": 255,
+      "hidden_dimension": 4,
+      "learned_algebra_dimension": 16,
+      "learned_dimension": 4,
+      "max_queried_length": 5,
+      "rank_cap": 4
+    },
+    {
+      "actual_word_queries": 6,
+      "case": "five_hidden_directions_one_reachable",
+      "full_rectangle_horizon_words": 10,
+      "hidden_dimension": 5,
+      "learned_algebra_dimension": 1,
+      "learned_dimension": 1,
+      "max_queried_length": 5,
+      "rank_cap": 5
+    },
+    {
+      "actual_word_queries": 1,
+      "case": "empty_manifest",
+      "full_rectangle_horizon_words": 1,
+      "hidden_dimension": 2,
+      "learned_algebra_dimension": 1,
+      "learned_dimension": 1,
+      "max_queried_length": 0,
+      "rank_cap": 2
+    },
+    {
+      "actual_word_queries": 8,
+      "case": "EMK_raw_token_discovery",
+      "full_rectangle_horizon_words": 15,
+      "hidden_dimension": 2,
+      "learned_algebra_dimension": 4,
+      "learned_dimension": 2,
+      "max_queried_length": 3,
+      "rank_cap": 2
+    },
+    {
+      "actual_word_queries": 8,
+      "case": "positive_moment_rank_4_plus",
+      "full_rectangle_horizon_words": 8,
+      "hidden_dimension": 4,
+      "learned_algebra_dimension": null,
+      "learned_dimension": 4,
+      "max_queried_length": 7,
+      "rank_cap": 4
+    },
+    {
+      "actual_word_queries": 16,
+      "case": "positive_moment_rank_8_plus",
+      "full_rectangle_horizon_words": 16,
+      "hidden_dimension": 8,
+      "learned_algebra_dimension": null,
+      "learned_dimension": 8,
+      "max_queried_length": 15,
+      "rank_cap": 8
+    }
+  ],
+  "schema": "rkf.roml.exact.v1",
+  "scope": "synthetic rational and symbolic raw oracles; caps are supplied scoped contracts, not learned from finite data; no actual source positivity or physical experiments",
+  "status": "PASS_SCOPED_EXACT_CONTROLS",
+  "witnesses": {
+    "EMK": {
+      "basis": [
+        [],
+        [
+          "r"
+        ],
+        [
+          "k"
+        ],
+        [
+          "r",
+          "k"
+        ]
+      ],
+      "learned_observation": [
+        "1",
+        "0"
+      ],
+      "learned_operations": {
+        "k": [
+          [
+            "0",
+            "1"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ],
+        "r": [
+          [
+            "0",
+            "-1"
+          ],
+          [
+            "1",
+            "0"
+          ]
+        ]
+      },
+      "operator_algebra_dimension": 4,
+      "rank": 2,
+      "relations": [
+        [
+          [
+            "r"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "k"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0"
+          ]
+        ],
+        [
+          [
+            "r",
+            "r"
+          ],
+          [
+            "-1",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "r",
+            "k"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "1"
+          ]
+        ],
+        [
+          [
+            "k",
+            "r"
+          ],
+          [
+            "0",
+            "0",
+            "0",
+            "-1"
+          ]
+        ],
+        [
+          [
+            "k",
+            "k"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "r",
+            "k",
+            "r"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0"
+          ]
+        ],
+        [
+          [
+            "r",
+            "k",
+            "k"
+          ],
+          [
+            "0",
+            "1",
+            "0",
+            "0"
+          ]
+        ]
+      ],
+      "source_readings": [
+        [
+          [],
+          "1"
+        ],
+        [
+          [
+            "r"
+          ],
+          "0"
+        ],
+        [
+          [
+            "k"
+          ],
+          "0"
+        ],
+        [
+          [
+            "r",
+            "r"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "r",
+            "r",
+            "r"
+          ],
+          "0"
+        ],
+        [
+          [
+            "k",
+            "r"
+          ],
+          "1"
+        ],
+        [
+          [
+            "r",
+            "k"
+          ],
+          "-1"
+        ],
+        [
+          [
+            "r",
+            "k",
+            "r"
+          ],
+          "0"
+        ]
+      ]
+    },
+    "guarded_discovery": {
+      "actual_query_count": 127,
+      "model": {
+        "alphabet": [
+          "opaque0",
+          "opaque1"
+        ],
+        "initial": 0,
+        "outputs": [
+          "present",
+          "present",
+          "REFUSE",
+          "different"
+        ],
+        "representatives": [
+          [],
+          [
+            "opaque0"
+          ],
+          [
+            "opaque1"
+          ],
+          [
+            "opaque0",
+            "opaque0"
+          ]
+        ],
+        "transitions": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            0
+          ],
+          [
+            2,
+            2
+          ],
+          [
+            3,
+            2
+          ]
+        ]
+      }
+    },
+    "manifest_extension": {
+      "enlarged_rank": 2,
+      "new_rank_innovations": 1,
+      "new_raw_queries": 7,
+      "new_witness": "f(bab)\u2212f(bb)=1",
+      "old_rank": 1,
+      "old_relation": "a=I on old interface",
+      "retained_raw_queries": 3
+    },
+    "sharp_positive_horizon": "rank R: normalized positive moment sources agree through 2R\u22122 and differ at 2R\u22121",
+    "unbounded": "zero and a finite delayed impulse match every queried word below its first return"
+  }
+}
