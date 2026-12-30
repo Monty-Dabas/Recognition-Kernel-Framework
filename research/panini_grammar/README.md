@@ -1,5 +1,8 @@
 # PG1 — Pāṇini: grammar before implementation
 
+**30 December — [PG-RC-1–6: Pāṇinian recognition and mantra operator composition](recognition_upgrade/README.md).** Additive bounded domain adapter: seven supplied semantic-role labels, exact adaptive context recognition (9 readings vs 14 acquire-all, 7 if active context is freely selectable), marked complementary seam return, and source-bound ordered Gāyatrī operator paths. Python 3.12 finite replay: 18 checks. PG1001 and all 3,983 corpus IDs unchanged, with zero word-position credits; broader semantic/source gates remain open.
+
+
 The [completion map](COMPLETION_MAP.md) gives the PG1001 snapshot, branch
 publication status and the exact gates still needed for a finished domain.
 The [first cross-family profile](FIRST_VERTICAL_SLICE.md) composes existing
