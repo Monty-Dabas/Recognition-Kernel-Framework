@@ -2,6 +2,9 @@
 
 **WPT-02 / WPT-02A · 23 December 2026 · Tested exact model and existing laboratory readouts.**
 
+**[30 December — WPT-02J joint passive comparison](ADAPTIVE_JOINT.md).** On the same 35,073 frozen stationary noisy cases, exact codebook-optimal decisions improve from 34,587 to 35,073, without extra pilots; modeled regret drops from 1/16 to zero. Separate 19,521 edge/fine-margin cases improve the illustrative budgeted useful fraction by 1.401% relative to WPT-02A. All 55,027 cases tie the matched conventional convex controller. [Exact certificate](adaptive_joint_certificate.json). No new hardware, range or field-efficiency measurement.
+
+
 **Next stage: [WPT-03 — budget-aware reach and link-loss audit](range_loss/README.md)** adds a paid-observation decision rule, exact validation lattice, and independently published 1–3.92 m measured-distance table. See the [new certificate](range_loss/range_certificate.json), including adverse outcomes and matched classical ties.
 
 **[WPT-04 | Learning when to measure](self_learning/README.md)** — 7,200 short-run updates, 15,360 frozen simulation cases at 60–500 m and 150–1,000 W scenario inputs. At equal modeled input the learner delivered 2.760% more energy than always measuring and 0.617% more than the adapted WPT-03 rule. Matched and discounted classical learners tied. Reversing the sensor association gave a 1.477% deficit vs the rule. [Exact scores](self_learning/short/certificate.json). Physical range and energy savings remain unverified.
