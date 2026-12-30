@@ -1,0 +1,40 @@
+name: Pāṇinian recognition adapter
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'research/panini_grammar/recognition_upgrade/**'
+      - 'proof_lab/karaka_vibhakti_carrier.py'
+      - 'proof_lab/pada_to_line_external_sandhi.py'
+      - 'proof_lab/seam_compensated_confluence_verdict.py'
+      - 'proof_lab/paninian_seam_calculus.py'
+      - '.github/workflows/paninian-recognition.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'research/panini_grammar/recognition_upgrade/**'
+      - 'proof_lab/karaka_vibhakti_carrier.py'
+      - 'proof_lab/pada_to_line_external_sandhi.py'
+      - 'proof_lab/seam_compensated_confluence_verdict.py'
+      - 'proof_lab/paninian_seam_calculus.py'
+      - '.github/workflows/paninian-recognition.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Reproduce all PG-RC checks without changing the frozen record
+        run: |
+          python -c 'import sys; assert sys.version_info[:2] == (3, 12)'
+          python -B -m research.panini_grammar.recognition_upgrade.verify > "$RUNNER_TEMP/pg-rc.json"
+          cmp "$RUNNER_TEMP/pg-rc.json" research/panini_grammar/recognition_upgrade/CERTIFICATE.json
+          sha256sum "$RUNNER_TEMP/pg-rc.json"
