@@ -1,0 +1,36 @@
+name: Adaptive EMK and recognition tensors
+on:
+  pull_request:
+    paths:
+      - 'calculus/04-emk-connection/ADAPTIVE_EMK_GEOMETRY.md'
+      - 'calculus/04-emk-connection/adaptive_emk.py'
+      - 'calculus/05-emk-vector-tensor/**'
+      - '.github/workflows/adaptive-emk-tensors.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'calculus/04-emk-connection/ADAPTIVE_EMK_GEOMETRY.md'
+      - 'calculus/04-emk-connection/adaptive_emk.py'
+      - 'calculus/05-emk-vector-tensor/**'
+      - '.github/workflows/adaptive-emk-tensors.yml'
+permissions:
+  contents: read
+jobs:
+  exact-replay:
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@5fda3b95a4ea91299a34e894583c3862153e4b97
+        with:
+          python-version: '3.12'
+      - name: Compare both rational replays with the checked-in certificate
+        run: |
+          cd calculus/05-emk-vector-tensor
+          python -IB verify_adaptive.py --check > normal.json
+          python -IB -O verify_adaptive.py --check > optimized.json
+          cmp normal.json ADAPTIVE_CERTIFICATE.json
+          cmp optimized.json ADAPTIVE_CERTIFICATE.json
+          cat normal.json
