@@ -1,5 +1,7 @@
 # Recognition Kernel Framework
 
+**30 December archive release — [Recognition Kernel Framework on Zenodo](https://doi.org/10.5281/zenodo.25800773).** Exact main source at `dbf58ed0b798a1939c909122d320d4352d7b0172`, with separately pinned RROC, SMRC, ROML and PG-RC source/proofs/certificates (PG-RC #26 subsequently merged). Companion [Publications and cross-repository supplement](https://doi.org/10.5281/zenodo.25800958) and [Quantum Calculator / RDLC archive](https://doi.org/10.5281/zenodo.25800917). Immutable versioned archives preserve prior results and distinguish unmerged developments from main.
+
 **30 December — [PG-RC-1–6: Pāṇinian recognition and mantra operator composition](research/panini_grammar/recognition_upgrade/README.md).** Additive bounded domain adapter: seven supplied semantic-role labels, exact adaptive context recognition (9 readings vs 14 acquire-all, 7 if active context is freely selectable), marked complementary seam return, and source-bound ordered Gāyatrī operator paths. Python 3.12 finite replay: 18 checks. PG1001 and all 3,983 corpus IDs unchanged, with zero word-position credits; broader semantic/source gates remain open.
 
 
