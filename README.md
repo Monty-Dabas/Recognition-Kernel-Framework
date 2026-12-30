@@ -152,6 +152,9 @@ This is an executable bounded architecture, not a general computing, physical qu
 <!-- RELATIONAL_INTELLIGENCE:END -->
 
 <!-- latest-research-navigation:start -->
+
+**[30 December — exact joint passive wireless comparison](applications/external_benchmarks/wireless_energy_transmission/ADAPTIVE_JOINT.md).** Adaptive EMK and recognition-dependent contrasts applied to the existing WPT-02 carrier: 35,073/35,073 old bounded-noise fixtures at codebook optimum (was 34,587); same mean pilots and zero model regret. New constructed fine-margin cases show 1.401% relative modeled budget gain vs legacy. All 55,027 cases match conventional convex feasibility; no new physical measurements. See the [IEL application audit](https://github.com/Monty-Dabas/IEL-Information-Entropy-Ledger/blob/c8eeb86bef3bc694617f63fdf70eca21a29811f9/covariant/DEC30_APPLICATION_UPGRADES.md) and [AI operator-only evidence adapter](https://github.com/Monty-Dabas/Artificial-intelligence/blob/c45ad11c98686c3dd2f53f35e9e2372303f9d1f7/ai_trust_enablement/EVIDENCE_PLANNING.md).
+
 **20 December 2026 — [latest verified and falsifiable research results](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/main/LATEST_VERIFIED_RESULTS.md) (start here):**
 
 - **Relational Intelligence / model adequacy:** independent confirmation reduced false admissions from **3,623 to 1** in 4,096 materially off-model simulated quantum trials; matched conventional validation also admitted one, with extra measurements and lower coverage. [Exact counterexample, experiment and Python replay](https://github.com/Parveen117/Recognition-Kernel-Framework/blob/6ef0bd9f2194867ad6c889739f1003a62233f003/applications/external_benchmarks/MODEL_ADEQUACY.md).
