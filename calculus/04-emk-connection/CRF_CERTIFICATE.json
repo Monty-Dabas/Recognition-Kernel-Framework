@@ -1,0 +1,123 @@
+{
+  "atom_example": {
+    "compatible": false,
+    "failure_no_later_than": 4,
+    "order": 4,
+    "single_point_weight": "1/4"
+  },
+  "basis": "Recognition-Kernel-Framework@f0f564fde110122946f5be05085d257cb4848c78",
+  "cases": {
+    "atom_parameters": 60,
+    "cycles": 13,
+    "doubled_source": 17,
+    "noncommuting": 7,
+    "truncated_banks": 18
+  },
+  "checks": 1474,
+  "groups": {
+    "atom_deadline": 234,
+    "atom_independent": 234,
+    "atom_monotone": 234,
+    "cycle_deadline": 13,
+    "cycle_energy": 13,
+    "cycle_recovery": 13,
+    "deadline_endpoint": 60,
+    "endpoint_half": 9,
+    "endpoint_rank": 9,
+    "endpoint_single_leg": 9,
+    "first_visit": 134,
+    "geometric_prefix": 18,
+    "hidden_energy": 134,
+    "history_rank": 18,
+    "late_defect": 18,
+    "late_energy": 18,
+    "late_index": 18,
+    "leading_gram": 61,
+    "least_single_leg": 18,
+    "loss_rank": 17,
+    "noncommuting_exercised": 1,
+    "opposite_legs": 17,
+    "ordered_total": 17,
+    "pair_stronger": 1,
+    "rejected_inputs": 12,
+    "remainder": 17,
+    "self_dual": 1,
+    "self_dual_gram": 6,
+    "single_atom_tail": 5,
+    "single_atom_visits": 45,
+    "strict_truncation": 18,
+    "terminal_layer": 18,
+    "two_squares": 17,
+    "unitary": 17
+  },
+  "late_failure": {
+    "first_delayed_nonzero": 4,
+    "first_visits": [
+      [
+        [
+          "0"
+        ]
+      ],
+      [
+        [
+          "0"
+        ]
+      ],
+      [
+        [
+          "0"
+        ]
+      ],
+      [
+        [
+          "-1"
+        ]
+      ]
+    ],
+    "gamma": [
+      [
+        "1/8"
+      ]
+    ],
+    "geometric_prefix": false,
+    "half_by_depth": [
+      true,
+      false
+    ],
+    "history_rank": 4,
+    "leading_grams": [
+      [
+        [
+          "1/8"
+        ]
+      ],
+      [
+        [
+          "0"
+        ]
+      ]
+    ],
+    "order": 4,
+    "outgoing_budget": [
+      [
+        "1"
+      ]
+    ],
+    "remaining": [
+      [
+        "0"
+      ]
+    ],
+    "returned_delayed": [
+      [
+        "1"
+      ]
+    ],
+    "sigma": [
+      [
+        "1/8"
+      ]
+    ]
+  },
+  "scope": "Synthetic exact finite controls only. General and infinite claims use written proofs."
+}
