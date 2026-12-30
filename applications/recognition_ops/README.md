@@ -1,5 +1,7 @@
 # Recognition Operations
 
+**[30 December — Global Application Upgrade II](PHASE2_ADAPTIVE_RECOGNITION.md).** An additive exact adaptive-evidence planner exercises the existing 30 operational contracts across 15 domains. The finite synthetic two-scenario fixtures match the exhaustive fixed-bank oracle; 30 vs 60 declared unit-cost acquisitions against an intentionally redundant acquire-all bank. An eight-scenario sum-contract fixture gives adaptive worst cost 2 vs fixed 3. No field saving, automatic release or matched-optimizer advantage is established.
+
 **Turn supplied forecasts, measurements and source records into retained decisions
 that an operator can inspect.** This service extends the framework's 30 application
 checks across 15 domains with authenticated ingestion, explicit policies, persistent
