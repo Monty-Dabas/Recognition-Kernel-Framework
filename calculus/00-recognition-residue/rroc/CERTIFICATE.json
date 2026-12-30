@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-30",
+  "exact_checks": 3819,
+  "groups": {
+    "RROC1_evaluation": 162,
+    "RROC1_higher_eval": 9,
+    "RROC1_partial_associativity": 729,
+    "RROC2_exact_descent": 36,
+    "RROC2_unique_decoder": 26,
+    "RROC3_context_refinement": 1,
+    "RROC4_current_rank": 196,
+    "RROC4_minimum_added": 196,
+    "RROC4_operator_rank": 196,
+    "RROC4_proper_reduction": 1,
+    "RROC5_horizon": 196,
+    "RROC5_rectangle": 576,
+    "RROC5_return_residue": 1,
+    "RROC5_sharp_witness": 100,
+    "RROC6_blind_transport": 25,
+    "RROC6_coordinate_covariance": 45,
+    "RROC7_Cayley_marked": 7,
+    "RROC7_URC_Leibniz": 1296,
+    "RROC7_source_response": 7,
+    "negative_blind_product": 1,
+    "negative_equal_rank_different_kernel": 1,
+    "negative_guard_erasure": 1,
+    "negative_short_branch": 1,
+    "negative_target_erasure": 1,
+    "negative_unmarked_cut": 7,
+    "negative_unrestricted_rank_on_restricted_source": 1,
+    "negative_value_is_not_function": 1
+  },
+  "schema": "rkf.rroc.exact.v1",
+  "scope": "finite synthetic rational and finite-set controls; no historical replay or new actual-source positivity",
+  "status": "PASS_SCOPED_FINITE_CONTROLS",
+  "theorem_sha256": "f832912f6cf42df043b60f951e31e29499cee30913c6715bb84efdcf712be6bd",
+  "verifier_sha256": "8f1aeae403b53d641b4a7e5fbb4d21a1ab606f73f776bdf55ceb177514029a4c",
+  "witnesses": {
+    "blind_square": {
+      "R_squared": "-1 in retained corner",
+      "initial": "0 for R and zero",
+      "zero_squared": "0"
+    },
+    "guard": {
+      "input_classes": [
+        0,
+        0
+      ],
+      "map": [
+        null,
+        0
+      ],
+      "output_classes": [
+        0,
+        0
+      ]
+    },
+    "infinite_boundary": "finite-support sequences cannot realize all-one compatible prefixes (written proof)",
+    "later_refinement": [
+      2,
+      2,
+      4,
+      8
+    ],
+    "proper_reduction_3x3": {
+      "additional": 3,
+      "blind": 5,
+      "operator_dimension": 9,
+      "recognized": 4
+    },
+    "sharp_horizon_4x4": {
+      "additional": 15,
+      "first_visible_total_length": 6,
+      "future": 16,
+      "initial": 1
+    },
+    "short_chart_refusal": "W=-I gives W+I=0"
+  }
+}
