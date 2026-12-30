@@ -1,0 +1,50 @@
+{
+  "by_group": {
+    "chain": 54,
+    "chain_control": 1,
+    "decoder_rejections": 256,
+    "depth_one": 1,
+    "flat_clock": 1,
+    "four_traces": 81,
+    "frame": 23,
+    "gram": 249,
+    "graph": 15,
+    "inverse": 332,
+    "joint_phase": 99,
+    "lost_corner": 1,
+    "mixed_jump": 1,
+    "monic": 166,
+    "morphic": 3,
+    "nonselfadjoint": 1,
+    "old_corner": 166,
+    "plane": 332,
+    "prefix": 751,
+    "product": 27,
+    "projection": 81,
+    "return": 83,
+    "same_bank": 3,
+    "seam_trace": 25,
+    "singular_arrow": 27,
+    "transport": 108,
+    "unaligned_control": 1
+  },
+  "checks": 2888,
+  "scope": "finite rational synthetic controls, no actual xi moments",
+  "source_banks": 35,
+  "strict_extensions": 83,
+  "worked_example": {
+    "N": 2,
+    "a": "1/4096",
+    "admissible_b_open": [
+      "31/122880",
+      "59/122880"
+    ],
+    "alpha_N": "1/2",
+    "b": "3/8192",
+    "beta_N": "1/64",
+    "first_chebyshev_gap": "1/32",
+    "moment_2N": "177/2048",
+    "moment_2N_plus_1": "213/4096",
+    "sensitivity_to_b_at_fixed_a": "4096"
+  }
+}

@@ -1,5 +1,7 @@
 # EMK connection and seam-curvature calculus
 
+[Dynamic EMK geometry, DEG-1–6](DYNAMIC_RECOGNITION_GEOMETRY.md) links refinement curvature and a two-reading inverse on positive cyclic data. Run the [decoder](recognition_curvature.py) and [exact checks](verify_urc.py) with the worked example in the chapter.
+
 **[EMK differential horizon CH-1–3](../01-recognition-seam/CALCULUS_HORIZON.md).** Faithful inner matrix connection, gauge/Bianchi preservation and exact ordered circle differential.
 
 **[Actual EMK representation horizon](../00-recognition-residue/REPRESENTATION_HORIZON.md#rht-4-actual-emk-algebra-bridge-and-a-sharp-no-go-for-invalid-compression).** Exact four-channel conventional matrix bridge, product/commutator/cut preservation, and no-go for proper nonzero full-algebra compression.

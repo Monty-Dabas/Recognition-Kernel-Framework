@@ -1,5 +1,7 @@
 # Recognition Residue Calculus (RRC)
 
+[Universal Recognition Calculus, URC-1–6](UNIVERSAL_RECOGNITION_CALCULUS.md) derives exact integration and a joint Gram test for minimum repair. It includes the [JRSR](JOINT_STRUCTURAL_RECONSTRUCTION.md) and [MPRC](MEANING_PRESERVING_REPRESENTATION_COST.md) context for joint records and linear channel cost.
+
 **[MH-1–6 actual infinite-dimensional horizon](MASS_TO_HILBERT_HORIZON.md).** Faithful native mass-to-Hilbert operator correspondence, two-sided native sandwich bound, exact inverse-closedness and spectral equality on N07's specified carrier.
 
 **Development 03 — [Representation Horizon (RHT-1–8)](REPRESENTATION_HORIZON.md).** Native-to-conventional operation correspondence, canonical structural quotient, exact term tests, actual EMK algebra and topology/analysis boundary.

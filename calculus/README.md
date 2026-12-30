@@ -4,6 +4,12 @@
 
 This central folder consolidates the **public mathematical calculus routes** across Recognition Kernel Framework, Publications and the dedicated Recognition-Seam Calculus repository. Each entry contains its mathematical role, central law/obligation and exact revision-pinned source links. Original theorem files, audited manuscripts, historical snapshots and certificates remain in their canonical locations; the collection is not a relocated or duplicated implementation.
 
+## When the recognition cut itself changes
+
+**30 December 2026.** [Universal Recognition Calculus, URC-1–6](00-recognition-residue/UNIVERSAL_RECOGNITION_CALCULUS.md) integrates a finite transition differential, tests whether a proposed record has a primitive, and counts the least common linear repair. [Dynamic EMK geometry, DEG-1–6](04-emk-connection/DYNAMIC_RECOGNITION_GEOMETRY.md) applies the correction to a positive cyclic bank. Two additional ordered source readings recover the next two moments. The old bank alone leaves them undetermined.
+
+Use the [rational decoder](04-emk-connection/recognition_curvature.py) or [replay the finite examples](04-emk-connection/verify_urc.py) against the [frozen result](04-emk-connection/URC_CERTIFICATE.json). These chapters extend existing entries in the collection. The tests use synthetic inputs. The source-specific statements rely on the linked mathematical proofs.
+
 ## Foundational development 04 — Four actual mathematical horizons
 
 * [TH-1–4 — topology](geometry-topology/TOPOLOGY_HORIZON.md): exact cut-stable topological quotient, actual six-state two-stage information loss, reflection orbit homeomorphism and homology memory.
