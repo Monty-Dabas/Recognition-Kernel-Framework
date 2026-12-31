@@ -37,7 +37,7 @@ M = complementary memory, A = adaptive evidence, S = stabilization, N = negative
 | Logistics | `logistics.delivery_delay`, `logistics.custody_sequence` | A/M | ETA and custody audit | ETA MAE; ordered event tamper tests |
 | Scientific reproducibility | `research.product_reconciliation`, `research.calibration_link` | N/M | Proof and evidence verification service | Known-answer parity; corrupted source and missing calibration controls |
 | Quantum computing | `quantum.shot_reconciliation`, `quantum.error_count_excess` | S/M | Circuit-result assurance and quantum operator diagnostics | Exact simulator parity; held-out QPU runs and error metrics |
-| Pollution | `environment.air_quality_error`, `environment.emissions_balance` | A/M | Environmental evidence audit | Blocked forecast MAE; independent emission mass balance |
+| Air quality and emissions | `environment.air_quality_error`, `environment.emissions_balance` | A/M | Environmental evidence audit | Blocked forecast MAE; independent emission mass balance |
 
 ## Product-oriented priorities and commercial acceptance
 
