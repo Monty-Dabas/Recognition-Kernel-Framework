@@ -1,0 +1,39 @@
+{
+  "steps": 64,
+  "repeats": 7,
+  "physical_variables": 64,
+  "memory_width": 32,
+  "compile_ms": {
+    "adaptive": 23.214657,
+    "memory": 14.734821,
+    "integer": 0.1243,
+    "demand": 1.90306
+  },
+  "matched_median_ms": {
+    "v02_fraction": 6.230711,
+    "v03_integer": 1.490223,
+    "direct_full": 40.605158,
+    "hand_specialized": 0.033192
+  },
+  "warm_median_ms": {
+    "fraction": 5.381688,
+    "integer": 0.314192
+  },
+  "cached_repair_median_ms": {
+    "fraction": 0.985872,
+    "integer": 0.605087
+  },
+  "wide_width": 1024,
+  "wide_steps": 16,
+  "wide_median_ms": {
+    "fraction_rows": 33.743384,
+    "integer_rows": 1.585802,
+    "specialized": 4.512688
+  },
+  "demand_horizon": 8,
+  "demand_median_ms": {
+    "fraction_same_rows": 0.142172,
+    "integer_same_rows": 0.158967,
+    "direct_square": 0.008145
+  }
+}
