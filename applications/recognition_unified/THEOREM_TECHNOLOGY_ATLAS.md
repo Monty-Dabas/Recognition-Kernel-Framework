@@ -23,3 +23,6 @@ Sources and current implementation: [URE v1.0](README.md), [AI](https://github.c
 
 ## Nonlinear recognition companion (31 December)
 [NSB1/NSB2 theorem-to-engine map and runnable exact nonlinear adapter](NONLINEAR.md): marked coefficients, conditional calibrated energy/curvature recovery, polynomial future-memory closure and minimum linear feature repair. This extends the first atlas slice without claiming a complete theorem census or universal speed advantage.
+
+## Adaptive nonlinear recognition v0.2 (31 December)
+[AEG/CRF/IMC theorem-to-engine extension](ADAPTIVE_NONLINEAR.md): exact orthogonal observation layers and bracket defects, current-state minimum-cost repair, switched first returns, conditional isometric budget and preparation-dependent minimal running memory. 5,004 exact local checks; matched full, restricted v0.1, specialized conventional and equal-observation adaptive baselines. No general speed/energy or physical stability claim.
