@@ -1,0 +1,15 @@
+name: Unified recognition PNP algebra v0.4 and RIA
+on:
+  push:
+  pull_request:
+jobs:
+  exact-pnp-algebra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -Bm applications.recognition_unified.pnp_algebra_replay --verify
+      - run: python -OBm applications.recognition_unified.pnp_algebra_replay --verify
+      - run: python -Bm applications.recognition_unified.pnp_algebra_replay --benchmark --repeats 1 --pairs 5 --horizon 4
