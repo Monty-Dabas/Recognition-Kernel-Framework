@@ -1,0 +1,23 @@
+{
+  "checks": 5776,
+  "limits": "Exact rational finite phase measure and fixed label convention; no thermodynamic entropy, infinite prime inference or field performance claim.",
+  "quarter_weight_patterns": 80,
+  "split_control": {
+    "entropy_verdicts": [
+      "PASS",
+      "FAIL"
+    ],
+    "first_ratios": [
+      "2/250001",
+      "2000/250001"
+    ],
+    "labels": [
+      2,
+      2000
+    ],
+    "phase_classes": 2,
+    "same_normalized_first_sq": "1/250000",
+    "scale_factor": 1000
+  },
+  "status": "PASS"
+}

@@ -1,6 +1,8 @@
 # Recognition Spectral Engine (RSE v0.1)
 
-**Latest additive upgrade:** [RSE v0.2 — modular alias recognition, exact forest inverse and absolute-scale gates](MODULAR_GRIDS.md). The v0.1 implementation and certificate below are retained unchanged.
+**Additional module:** [RSE v0.3 — collision-rescaled information guard](INFORMATION_GUARD.md).
+
+**Latest modular-grid upgrade:** [RSE v0.2 — modular alias recognition, exact forest inverse and absolute-scale gates](MODULAR_GRIDS.md). The v0.1 implementation and certificate below are retained unchanged.
 
 Author: Monty · 31 December 2026 · executable finite contract (Python 3.12; standard library).
 
