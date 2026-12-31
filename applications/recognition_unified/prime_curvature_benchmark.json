@@ -1,0 +1,27 @@
+{
+  "pairs": 7,
+  "variables": 14,
+  "repeats": 3,
+  "model_count": 2187,
+  "proof_nodes": {
+    "ordered": 29,
+    "adaptive": 23
+  },
+  "moment_dag_nodes": {
+    "ordered": 271,
+    "adaptive": 253
+  },
+  "rational_surrogate_median_ms": {
+    "ordered_compile_verify_evaluate": 2.643577,
+    "adaptive_compile_verify_evaluate": 2.350013,
+    "warm_adaptive_evaluate": 0.280352,
+    "direct_assignment_enumeration": 105.251553,
+    "conventional_factorized": 0.126041
+  },
+  "actual_critical_line_rational_bounds": {
+    "precision_bits": 24,
+    "log_terms": 12,
+    "verified_positive": true,
+    "median_ms": 5.360271
+  }
+}
