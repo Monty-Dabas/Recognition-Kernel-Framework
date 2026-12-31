@@ -1,0 +1,105 @@
+{
+  "repeats": 3,
+  "results": [
+    {
+      "topology": "single",
+      "centers": 2,
+      "bits_per_block": 1,
+      "variables": 12,
+      "clauses": 13,
+      "count": 297,
+      "DWC": "EXACT",
+      "RCE": "EXACT",
+      "median_ms": {
+        "RSR_build": 2.813769,
+        "RSR_verify": 1.053021,
+        "conventional_given_graph_count": 0.077878,
+        "DWC_build": 2.169613,
+        "DWC_verify": 0.68371,
+        "RCE_build": 0.453653,
+        "RCE_verify": 0.326376
+      }
+    },
+    {
+      "topology": "pair",
+      "centers": 4,
+      "bits_per_block": 1,
+      "variables": 24,
+      "clauses": 34,
+      "count": 45617,
+      "DWC": "EXACT",
+      "RCE": "EXACT",
+      "median_ms": {
+        "RSR_build": 7.14401,
+        "RSR_verify": 5.658929,
+        "conventional_given_graph_count": 0.266034,
+        "DWC_build": 4.268601,
+        "DWC_verify": 1.570358,
+        "RCE_build": 3.547331,
+        "RCE_verify": 2.02458
+      }
+    },
+    {
+      "topology": "single",
+      "centers": 17,
+      "bits_per_block": 1,
+      "variables": 102,
+      "clauses": 238,
+      "count": 6754610289945107667,
+      "DWC": "HOLD: weighted bucket budget",
+      "RCE": "NOT_RUN",
+      "median_ms": {
+        "RSR_build": 37.562019,
+        "RSR_verify": 26.263046,
+        "conventional_given_graph_count": 1.33151
+      }
+    },
+    {
+      "topology": "pair",
+      "centers": 26,
+      "bits_per_block": 1,
+      "variables": 156,
+      "clauses": 507,
+      "count": 17581772826316585804060636185,
+      "DWC": "HOLD: weighted bucket budget",
+      "RCE": "NOT_RUN",
+      "median_ms": {
+        "RSR_build": 251.446944,
+        "RSR_verify": 67.539474,
+        "conventional_given_graph_count": 4.4957
+      }
+    },
+    {
+      "topology": "pair",
+      "centers": 21,
+      "bits_per_block": 2,
+      "variables": 252,
+      "clauses": 357,
+      "count": 356076873421586845970050544545183939334013269822501330011254962779507197,
+      "DWC": "HOLD: weighted bucket budget",
+      "RCE": "NOT_RUN",
+      "median_ms": {
+        "RSR_build": 136.474592,
+        "RSR_verify": 47.896502,
+        "conventional_given_graph_count": 4.066759
+      }
+    },
+    {
+      "topology": "pair",
+      "centers": 10,
+      "bits_per_block": 4,
+      "variables": 240,
+      "clauses": 4140,
+      "count": 197297057208736681984000000000000000000000000000000000000000000000000,
+      "DWC": "EXACT",
+      "RCE": "NOT_RUN",
+      "median_ms": {
+        "RSR_build": 71.36775,
+        "RSR_verify": 824.356322,
+        "conventional_given_graph_count": 1.504818,
+        "DWC_build": 71.210961,
+        "DWC_verify": 738.366383
+      }
+    }
+  ]
+}
