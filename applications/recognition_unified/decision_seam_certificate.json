@@ -1,0 +1,139 @@
+{
+  "capacity": [
+    {
+      "count": 2584,
+      "entries": 86,
+      "factors": 15,
+      "n": 16,
+      "pairs": 67,
+      "parity": false,
+      "rank": 16,
+      "width": 2
+    },
+    {
+      "count": 5702887,
+      "entries": 194,
+      "factors": 31,
+      "n": 32,
+      "pairs": 163,
+      "parity": false,
+      "rank": 32,
+      "width": 2
+    },
+    {
+      "count": 27777890035288,
+      "entries": 414,
+      "factors": 63,
+      "n": 64,
+      "pairs": 363,
+      "parity": false,
+      "rank": 64,
+      "width": 2
+    },
+    {
+      "count": 659034621587630041982498215,
+      "entries": 858,
+      "factors": 127,
+      "n": 128,
+      "pairs": 771,
+      "parity": false,
+      "rank": 128,
+      "width": 2
+    },
+    {
+      "count": 370959230771131880927453318055001997489772178180790104,
+      "entries": 1750,
+      "factors": 255,
+      "n": 256,
+      "pairs": 1595,
+      "parity": false,
+      "rank": 256,
+      "width": 2
+    },
+    {
+      "count": 14080,
+      "entries": 34,
+      "factors": 7,
+      "n": 16,
+      "pairs": 23,
+      "parity": true,
+      "rank": 8,
+      "width": 2
+    },
+    {
+      "count": 169345024,
+      "entries": 86,
+      "factors": 15,
+      "n": 32,
+      "pairs": 67,
+      "parity": true,
+      "rank": 16,
+      "width": 2
+    },
+    {
+      "count": 24493713157783552,
+      "entries": 194,
+      "factors": 31,
+      "n": 64,
+      "pairs": 163,
+      "parity": true,
+      "rank": 32,
+      "width": 2
+    },
+    {
+      "count": 512411628388604521611632897425408,
+      "entries": 414,
+      "factors": 63,
+      "n": 128,
+      "pairs": 363,
+      "parity": true,
+      "rank": 64,
+      "width": 2
+    },
+    {
+      "count": 224257860916683758792562362929076055637849946654423951745262551040,
+      "entries": 858,
+      "factors": 127,
+      "n": 256,
+      "pairs": 771,
+      "parity": true,
+      "rank": 128,
+      "width": 2
+    }
+  ],
+  "checks": {
+    "RCE": 662,
+    "capacity_count": 10,
+    "capacity_decision": 10,
+    "capacity_rank": 10,
+    "capacity_width": 10,
+    "count": 662,
+    "count_certificate": 662,
+    "decision": 662,
+    "decision_certificate": 662,
+    "dense_obstruction": 1022,
+    "frozen_proof": 1,
+    "global_rank_hold": 7,
+    "intersection": 400,
+    "negative": 8,
+    "nonlinear_unsat": 1,
+    "permuted": 267,
+    "report": 2
+  },
+  "schema": "DSC-1",
+  "sha256": {
+    "DECISION_SEAM_COMPRESSION.md": "74edb70f95257a2af427d074a95515dd45a27be36ea3c65a514b657795e105d5",
+    "complexity.py": "be291abda33dd80ad415674f525bafd1f0d32881689274d3167c5f16031955de",
+    "compositional.py": "f284772f062d9fb434d96d44e22a8faf99455f43c4b426cd1c00ed51a8da7cdb",
+    "decision_seam.py": "cdf2791ef6a12b32a991517ffc1a050e9374b2a9e9bab887ff4019b9e7de4104",
+    "decision_seam_example.json": "fc046c6ef15174c74fa0dd5c23c272d30b9df94c26c555a95ffb4cb12ac3e618",
+    "decision_seam_replay.py": "61ffaf4a52c5c12057d3f3865f54ec3baa3ef43b78f2f190c99c14d4dd4b95a0",
+    "demand_nonlinear.py": "8638444c1b22e6c47b4599e08e750b456304dee66628e936fdb3364e5d8dff1f",
+    "nonlinear.py": "6d48883ad5d28640c98aaf220b7218e41c002d68b552218057d160d2f4c659a0",
+    "nonlinear_integer.py": "5726de8b4c956fe6ef01e480293be80ffb01405b9a05ff7d9134bc665f6370d1",
+    "prime_curvature.py": "3fdfc901bd408ab151315ebb949401d5f9ed254f55d11f41ab50412d0c36da7d",
+    "zero_recognition.py": "55d1530d1f2c30097a249337908559f4da426f42df5de3a086b3b0fd85c2ec84",
+    "zero_recognition_replay.py": "126be9cb8cc6148dd2bffd69e332feee0d5eac2670e8cfa5b071de1f07292126"
+  },
+  "total": 5058
+}
