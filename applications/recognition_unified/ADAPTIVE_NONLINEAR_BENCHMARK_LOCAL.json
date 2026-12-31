@@ -1,0 +1,125 @@
+{
+  "adaptive_same_policy": [
+    {
+      "fresh_acquisitions_per_arm": 1000,
+      "global_rank": 8,
+      "initial_visible_acquisition": 1,
+      "matched_outputs_per_arm": 5000,
+      "maximum_retained_features": 2,
+      "median_replay_ms": {
+        "conventional_same_observation_policy": 0.08,
+        "v02_cached_recipe": 44.345,
+        "v02_dynamic": 244.087
+      },
+      "note": "observer receives only declared requested reading; source oracle generation excluded from both",
+      "physical_variables": 16,
+      "recipe_compile_ms": 0.149,
+      "repetitions": 5,
+      "steps": 1000
+    },
+    {
+      "fresh_acquisitions_per_arm": 1000,
+      "global_rank": 16,
+      "initial_visible_acquisition": 1,
+      "matched_outputs_per_arm": 5000,
+      "maximum_retained_features": 2,
+      "median_replay_ms": {
+        "conventional_same_observation_policy": 0.098,
+        "v02_cached_recipe": 32.697,
+        "v02_dynamic": 198.246
+      },
+      "note": "observer receives only declared requested reading; source oracle generation excluded from both",
+      "physical_variables": 32,
+      "recipe_compile_ms": 0.124,
+      "repetitions": 5,
+      "steps": 1000
+    },
+    {
+      "fresh_acquisitions_per_arm": 1000,
+      "global_rank": 32,
+      "initial_visible_acquisition": 1,
+      "matched_outputs_per_arm": 5000,
+      "maximum_retained_features": 2,
+      "median_replay_ms": {
+        "conventional_same_observation_policy": 0.102,
+        "v02_cached_recipe": 41.989,
+        "v02_dynamic": 255.993
+      },
+      "note": "observer receives only declared requested reading; source oracle generation excluded from both",
+      "physical_variables": 64,
+      "recipe_compile_ms": 0.152,
+      "repetitions": 5,
+      "steps": 1000
+    }
+  ],
+  "known_action_subset": [
+    {
+      "compile_ms": {
+        "v01_global": 5.154,
+        "v01_local": 0.284,
+        "v02_global": 3.969,
+        "v02_local_memory": 2.062
+      },
+      "global_rank": 8,
+      "known_local_rank": 2,
+      "matched_outputs_per_arm": 5000,
+      "median_replay_ms": {
+        "conventional_specialized": 1.076,
+        "direct_full": 24.706,
+        "v01_all_actions": 56.376,
+        "v01_local_only": 20.064,
+        "v02_intrinsic_memory": 13.163
+      },
+      "physical_variables": 16,
+      "repetitions": 5,
+      "steps": 1000,
+      "v01_local_rank": 2
+    },
+    {
+      "compile_ms": {
+        "v01_global": 6.15,
+        "v01_local": 0.43,
+        "v02_global": 13.704,
+        "v02_local_memory": 0.65
+      },
+      "global_rank": 16,
+      "known_local_rank": 2,
+      "matched_outputs_per_arm": 5000,
+      "median_replay_ms": {
+        "conventional_specialized": 0.701,
+        "direct_full": 32.106,
+        "v01_all_actions": 63.528,
+        "v01_local_only": 14.823,
+        "v02_intrinsic_memory": 7.763
+      },
+      "physical_variables": 32,
+      "repetitions": 5,
+      "steps": 1000,
+      "v01_local_rank": 2
+    },
+    {
+      "compile_ms": {
+        "v01_global": 11.237,
+        "v01_local": 0.89,
+        "v02_global": 35.654,
+        "v02_local_memory": 2.968
+      },
+      "global_rank": 32,
+      "known_local_rank": 2,
+      "matched_outputs_per_arm": 5000,
+      "median_replay_ms": {
+        "conventional_specialized": 0.764,
+        "direct_full": 62.935,
+        "v01_all_actions": 121.128,
+        "v01_local_only": 13.089,
+        "v02_intrinsic_memory": 9.836
+      },
+      "physical_variables": 64,
+      "repetitions": 5,
+      "steps": 1000,
+      "v01_local_rank": 2
+    }
+  ],
+  "python": "3.12.16",
+  "scope": "local synthetic rational replay; no energy/field claim"
+}
