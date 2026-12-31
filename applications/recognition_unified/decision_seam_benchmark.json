@@ -1,0 +1,101 @@
+{
+  "repeats": 3,
+  "results": [
+    {
+      "n": 16,
+      "parity": false,
+      "rank": 16,
+      "width": 2,
+      "pairs": 67,
+      "count": 2584,
+      "rce_status": "EXACT",
+      "median_ms": {
+        "DSC_count_build": 2.565825,
+        "DSC_count_verify": 4.415777,
+        "conventional_known_chain_count": 0.00139,
+        "RCE_count_build": 1.920425,
+        "RCE_count_verify": 0.740301,
+        "NZR_count_build": 1179.415569,
+        "NZR_count_verify": 1315.551675,
+        "brute_truth_count": 344.794611
+      }
+    },
+    {
+      "n": 16,
+      "parity": true,
+      "rank": 8,
+      "width": 2,
+      "pairs": 23,
+      "count": 14080,
+      "rce_status": "EXACT",
+      "median_ms": {
+        "DSC_count_build": 2.545261,
+        "DSC_count_verify": 2.295125,
+        "conventional_known_chain_count": 0.000876,
+        "RCE_count_build": 8.752376,
+        "RCE_count_verify": 5.489077,
+        "NZR_count_build": 4.392126,
+        "NZR_count_verify": 9.595403,
+        "brute_truth_count": 906.040521
+      }
+    },
+    {
+      "n": 64,
+      "parity": false,
+      "rank": 64,
+      "width": 2,
+      "pairs": 363,
+      "count": 27777890035288,
+      "rce_status": "EXACT",
+      "median_ms": {
+        "DSC_count_build": 29.365562,
+        "DSC_count_verify": 51.690987,
+        "conventional_known_chain_count": 0.002391,
+        "RCE_count_build": 24.489066,
+        "RCE_count_verify": 26.001173
+      }
+    },
+    {
+      "n": 64,
+      "parity": true,
+      "rank": 32,
+      "width": 2,
+      "pairs": 163,
+      "count": 24493713157783552,
+      "rce_status": "HOLD: recognition proof-node budget",
+      "median_ms": {
+        "DSC_count_build": 22.148287,
+        "DSC_count_verify": 30.011388,
+        "conventional_known_chain_count": 0.001604
+      }
+    },
+    {
+      "n": 256,
+      "parity": false,
+      "rank": 256,
+      "width": 2,
+      "pairs": 1595,
+      "count": 370959230771131880927453318055001997489772178180790104,
+      "rce_status": "NOT_RUN",
+      "median_ms": {
+        "DSC_count_build": 415.755187,
+        "DSC_count_verify": 880.643356,
+        "conventional_known_chain_count": 0.00796
+      }
+    },
+    {
+      "n": 256,
+      "parity": true,
+      "rank": 128,
+      "width": 2,
+      "pairs": 771,
+      "count": 224257860916683758792562362929076055637849946654423951745262551040,
+      "rce_status": "NOT_RUN",
+      "median_ms": {
+        "DSC_count_build": 232.589765,
+        "DSC_count_verify": 488.711516,
+        "conventional_known_chain_count": 0.004276
+      }
+    }
+  ]
+}
