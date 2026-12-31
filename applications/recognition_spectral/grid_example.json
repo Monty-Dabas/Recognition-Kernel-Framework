@@ -1,0 +1,11 @@
+{
+  "samples": [
+    {"index":0,"residual":"-1"},
+    {"index":1,"residual":"-1"},
+    {"index":2,"residual":"0"},
+    {"index":3,"residual":"1"},
+    {"index":4,"residual":"1"}
+  ],
+  "candidate_moduli":[2,3,4,5],
+  "absolute_tolerance":"1/1000"
+}

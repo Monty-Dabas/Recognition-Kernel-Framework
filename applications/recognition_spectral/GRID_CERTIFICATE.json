@@ -1,0 +1,46 @@
+{
+  "checks": 23517,
+  "five_index_negative": {
+    "blind_vector": [
+      -1,
+      -1,
+      0,
+      1,
+      1
+    ],
+    "moduli": [
+      2,
+      3
+    ],
+    "nullity": 1,
+    "rank": 4
+  },
+  "graph_cases": 640,
+  "large_sparse_indices": {
+    "moduli": [
+      3,
+      4
+    ],
+    "occupied_bins": 5,
+    "rank": 4
+  },
+  "limits": "Exact finite signed rational coefficient model; declared support and metadata required. No universal signal, RH or hardware cost claim.",
+  "scale_control": {
+    "absolute_large": "1000",
+    "absolute_small": "1/1000000",
+    "same_relative": "1/1000000",
+    "threshold": "1/1000"
+  },
+  "six_index": {
+    "full_bins": 7,
+    "inverse_energy_factor": 12,
+    "minimum_channels": 6,
+    "moduli": [
+      3,
+      4
+    ],
+    "rank": 6,
+    "vectors": 729
+  },
+  "status": "PASS"
+}
