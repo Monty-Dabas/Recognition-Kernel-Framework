@@ -1,0 +1,37 @@
+{
+  "repeats": 5,
+  "variables": 16,
+  "mixed_affine_nonlinear": {
+    "count": 12,
+    "rank": 12,
+    "free_dimension": 4,
+    "defect_rank": 2,
+    "signatures": 4,
+    "dpll_proof_nodes": 63,
+    "median_ms": {
+      "zero_build": 1.810018,
+      "zero_verify": 2.221895,
+      "RCE_build": 3.894666,
+      "RCE_verify": 3.975219,
+      "truth_table": 468.769345
+    }
+  },
+  "affine_cycle": {
+    "count": 2,
+    "defect_rank": 0,
+    "median_ms": {
+      "zero_CNF_build": 2.086578,
+      "conventional_given_XOR_dense_count_only": 0.265618
+    }
+  },
+  "capacity_256": {
+    "clauses": 1012,
+    "rank": 252,
+    "free_dimension": 4,
+    "defect_rank": 2,
+    "signatures": 4,
+    "count": 12,
+    "single_run_build_ms": 851.383491,
+    "single_run_verify_ms": 850.22936
+  }
+}
