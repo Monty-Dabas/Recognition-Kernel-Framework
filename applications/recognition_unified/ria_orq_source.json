@@ -1,0 +1,292 @@
+{
+  "boxbod": {
+    "degree": 3,
+    "dimension": 2,
+    "heldout": {
+      "incubation_observations": [
+        [
+          7,
+          213
+        ],
+        [
+          10,
+          224
+        ]
+      ]
+    },
+    "mode": "exact_points",
+    "provenance": "NIST StRD BoxBOD observed pairs (incubation day, mg/L); numerical values treated as exact records ONLY for interpolation audit; not hard physical measurements or necessarily one trajectory. https://www.itl.nist.gov/div898/strd/nls/data/LINKS/DATA/BoxBOD.dat",
+    "schema": "recognition-source-free-relations/1",
+    "traces": {
+      "incubation_observations": [
+        [
+          1,
+          109
+        ],
+        [
+          2,
+          149
+        ],
+        [
+          3,
+          149
+        ],
+        [
+          5,
+          191
+        ]
+      ]
+    }
+  },
+  "circles": {
+    "degree": 2,
+    "dimension": 2,
+    "mode": "exact_points",
+    "provenance": "Controlled exact points on two circles; trajectory labels supplied.",
+    "schema": "recognition-source-free-relations/1",
+    "traces": {
+      "circle_1": [
+        [
+          "1",
+          "0"
+        ],
+        [
+          "0",
+          "1"
+        ],
+        [
+          "-1",
+          "0"
+        ],
+        [
+          "0",
+          "-1"
+        ],
+        [
+          "3/5",
+          "4/5"
+        ],
+        [
+          "-3/5",
+          "4/5"
+        ]
+      ],
+      "circle_2": [
+        [
+          "2",
+          "0"
+        ],
+        [
+          "0",
+          "2"
+        ],
+        [
+          "-2",
+          "0"
+        ],
+        [
+          "0",
+          "-2"
+        ],
+        [
+          "6/5",
+          "8/5"
+        ],
+        [
+          "-6/5",
+          "8/5"
+        ]
+      ]
+    }
+  },
+  "exact_boxes": {
+    "candidate": [
+      [
+        [
+          2,
+          0
+        ],
+        "1"
+      ],
+      [
+        [
+          0,
+          2
+        ],
+        "1"
+      ]
+    ],
+    "dimension": 2,
+    "mode": "interval_boxes",
+    "monomials": [
+      [
+        2,
+        0
+      ],
+      [
+        0,
+        2
+      ]
+    ],
+    "provenance": "Synthetic degenerate intervals on a circle; sample signature only.",
+    "schema": "recognition-source-free-relations/1",
+    "traces": {
+      "circle_1": [
+        [
+          [
+            "1",
+            "1"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "1"
+          ]
+        ],
+        [
+          [
+            "-1",
+            "-1"
+          ],
+          [
+            "0",
+            "0"
+          ]
+        ],
+        [
+          [
+            "0",
+            "0"
+          ],
+          [
+            "-1",
+            "-1"
+          ]
+        ],
+        [
+          [
+            "3/5",
+            "3/5"
+          ],
+          [
+            "4/5",
+            "4/5"
+          ]
+        ],
+        [
+          [
+            "-3/5",
+            "-3/5"
+          ],
+          [
+            "4/5",
+            "4/5"
+          ]
+        ]
+      ]
+    }
+  },
+  "lift": {
+    "degree": 1,
+    "dimension": 2,
+    "heldout": {
+      "a": [
+        [
+          1,
+          1
+        ]
+      ],
+      "b": [
+        [
+          2,
+          1
+        ]
+      ]
+    },
+    "mode": "exact_points",
+    "provenance": "Synthetic exact sample grouping with heldout ambiguity.",
+    "schema": "recognition-source-free-relations/1",
+    "traces": {
+      "a": [
+        [
+          0,
+          0
+        ]
+      ],
+      "b": [
+        [
+          1,
+          0
+        ]
+      ]
+    }
+  },
+  "noise": {
+    "candidate": [
+      [
+        [
+          1,
+          0
+        ],
+        "1"
+      ]
+    ],
+    "dimension": 2,
+    "mode": "interval_boxes",
+    "monomials": [
+      [
+        1,
+        0
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "provenance": "Synthetic state intervals for one trace, hard bounds by construction.",
+    "schema": "recognition-source-free-relations/1",
+    "traces": {
+      "a": [
+        [
+          [
+            "-1/10",
+            "1/10"
+          ],
+          [
+            "-1/10",
+            "1/10"
+          ]
+        ],
+        [
+          [
+            "9/10",
+            "11/10"
+          ],
+          [
+            "-1/10",
+            "1/10"
+          ]
+        ],
+        [
+          [
+            "-1/10",
+            "1/10"
+          ],
+          [
+            "9/10",
+            "11/10"
+          ]
+        ]
+      ]
+    }
+  }
+}
