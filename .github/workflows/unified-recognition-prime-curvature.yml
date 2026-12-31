@@ -1,0 +1,15 @@
+name: Unified recognition prime critical-line curvature
+on:
+  push:
+  pull_request:
+jobs:
+  exact-prime-curvature:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -Bm applications.recognition_unified.prime_curvature_replay --verify
+      - run: python -OBm applications.recognition_unified.prime_curvature_replay --verify
+      - run: python -Bm applications.recognition_unified.prime_curvature_replay --benchmark --pairs 5 --repeats 1
