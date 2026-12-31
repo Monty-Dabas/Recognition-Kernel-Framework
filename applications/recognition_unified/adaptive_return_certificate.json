@@ -1,0 +1,111 @@
+{
+  "capacity": [
+    {
+      "clauses": 36,
+      "logical": 2,
+      "pair_checks": 108,
+      "residual_clauses": 0,
+      "residual_width": 0,
+      "steps": 2,
+      "variables": 8
+    },
+    {
+      "clauses": 216,
+      "logical": 4,
+      "pair_checks": 1512,
+      "residual_clauses": 0,
+      "residual_width": 0,
+      "steps": 6,
+      "variables": 16
+    },
+    {
+      "clauses": 1008,
+      "logical": 8,
+      "pair_checks": 15120,
+      "residual_clauses": 0,
+      "residual_width": 0,
+      "steps": 14,
+      "variables": 32
+    },
+    {
+      "clauses": 2376,
+      "logical": 12,
+      "pair_checks": 54648,
+      "residual_clauses": 0,
+      "residual_width": 0,
+      "steps": 22,
+      "variables": 48
+    },
+    {
+      "clauses": 6840,
+      "logical": 20,
+      "pair_checks": 266760,
+      "residual_clauses": 0,
+      "residual_width": 0,
+      "steps": 38,
+      "variables": 80
+    }
+  ],
+  "checks": {
+    "DSC_hold": 1,
+    "RIA": 2,
+    "SRB_obstruction": 78,
+    "adaptive_decision": 524,
+    "arity_hold": 1,
+    "block_completion": 12,
+    "block_projection": 4,
+    "budget_hold": 1,
+    "conflict_count": 1,
+    "conflict_shape": 1,
+    "count_certificate": 524,
+    "count_restoration": 1,
+    "degree_distribution": 1,
+    "dense_capacity": 5,
+    "dense_decision": 5,
+    "dense_no_conflict": 5,
+    "dense_witness": 5,
+    "direct_baseline": 524,
+    "empty": 2,
+    "frozen": 1,
+    "full_affine_hull": 2,
+    "independent_projection": 524,
+    "linear_obstruction": 78,
+    "nonlinear_compatibility": 78,
+    "nonlinear_degree": 78,
+    "obstruction_count": 78,
+    "orbit_both": 10204,
+    "orbit_count": 524,
+    "orbit_support": 10204,
+    "selector": 2136,
+    "tamper": 4
+  },
+  "schema": "ANR-1",
+  "selector_degrees": {
+    "4": {
+      "2": 15
+    },
+    "6": {
+      "2": 37,
+      "3": 26
+    }
+  },
+  "sha256": {
+    "ADAPTIVE_RETURN.md": "ddbef765dec43352ae5bc20c38a91b76c4d5fdb04672111793322c041ffe3ec8",
+    "adaptive_return.py": "5e9b177e596c06970107ff120e5e782afcb64969f8fcea6e584a58b4871fb96e",
+    "adaptive_return_example.json": "098f6930f927714a9ff1546ead70d122d3b23b8f78c48b174744940f36357ee4",
+    "adaptive_return_replay.py": "87bb4feed0d35788bf3d895fd529424f5e4c7e52a85b4f803d441319dd1b18e3",
+    "complexity.py": "be291abda33dd80ad415674f525bafd1f0d32881689274d3167c5f16031955de",
+    "compositional.py": "f284772f062d9fb434d96d44e22a8faf99455f43c4b426cd1c00ed51a8da7cdb",
+    "decision_seam.py": "cdf2791ef6a12b32a991517ffc1a050e9374b2a9e9bab887ff4019b9e7de4104",
+    "decision_seam_replay.py": "61ffaf4a52c5c12057d3f3865f54ec3baa3ef43b78f2f190c99c14d4dd4b95a0",
+    "demand_nonlinear.py": "8638444c1b22e6c47b4599e08e750b456304dee66628e936fdb3364e5d8dff1f",
+    "nonlinear.py": "6d48883ad5d28640c98aaf220b7218e41c002d68b552218057d160d2f4c659a0",
+    "nonlinear_integer.py": "5726de8b4c956fe6ef01e480293be80ffb01405b9a05ff7d9134bc665f6370d1",
+    "prime_curvature.py": "3fdfc901bd408ab151315ebb949401d5f9ed254f55d11f41ab50412d0c36da7d",
+    "semantic_boundary.py": "9be2b2fa5d29395ef110bc45aa53597e3b02fc979708f6be1e339b0ce0c3d81c",
+    "semantic_boundary_replay.py": "c8869750a02d8fb9cb5eb9c589620161e20dae312f7c82775913806c918f81d9",
+    "zero_recognition.py": "55d1530d1f2c30097a249337908559f4da426f42df5de3a086b3b0fd85c2ec84",
+    "zero_recognition_replay.py": "126be9cb8cc6148dd2bffd69e332feee0d5eac2670e8cfa5b071de1f07292126"
+  },
+  "total": 25608
+}
