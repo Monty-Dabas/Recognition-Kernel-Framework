@@ -1,0 +1,21 @@
+{
+  "counts": {
+    "energy": 64,
+    "late_return": 44,
+    "layers": 169,
+    "memory": 2564,
+    "negative": 25,
+    "ranks": 20,
+    "repair": 80,
+    "returns": 340,
+    "trajectory": 1698
+  },
+  "schema": "URE_ADAPTIVE_NONLINEAR_0.2",
+  "scope": "exact finite polynomial coefficient cut, switched memory, conditional isometry",
+  "source_sha256": {
+    "adaptive_nonlinear.py": "f2f5fca94b39bc2ea33a03c230f2c4f819112cb6bbbc6d7eff479828f95c9af1",
+    "adaptive_nonlinear_replay.py": "c0ea410510ba729cfb8e565d0564ab6cdf739eda4e9b68ed52657b9216ab5fcf",
+    "nonlinear.py": "6d48883ad5d28640c98aaf220b7218e41c002d68b552218057d160d2f4c659a0"
+  },
+  "total": 5004
+}
