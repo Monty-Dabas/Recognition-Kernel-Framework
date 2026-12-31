@@ -8,13 +8,13 @@ import time
 from dataclasses import replace, asdict
 from fractions import Fraction as Q
 from functools import lru_cache
-from itertools import product
+from itertools import product, combinations
 from pathlib import Path
 from .nonlinear import Hold
 from .adaptive_nonlinear_replay import check,raises,var,plus,apply,evaluate
 from .demand_nonlinear import compile_demand
 from .compositional import Circuit,compile_trace
-from .complexity import solve,verify,frontier_width,Node,Result
+from .complexity import solve,verify,frontier_width,Node,Result,grid_family,grid_midpoint_witness
 from .ria import recognize,recognize_traces
 
 HERE=Path(__file__).resolve().parent
@@ -171,6 +171,32 @@ def replay():
         ck(frontier_width(v,f)==m and verify(v,f,r)==3**m,'width')
         v,f=pairs(m);r=solve(v,f,mode='ordered')
         ck(frontier_width(v,f)==1 and len(r.nodes)<=4*m+1 and verify(v,f,r)==3**m,'width')
+    # Every balanced cut of 2x2 and 4x4, not merely a sampled variable order.
+    # Confirm greedy crossing induced matching and the direct distinguishing
+    # assignment for each subset of its assigned endpoints.
+    for side in (2,4,6,8):
+        v,edges=grid_family(side);half=len(v)//2
+        cuts=combinations(v,half) if side<=4 else (rng.sample(v,half) for _ in range(48))
+        original={frozenset(e) for e in edges}
+        for cut in cuts:
+            a=set(cut);b=set(v)-a
+            cross,matching=grid_midpoint_witness(side,cut)
+            ck(len(cross)>=side//2 and len(matching)*40>=len(cross),'width')
+            ck(set(cross)=={(u,w) if u in a else (w,u) for u,w in edges if (u in a)!=(w in a)},'width')
+            endpoints=[x for edge in matching for x in edge]
+            ck(len(endpoints)==len(set(endpoints)) and all(u in a and w in b and frozenset((u,w)) in original for u,w in matching)
+               and {e for e in original if e<=set(endpoints)}=={frozenset(e) for e in matching},'width')
+            # For selected f_a=false, evaluating at a future assignment with
+            # only matched b_j false distinguishes whether a_j was selected.
+            # Test the empty subset, singletons, full subset, and all subsets
+            # for exhaustive small grids; large sampled cuts use signed masks.
+            masks=range(1<<len(matching)) if side<=4 else [0,(1<<len(matching))-1]+[1<<i for i in range(len(matching))]
+            for mask in masks:
+                false_a={u for i,(u,w) in enumerate(matching) if mask>>i&1}
+                for i,(u,w) in enumerate(matching):
+                    false_set=false_a|{w}
+                    truth=all(not (s in false_set and t in false_set) for s,t in edges)
+                    ck(truth==(not bool(mask>>i&1)),'width')
     v,f=pairs(6);r=solve(v,f,mode='ordered');tree=solve(v,f,mode='ordered',memo=False)
     ck(r.count==tree.count and len(r.nodes)<len(tree.nodes) and verify(v,f,tree)==r.count,'proof')
     # Tampered counts/edges/formula and resource gates.
