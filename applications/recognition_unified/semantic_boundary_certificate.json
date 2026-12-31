@@ -1,0 +1,84 @@
+{
+  "capacity": [
+    {
+      "attempts": 3,
+      "clauses": 24,
+      "logical": 4,
+      "rank": 0,
+      "returns": 3,
+      "seam_width": 0,
+      "variables": 8
+    },
+    {
+      "attempts": 7,
+      "clauses": 112,
+      "logical": 8,
+      "rank": 0,
+      "returns": 7,
+      "seam_width": 0,
+      "variables": 16
+    },
+    {
+      "attempts": 15,
+      "clauses": 480,
+      "logical": 16,
+      "rank": 0,
+      "returns": 15,
+      "seam_width": 0,
+      "variables": 32
+    },
+    {
+      "attempts": 23,
+      "clauses": 1104,
+      "logical": 24,
+      "rank": 0,
+      "returns": 23,
+      "seam_width": 0,
+      "variables": 48
+    }
+  ],
+  "checks": {
+    "DSC_decision": 562,
+    "RIA": 2,
+    "budget_hold": 1,
+    "certificate": 562,
+    "conventional_decision": 562,
+    "count_not_preserved": 1,
+    "decision": 562,
+    "dense_capacity": 4,
+    "dense_decision": 4,
+    "dense_witness": 4,
+    "fixed_point": 1,
+    "frozen": 1,
+    "global_retraction": 272,
+    "leakage_rank": 191,
+    "local_retraction": 272,
+    "obstruction_anchor": 2016,
+    "obstruction_span": 63,
+    "obstruction_synthesis": 63,
+    "old_DSC_hold": 1,
+    "seam_rank_drop": 400,
+    "synthesis": 200,
+    "synthesis_anchor": 81,
+    "synthesis_return": 81,
+    "tamper": 6
+  },
+  "schema": "SRB-1",
+  "sha256": {
+    "SEMANTIC_BOUNDARY.md": "b3fce8cf980afd1ee003dc02e93b1ca5385fa9521e5094b0329c5f557a3afb0f",
+    "complexity.py": "be291abda33dd80ad415674f525bafd1f0d32881689274d3167c5f16031955de",
+    "compositional.py": "f284772f062d9fb434d96d44e22a8faf99455f43c4b426cd1c00ed51a8da7cdb",
+    "decision_seam.py": "cdf2791ef6a12b32a991517ffc1a050e9374b2a9e9bab887ff4019b9e7de4104",
+    "decision_seam_replay.py": "61ffaf4a52c5c12057d3f3865f54ec3baa3ef43b78f2f190c99c14d4dd4b95a0",
+    "demand_nonlinear.py": "8638444c1b22e6c47b4599e08e750b456304dee66628e936fdb3364e5d8dff1f",
+    "nonlinear.py": "6d48883ad5d28640c98aaf220b7218e41c002d68b552218057d160d2f4c659a0",
+    "nonlinear_integer.py": "5726de8b4c956fe6ef01e480293be80ffb01405b9a05ff7d9134bc665f6370d1",
+    "prime_curvature.py": "3fdfc901bd408ab151315ebb949401d5f9ed254f55d11f41ab50412d0c36da7d",
+    "semantic_boundary.py": "9be2b2fa5d29395ef110bc45aa53597e3b02fc979708f6be1e339b0ce0c3d81c",
+    "semantic_boundary_example.json": "8eae7a0e49b0597003d07a76ed0ff27391b14dc7cf8f3f5b3dc94d9c20285d9d",
+    "semantic_boundary_replay.py": "c8869750a02d8fb9cb5eb9c589620161e20dae312f7c82775913806c918f81d9",
+    "zero_recognition.py": "55d1530d1f2c30097a249337908559f4da426f42df5de3a086b3b0fd85c2ec84",
+    "zero_recognition_replay.py": "126be9cb8cc6148dd2bffd69e332feee0d5eac2670e8cfa5b071de1f07292126"
+  },
+  "total": 5912
+}
