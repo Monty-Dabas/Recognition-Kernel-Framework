@@ -1,5 +1,7 @@
 # Recognition Kernel Framework
 
+**31 December — [Adaptive Nonlinear Recognition Engine v0.2](applications/recognition_unified/ADAPTIVE_NONLINEAR.md).** Exact polynomial observation layers, minimum current-state repair with cached recipe, switched complementary first returns and preparation-aware minimum hidden memory; AEG/CRF/IMC source-linked. 5,004 exact checks; 64-variable synthetic known-action subset: 32→2 features, local timings beat full replay but not specialized conventional reduced recurrence. No physical energy or action-authorization claim.
+
 **31 December — [URE v1.2 scalable exact sparse specialization](applications/recognition_unified/SCALABLE.md).** 1,024–8,192 row-monomial coordinates, exact all-future memory, minimum weighted acquisition, full-space spectral norm and consistency checks. Local 100-step pilot: 75% fewer coordinates and 3.5–3.7x faster than optimized full sparse baseline in partial-visibility cases; optimized reduced baseline approximately ties. Connected-cycle no-saving control; arbitrary coupled rows unsupported. No measured joules.
 
 **31 December — URE v1.1: [sparse exact execution](applications/recognition_unified/FAST.md) and [typed/guarded transitions](applications/recognition_unified/TYPED.md).** Integer sparse kernels preserve v1.0 gates; 4,800 exact matched reads; 661 typed-path outputs and 4,608 guarded-state pair checks. No production authorization or general speed/energy claim.
