@@ -1,0 +1,45 @@
+{
+  "cases": [
+    {
+      "compile_ms": 0.433,
+      "exact_outputs_per_arm": 5000,
+      "median_ms": {
+        "conventional_reduced": 2.446,
+        "full_direct": 10.089,
+        "nonlinear_ure": 18.142
+      },
+      "n": 8,
+      "rank": 2,
+      "repeats": 5,
+      "steps": 1000
+    },
+    {
+      "compile_ms": 0.886,
+      "exact_outputs_per_arm": 5000,
+      "median_ms": {
+        "conventional_reduced": 1.877,
+        "full_direct": 22.02,
+        "nonlinear_ure": 17.478
+      },
+      "n": 32,
+      "rank": 2,
+      "repeats": 5,
+      "steps": 1000
+    },
+    {
+      "compile_ms": 3.103,
+      "exact_outputs_per_arm": 5000,
+      "median_ms": {
+        "conventional_reduced": 1.861,
+        "full_direct": 35.588,
+        "nonlinear_ure": 16.712
+      },
+      "n": 64,
+      "rank": 2,
+      "repeats": 5,
+      "steps": 1000
+    }
+  ],
+  "python": "3.12.16",
+  "scope": "local synthetic rational replay; output equality only; not joules"
+}
