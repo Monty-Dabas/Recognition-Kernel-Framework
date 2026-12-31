@@ -1,0 +1,97 @@
+{
+  "cases": [
+    {
+      "acquire_update_read_median_ns": {
+        "full": 55836954,
+        "reduced": 17498157,
+        "ure": 15713423
+      },
+      "compile_median_ns": {
+        "full": 30436057,
+        "reduced": 19189197,
+        "ure": 27992989
+      },
+      "connected_cycle": false,
+      "dimension": 1024,
+      "matched_scalar_outputs": 400,
+      "replay_peak_python_bytes": {
+        "full": 75984,
+        "reduced": 41280,
+        "ure": 41472
+      },
+      "retained": 256,
+      "steps": 100
+    },
+    {
+      "acquire_update_read_median_ns": {
+        "full": 107282103,
+        "reduced": 29689763,
+        "ure": 30541549
+      },
+      "compile_median_ns": {
+        "full": 72152360,
+        "reduced": 41478705,
+        "ure": 68351656
+      },
+      "connected_cycle": false,
+      "dimension": 4096,
+      "matched_scalar_outputs": 1600,
+      "replay_peak_python_bytes": {
+        "full": 286448,
+        "reduced": 162048,
+        "ure": 162240
+      },
+      "retained": 1024,
+      "steps": 100
+    },
+    {
+      "acquire_update_read_median_ns": {
+        "full": 208079613,
+        "reduced": 57617846,
+        "ure": 56199441
+      },
+      "compile_median_ns": {
+        "full": 129928598,
+        "reduced": 76445342,
+        "ure": 122039279
+      },
+      "connected_cycle": false,
+      "dimension": 8192,
+      "matched_scalar_outputs": 3200,
+      "replay_peak_python_bytes": {
+        "full": 566544,
+        "reduced": 321760,
+        "ure": 321952
+      },
+      "retained": 2048,
+      "steps": 100
+    },
+    {
+      "acquire_update_read_median_ns": {
+        "full": 29259065,
+        "reduced": 30707063,
+        "ure": 32592060
+      },
+      "compile_median_ns": {
+        "full": 13970063,
+        "reduced": 15859326,
+        "ure": 11976464
+      },
+      "connected_cycle": true,
+      "dimension": 1024,
+      "matched_scalar_outputs": 1600,
+      "replay_peak_python_bytes": {
+        "full": 145296,
+        "reduced": 151912,
+        "ure": 145488
+      },
+      "retained": 1024,
+      "steps": 100
+    }
+  ],
+  "machine": "x86_64",
+  "physical_joules_measured": false,
+  "python": "3.12.16",
+  "repeats": 3,
+  "steps": 100
+}

@@ -1,0 +1,43 @@
+{
+  "implementation_sha256": "1e603c9ebff08a648a9caa6b259161de28900a54cb1ac56f965f1bd9ec0f45b9",
+  "large": [
+    {
+      "connected_cycle": false,
+      "dimension": 1024,
+      "retained": 256,
+      "scalar_outputs": 160
+    },
+    {
+      "connected_cycle": false,
+      "dimension": 4096,
+      "retained": 1024,
+      "scalar_outputs": 640
+    },
+    {
+      "connected_cycle": false,
+      "dimension": 8192,
+      "retained": 2048,
+      "scalar_outputs": 1280
+    },
+    {
+      "connected_cycle": true,
+      "dimension": 1024,
+      "retained": 1024,
+      "scalar_outputs": 640
+    }
+  ],
+  "large_inconsistency_controls": 4,
+  "other_negative_controls": 9,
+  "physical_joules_measured": false,
+  "schema": "ure-scalable/1",
+  "small_dense_crosschecks": 243,
+  "small_scalar_outputs": 1080,
+  "weighted_repair": {
+    "catalogue_offers": 1536,
+    "dimension": 4096,
+    "matched_outputs": 1024,
+    "minimum_cost_units": 512,
+    "minimum_extra": 512,
+    "target_rank": 1024
+  }
+}
