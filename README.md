@@ -1,5 +1,7 @@
 # Recognition Kernel Framework
 
+**[31 December — Flagship commercial and technical portfolio](applications/recognition_ops/FLAGSHIP_COMMERCIAL_PORTFOLIO.md).** Source-linked product roadmap for 30 unchanged contracts across 15 domains, with exact streaming receipt replay, matched conventional tally/hash baseline, negative controls and evidence-level milestones. AI and CALCE algorithm upgrades linked; no physical joule, mainnet, field superiority or revenue claim.
+
 **[31 December — Circular recognition and exact relative checkpoints](applications/recognition_ops/CRD_APPLICATION_CHECKPOINTS.md).** All 30 existing evaluator contracts tested over 480 synthetic category sequences. Given a shared total and fixed codebook, a two-category histogram has 8 additional payload bytes vs 16 raw (matched conventional omission ties). Exact G3 signed reconstruction and order-loss/overhead controls. No log deletion, automatic authorization, field or energy claim.
 
 
