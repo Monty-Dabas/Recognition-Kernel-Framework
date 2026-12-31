@@ -1,0 +1,21 @@
+{
+  "exact_and_diagnostic_checks": 10963,
+  "limits": [
+    "term and channel counts, not bytes or hardware measurements",
+    "no novelty claim over standard residual sparsity, rank or FFT",
+    "finite queries can miss signals; no RH inference"
+  ],
+  "status": "PASS",
+  "synthetic": {
+    "direct_terms_4_queries": 256,
+    "discard_error": "0",
+    "fft_diagnostic_max_absolute_error": "5.51e-16",
+    "matched_sparse_terms_4_queries": 12,
+    "quarter_bank_channels": 4,
+    "raw_indices": 64,
+    "repeated_query_channels": 4,
+    "repeated_query_output_scalars": 24,
+    "retained_nonzero": 3,
+    "sparse_terms_4_queries": 12
+  }
+}
