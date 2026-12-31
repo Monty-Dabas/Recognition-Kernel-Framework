@@ -1,0 +1,57 @@
+{
+  "repeats": 3,
+  "results": [
+    {
+      "blocks": 2,
+      "variables": 8,
+      "clauses": 36,
+      "steps": 2,
+      "DSC": "EXACT",
+      "median_ms": {
+        "ANR_build": 0.623876,
+        "ANR_verify": 7.846599,
+        "conventional_DPLL_checked_witness": 0.200389,
+        "DSC_build": 10.576257,
+        "DSC_verify": 10.273527
+      }
+    },
+    {
+      "blocks": 4,
+      "variables": 16,
+      "clauses": 216,
+      "steps": 6,
+      "DSC": "EXACT",
+      "median_ms": {
+        "ANR_build": 8.747099,
+        "ANR_verify": 48.705908,
+        "conventional_DPLL_checked_witness": 2.728639,
+        "DSC_build": 262.492625,
+        "DSC_verify": 358.972078
+      }
+    },
+    {
+      "blocks": 8,
+      "variables": 32,
+      "clauses": 1008,
+      "steps": 14,
+      "DSC": "HOLD: seam width budget",
+      "median_ms": {
+        "ANR_build": 62.708549,
+        "ANR_verify": 252.319907,
+        "conventional_DPLL_checked_witness": 23.343056
+      }
+    },
+    {
+      "blocks": 20,
+      "variables": 80,
+      "clauses": 6840,
+      "steps": 38,
+      "DSC": "NOT_RUN",
+      "median_ms": {
+        "ANR_build": 1191.595378,
+        "ANR_verify": 2934.831022,
+        "conventional_DPLL_checked_witness": 506.768247
+      }
+    }
+  ]
+}
