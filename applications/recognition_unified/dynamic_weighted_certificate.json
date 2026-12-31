@@ -1,0 +1,87 @@
+{
+  "capacity": [
+    {
+      "blocks": 8,
+      "buckets": 0,
+      "clauses": 360,
+      "count": 1638400000,
+      "reductions": 8,
+      "topology": "leaf",
+      "variables": 32
+    },
+    {
+      "blocks": 40,
+      "buckets": 0,
+      "clauses": 7560,
+      "count": 1027586946672434798500249600000000000000000000,
+      "reductions": 40,
+      "topology": "leaf",
+      "variables": 160
+    },
+    {
+      "blocks": 8,
+      "buckets": 0,
+      "clauses": 504,
+      "count": 1269760000,
+      "reductions": 8,
+      "topology": "sun",
+      "variables": 32
+    },
+    {
+      "blocks": 36,
+      "buckets": 0,
+      "clauses": 6804,
+      "count": 24644850082475960958976000000000000000000,
+      "reductions": 36,
+      "topology": "sun",
+      "variables": 144
+    }
+  ],
+  "checks": {
+    "IWM_count": 500,
+    "RCE_count": 500,
+    "RIA_count": 2,
+    "count_certificate": 500,
+    "degree_two": 2,
+    "family_baseline": 4,
+    "five_vertex_graph": 1024,
+    "frozen": 1,
+    "heterogeneous_graph": 64,
+    "hidden_clique_count": 4,
+    "interleaved": 4,
+    "noninteger_scale": 1,
+    "old_IWM_hold": 2,
+    "perfect_order": 80,
+    "pointwise_context": 2466,
+    "private_cycle_hold": 1,
+    "rational_replay": 240,
+    "residual_cycle": 1,
+    "simplicial_context_count": 240,
+    "tamper": 6,
+    "zero_propagation": 4
+  },
+  "schema": "DWC-1",
+  "sha256": {
+    "DYNAMIC_WEIGHTED.md": "6264713de4d90bb1b4ae93308d6aea0648e7d44d11727f24cb2a02c735fb3ee7",
+    "adaptive_return.py": "5e9b177e596c06970107ff120e5e782afcb64969f8fcea6e584a58b4871fb96e",
+    "adaptive_return_replay.py": "87bb4feed0d35788bf3d895fd529424f5e4c7e52a85b4f803d441319dd1b18e3",
+    "complexity.py": "be291abda33dd80ad415674f525bafd1f0d32881689274d3167c5f16031955de",
+    "compositional.py": "f284772f062d9fb434d96d44e22a8faf99455f43c4b426cd1c00ed51a8da7cdb",
+    "decision_seam.py": "cdf2791ef6a12b32a991517ffc1a050e9374b2a9e9bab887ff4019b9e7de4104",
+    "decision_seam_replay.py": "61ffaf4a52c5c12057d3f3865f54ec3baa3ef43b78f2f190c99c14d4dd4b95a0",
+    "demand_nonlinear.py": "8638444c1b22e6c47b4599e08e750b456304dee66628e936fdb3364e5d8dff1f",
+    "dynamic_weighted.py": "8417760bba10a327d72676ceb2f8486f134a8dfc208e8455c22a98a531304042",
+    "dynamic_weighted_example.json": "858b0e41ade7db1d47c620e85e8ce97f9fb744122c89822ecf4cb63272f2cb01",
+    "dynamic_weighted_replay.py": "f1d9d18d3a26933514fdc36ecfbcc93431a6d8aee2ddb9e1fc30d212e923e5bb",
+    "nonlinear.py": "6d48883ad5d28640c98aaf220b7218e41c002d68b552218057d160d2f4c659a0",
+    "nonlinear_integer.py": "5726de8b4c956fe6ef01e480293be80ffb01405b9a05ff7d9134bc665f6370d1",
+    "prime_curvature.py": "3fdfc901bd408ab151315ebb949401d5f9ed254f55d11f41ab50412d0c36da7d",
+    "semantic_boundary.py": "9be2b2fa5d29395ef110bc45aa53597e3b02fc979708f6be1e339b0ce0c3d81c",
+    "semantic_boundary_replay.py": "c8869750a02d8fb9cb5eb9c589620161e20dae312f7c82775913806c918f81d9",
+    "weighted_memory.py": "34abda99a045a26758c2c5701fa3ef005cab394f3be9038dd26ccce51bf73174",
+    "weighted_memory_replay.py": "a7fcd781da103205a9997acd278461b4473a14ffd14d74ab121a7380df6bed24",
+    "zero_recognition.py": "55d1530d1f2c30097a249337908559f4da426f42df5de3a086b3b0fd85c2ec84",
+    "zero_recognition_replay.py": "126be9cb8cc6148dd2bffd69e332feee0d5eac2670e8cfa5b071de1f07292126"
+  },
+  "total": 5646
+}
