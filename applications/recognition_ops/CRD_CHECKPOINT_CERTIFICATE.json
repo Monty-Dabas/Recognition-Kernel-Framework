@@ -1,0 +1,260 @@
+{
+  "contract_words": 480,
+  "contracts": 30,
+  "g3_signed_cases": 7,
+  "matched_optimum_ties": true,
+  "negative_controls": 7,
+  "physical_joules_measured": false,
+  "release_authorized": false,
+  "rows": {
+    "agriculture.irrigation_excess": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "agriculture.soil_sample_link": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "ai.claim_source_link": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "ai.sum_reconciliation": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "climate.model_spread": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "climate.storm_outcome": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "disaster.flood_warning_outcome": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "disaster.slope_displacement": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "environment.air_quality_error": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "environment.emissions_balance": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "finance.duplicate_transaction_id": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "finance.stress_forecast_error": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "food.assay_batch_link": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "food.cold_chain_excursion": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "food_security.crop_forecast_error": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "food_security.inventory_balance": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "grid.capacity_change": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "grid.warning_outcome": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "health.monitoring_gap": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "health.report_evidence_link": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "logistics.custody_sequence": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "logistics.delivery_delay": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "quantum.error_count_excess": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "quantum.shot_reconciliation": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "research.calibration_link": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "research.product_reconciliation": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "security.issuer_sequence": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "security.transcript_binding": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "water.groundwater_forecast_error": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    },
+    "water.paired_lab_difference": {
+      "history_order_not_recoverable": true,
+      "matched_conventional_bytes": 8,
+      "raw_histogram_bytes_excluding_shared_metadata": 16,
+      "receipt_classes": 2,
+      "relative_payload_bytes_excluding_shared_metadata": 8,
+      "words": 16
+    }
+  },
+  "schema": "crd-additive-checkpoints/1",
+  "shared_metadata_excluded": true,
+  "source_sha256": {
+    "contracts.py": "992b5dc69649931e3a28625ecf140c62e3505250030ba54c35422c71919f93f5",
+    "crd_checkpoint.py": "0b66c2205690596684774d60995bede7d91ae13743ce8b7c62cc05b64b4cbef2",
+    "crd_checkpoint_replay.py": "e79d5cfb7566adb2fd46908b223d1c2a81d80fe2d6345d8f040c2a161d2a6390",
+    "test_contracts.py": "0ed42410b44ca365874879545ea93da3cfcd964680f802f19b1937f852eef468",
+    "test_phase2_planner.py": "29d0b0d3e9608e3e5e88fbda594632b686de0779f66a7c40b19f53c8b45555e0"
+  }
+}

@@ -1,0 +1,29 @@
+name: CRD application checkpoint replay
+on:
+  pull_request:
+    paths:
+      - 'applications/recognition_ops/**'
+      - '.github/workflows/crd-application-checkpoints.yml'
+      - 'GLOBAL_APPLICATIONS.md'
+      - 'README.md'
+  push:
+    branches: [main]
+    paths:
+      - 'applications/recognition_ops/**'
+      - '.github/workflows/crd-application-checkpoints.yml'
+      - 'GLOBAL_APPLICATIONS.md'
+      - 'README.md'
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          persist-credentials: false
+      - run: |
+          python -B -m applications.recognition_ops.crd_checkpoint_replay
+          python -OB -m applications.recognition_ops.crd_checkpoint_replay
+          python -B -m unittest applications.recognition_ops.test_contracts applications.recognition_ops.test_phase2_planner
