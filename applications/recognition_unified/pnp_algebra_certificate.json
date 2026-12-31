@@ -1,0 +1,26 @@
+{
+  "checks": {
+    "circuit": 800,
+    "identity": 9,
+    "negative": 10,
+    "proof": 1117,
+    "ria": 80,
+    "solver": 1668,
+    "trace": 314,
+    "width": 24
+  },
+  "schema": "recognition-pnp-algebra-1",
+  "sha256": {
+    "complexity.py": "76f915391d7397abdb7e70104ce3a86e1a8e5e097bdc9e2e7c17a87c95db2861",
+    "compositional.py": "f284772f062d9fb434d96d44e22a8faf99455f43c4b426cd1c00ed51a8da7cdb",
+    "demand_nonlinear.py": "8638444c1b22e6c47b4599e08e750b456304dee66628e936fdb3364e5d8dff1f",
+    "nonlinear.py": "6d48883ad5d28640c98aaf220b7218e41c002d68b552218057d160d2f4c659a0",
+    "nonlinear_integer.py": "5726de8b4c956fe6ef01e480293be80ffb01405b9a05ff7d9134bc665f6370d1",
+    "pnp_algebra_replay.py": "20e590dc56d64c7060e9e974a6e16a7fed734f1ca87be4aa072f527d5b9cc945",
+    "pnp_example_proofs.json": "a802c50f241aa7d6d559ec84d5aabd195e42a08e91c85ad169f0a11b735215f4",
+    "ria.py": "7beb49d8c3625cc9e38fe71b4cf8b51f5a48161ecdd5a5787e878c08f23c0bf9",
+    "ria_bell_source.json": "3657056d5207456e9d6c174c82a7b8995fa0b9d1dff820ec7853badfceff472d",
+    "ria_orq_source.json": "14121a50c20791a40eb2571609b8547a572f7a7a1c97a05e0e98fbdad6aaf767"
+  },
+  "total": 4022
+}
