@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "adaptive": 3200,
+    "high_degree": 42,
+    "kernel": 404,
+    "memory": 3200,
+    "negative": 260,
+    "rank": 11,
+    "repair": 60,
+    "trajectory": 479
+  },
+  "schema": "nonlinear-demand-v0.3",
+  "sha256": {
+    "adaptive_nonlinear.py": "f2f5fca94b39bc2ea33a03c230f2c4f819112cb6bbbc6d7eff479828f95c9af1",
+    "demand_nonlinear.py": "8638444c1b22e6c47b4599e08e750b456304dee66628e936fdb3364e5d8dff1f",
+    "demand_nonlinear_replay.py": "f97b653e509f109dbf93e6578fb45b7b9c75a139c71891f8f24d3417c11e6221",
+    "nonlinear.py": "6d48883ad5d28640c98aaf220b7218e41c002d68b552218057d160d2f4c659a0",
+    "nonlinear_integer.py": "5726de8b4c956fe6ef01e480293be80ffb01405b9a05ff7d9134bc665f6370d1"
+  },
+  "total": 7656
+}
