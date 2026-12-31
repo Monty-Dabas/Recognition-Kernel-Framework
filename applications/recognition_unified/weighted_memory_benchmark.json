@@ -1,0 +1,67 @@
+{
+  "repeats": 3,
+  "results": [
+    {
+      "blocks": 2,
+      "variables": 8,
+      "clauses": 36,
+      "count": 220,
+      "generic": "EXACT",
+      "RCE": "EXACT",
+      "median_ms": {
+        "IWM_build": 0.827287,
+        "IWM_verify": 8.327025,
+        "conventional_given_graph_count": 0.034384,
+        "generic_quotient_build": 1.513121,
+        "generic_quotient_verify": 6.61027,
+        "RCE_build": 1.215337,
+        "RCE_verify": 0.678905
+      }
+    },
+    {
+      "blocks": 4,
+      "variables": 16,
+      "clauses": 216,
+      "count": 34000,
+      "generic": "EXACT",
+      "RCE": "EXACT",
+      "median_ms": {
+        "IWM_build": 2.763621,
+        "IWM_verify": 39.217628,
+        "conventional_given_graph_count": 0.013335,
+        "generic_quotient_build": 3.080457,
+        "generic_quotient_verify": 36.503074,
+        "RCE_build": 113.178877,
+        "RCE_verify": 62.116071
+      }
+    },
+    {
+      "blocks": 8,
+      "variables": 32,
+      "clauses": 1008,
+      "count": 580000000,
+      "generic": "EXACT",
+      "RCE": "NOT_RUN",
+      "median_ms": {
+        "IWM_build": 14.130735,
+        "IWM_verify": 195.704989,
+        "conventional_given_graph_count": 0.0552,
+        "generic_quotient_build": 12.200661,
+        "generic_quotient_verify": 168.884055
+      }
+    },
+    {
+      "blocks": 20,
+      "variables": 80,
+      "clauses": 6840,
+      "count": 1300000000000000000000,
+      "generic": "HOLD: weighted bucket budget",
+      "RCE": "NOT_RUN",
+      "median_ms": {
+        "IWM_build": 77.11979,
+        "IWM_verify": 1196.715703,
+        "conventional_given_graph_count": 0.151295
+      }
+    }
+  ]
+}
