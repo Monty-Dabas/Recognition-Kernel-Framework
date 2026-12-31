@@ -1,0 +1,8 @@
+{
+  "graph_path_output_checks": 661,
+  "guarded_automata": 512,
+  "guarded_pairs": 4608,
+  "implementation_sha256": "a41e7d030e4d4a12844374c36d2c4a56a1c2f300b53a11900130a3ef93e7fb3f",
+  "negative_controls": 3,
+  "schema": "ure-typed/1"
+}
