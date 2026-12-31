@@ -62,6 +62,16 @@ python -B -m applications.recognition_ops.flagship_portfolio_replay
 python -OB -m applications.recognition_ops.flagship_portfolio_replay
 ```
 
+## Executable 31 December upgrades
+
+- [AI #41](https://github.com/Monty-Dabas/Artificial-intelligence/pull/41), merged with 14 passing workflows: exact streaming row banks preserve observed relation kernels.
+- [Energy #6](https://github.com/Monty-Dabas/Energy/pull/6), merged with four passing workflows: output-sensitive interval-order cover recognition on frozen CALCE.
+- [IEL #10](https://github.com/Monty-Dabas/IEL-Information-Entropy-Ledger/pull/10), [Relational Internet #34](https://github.com/Monty-Dabas/quantum-classical-provisional/pull/34), [Equilibria #5](https://github.com/Monty-Dabas/equilibria-protocol-public/pull/5): additive verification PRs; check linked exact-head CI/merge status. No deployment or transaction change.
+
+This portfolio additionally implements an offline streaming receipt bank across all 30 original contracts. Given a fixed two-class full receipt codebook, the independently retained total n and first count determine the second count. Appending the classified receipt preserves that identity by induction. Bind the exact contract/codebook, sequence, previous head and canonical receipt bytes into a domain-separated rolling SHA-256 digest. Given an independently authenticated prefix commitment, continuation produces identical checkpoint state to scanning all records by determinism; digest collision resistance is a security assumption, not an exact uniqueness theorem. It cannot reconstruct source events, authorize a decision, or establish an authentic prefix by itself. The conventional streaming tally and hash-chain equivalent ties in cost, and metadata/serialization overhead is additional.
+
+Replay `python -B -m applications.recognition_ops.streaming_receipts_replay` (also -OB). The original fixture evaluator is called on two declared scenarios per contract; compare all 480 four-event words and all 2,400 prefix splits, plus unknown-receipt and unauthenticated-prefix negatives. No existing evaluator, contract or frozen certificate altered. No field savings asserted.
+
 ## Integrated architecture
 
 Publications supplies scoped theorems; Recognition Kernel maps those results to operational contracts; Recognition AI decides whether declared evidence is sufficient; Relational Internet transports and repairs information; IEL/C-IEL records verification; Equilibria could settle eligible exchanges; REE measures resource cost across the pipeline. This is a proposed integration architecture. Separate existing components, research evidence, and future end-to-end commercialization milestones. No requirement to use a currency for healthcare, education, research or other evidence services.
