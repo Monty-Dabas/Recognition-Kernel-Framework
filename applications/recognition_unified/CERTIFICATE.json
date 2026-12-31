@@ -1,0 +1,13 @@
+{
+  "contracts": 243,
+  "engine_sha256": "7e5d5c7fecafbcb8b0231f347a93dddb6216b78ec6f882cc5c54aece99b82319",
+  "matched_response_checks": 3000,
+  "negative_controls": 5,
+  "physical_joules_measured": false,
+  "schema": "ure/1",
+  "verdicts": {
+    "FAIL": 81,
+    "HOLD": 12,
+    "PASS": 150
+  }
+}
