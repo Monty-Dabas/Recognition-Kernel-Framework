@@ -20,3 +20,6 @@ Monty · 31 December 2026. Source snapshot `63da044e4beacd300cf085b3da71170e7c02
 4. Expand this atlas against the complete PDF and older repositories in a separately scoped audit; this slice is not comprehensive.
 
 Sources and current implementation: [URE v1.0](README.md), [AI](https://github.com/Monty-Dabas/Artificial-intelligence/pull/45), [Energy](https://github.com/Monty-Dabas/Energy/pull/10). Domain integration links are review PRs, not proof of production deployment.
+
+## Nonlinear recognition companion (31 December)
+[NSB1/NSB2 theorem-to-engine map and runnable exact nonlinear adapter](NONLINEAR.md): marked coefficients, conditional calibrated energy/curvature recovery, polynomial future-memory closure and minimum linear feature repair. This extends the first atlas slice without claiming a complete theorem census or universal speed advantage.
