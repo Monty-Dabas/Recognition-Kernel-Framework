@@ -1,0 +1,22 @@
+name: Unified recognition dynamic weighted closure
+on:
+  pull_request:
+  push:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Frozen exact certificates
+        run: python -m applications.recognition_unified.dynamic_weighted_replay --verify
+      - name: Optimized-mode exact certificates
+        run: python -O -m applications.recognition_unified.dynamic_weighted_replay --verify
+      - name: Matched exact-count benchmark smoke
+        run: python -m applications.recognition_unified.dynamic_weighted_replay --benchmark --repeats 1
