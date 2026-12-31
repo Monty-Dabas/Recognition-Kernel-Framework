@@ -1,0 +1,13 @@
+{
+  "baseline": "exact full Schur PSD; same finite matrix/threshold",
+  "counts": {
+    "FAIL": 1130,
+    "HOLD": 2096,
+    "PASS": 1148
+  },
+  "exhaustive_verdicts": 4374,
+  "implementation_sha256": "9f16cd210bedca8c4a8cfe28fef6b465f822acf916bf11e644fb607a82278517",
+  "negative_and_boundary_controls": 8,
+  "physical_energy_measured": false,
+  "schema": "rse-edge/1"
+}

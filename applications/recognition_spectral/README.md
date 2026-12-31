@@ -1,5 +1,8 @@
 # Recognition Spectral Engine (RSE v0.1)
 
+**31 December — [Recognition Spectral Engine v0.4: MP Gold spectral edge](EDGE.md).** Same-projection exact rational threshold bound with retained/complement coupling, explicit HOLD and externally validated tail boundary. 4,374 matched full-matrix PSD verdict comparisons; no matrix-free, speed, physical energy or RH claim.
+
+
 **Additional module:** [RSE v0.3 — collision-rescaled information guard](INFORMATION_GUARD.md).
 
 **Latest modular-grid upgrade:** [RSE v0.2 — modular alias recognition, exact forest inverse and absolute-scale gates](MODULAR_GRIDS.md). The v0.1 implementation and certificate below are retained unchanged.

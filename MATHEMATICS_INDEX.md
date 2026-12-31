@@ -1,5 +1,8 @@
 # Canonical Mathematics Index
 
+**31 December — [Recognition Spectral Engine v0.4: MP Gold spectral edge](applications/recognition_spectral/EDGE.md).** Same-projection exact rational threshold bound with retained/complement coupling, explicit HOLD and externally validated tail boundary. 4,374 matched full-matrix PSD verdict comparisons; no matrix-free, speed, physical energy or RH claim.
+
+
 **30 December — [PG-RC-1–6: Pāṇinian recognition and mantra operator composition](research/panini_grammar/recognition_upgrade/README.md).** Additive bounded domain adapter: seven supplied semantic-role labels, exact adaptive context recognition (9 readings vs 14 acquire-all, 7 if active context is freely selectable), marked complementary seam return, and source-bound ordered Gāyatrī operator paths. Python 3.12 finite replay: 18 checks. PG1001 and all 3,983 corpus IDs unchanged, with zero word-position credits; broader semantic/source gates remain open.
 
 
