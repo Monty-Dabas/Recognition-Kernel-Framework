@@ -1,0 +1,15 @@
+name: Unified recognition native zero affine defect
+on:
+  push:
+  pull_request:
+jobs:
+  exact-native-zero:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -Bm applications.recognition_unified.zero_recognition_replay --verify
+      - run: python -OBm applications.recognition_unified.zero_recognition_replay --verify
+      - run: python -Bm applications.recognition_unified.zero_recognition_replay --benchmark --variables 10 --repeats 1
