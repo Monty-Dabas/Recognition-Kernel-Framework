@@ -1,0 +1,58 @@
+{
+  "repeats": 5,
+  "sat": {
+    "pairs": 7,
+    "variables": 14,
+    "count": 2187,
+    "ordered_width": 1,
+    "proof_nodes": {
+      "recognition_dag": 29,
+      "uncached_tree": 5101,
+      "adaptive_dag": 23
+    },
+    "median_ms": {
+      "recognition_dag_build": 0.608532,
+      "uncached_tree_build": 50.769619,
+      "adaptive_proof_build": 0.190097,
+      "recognition_dag_verify": 0.486021,
+      "tree_verify": 32.354264,
+      "conventional_cached_count_only": 0.079004,
+      "truth_table_count_only": 83.147025
+    },
+    "controls": {
+      "connected_3cnf": {
+        "variables": 12,
+        "clauses": 47,
+        "count": 4,
+        "proof_nodes": 41,
+        "median_ms": {
+          "adaptive_proof_build": 1.74961,
+          "proof_verify": 1.747556,
+          "conventional_cached_count_only": 1.723143
+        }
+      },
+      "pigeonhole_unsat": {
+        "variables": 20,
+        "clauses": 45,
+        "count": 0,
+        "proof_nodes": 224,
+        "median_ms": {
+          "adaptive_proof_build": 13.013998,
+          "proof_verify": 10.145626,
+          "conventional_cached_count_only": 8.281498
+        }
+      }
+    }
+  },
+  "compositional": {
+    "horizon": 7,
+    "nodes": 18,
+    "degree_bound": 128,
+    "median_ms": {
+      "dag_compile_and_evaluate": 0.178149,
+      "dag_warm_evaluate": 0.020843,
+      "v03_compile_and_evaluate": 122.695,
+      "direct_recurrence": 0.009925
+    }
+  }
+}
