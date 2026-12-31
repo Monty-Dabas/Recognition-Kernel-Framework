@@ -1,0 +1,21 @@
+name: Streaming application receipts
+on: [pull_request, push]
+permissions:
+  contents: read
+jobs:
+  exact-replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          python -B -m applications.recognition_ops.streaming_receipts_replay > normal.json
+          python -OB -m applications.recognition_ops.streaming_receipts_replay > optimized.json
+          cmp normal.json optimized.json
+          cat normal.json
+      - uses: actions/upload-artifact@v4
+        with:
+          name: streaming-application-certificate
+          path: normal.json
