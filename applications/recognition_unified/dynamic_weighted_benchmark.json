@@ -1,0 +1,83 @@
+{
+  "repeats": 3,
+  "results": [
+    {
+      "topology": "leaf",
+      "centers": 2,
+      "variables": 16,
+      "clauses": 108,
+      "count": 44800,
+      "IWM": "EXACT",
+      "RCE": "EXACT",
+      "median_ms": {
+        "DWC_build": 2.611498,
+        "DWC_verify": 22.278029,
+        "conventional_given_graph_count": 0.029341,
+        "IWM_build": 1.994032,
+        "IWM_verify": 21.581934,
+        "RCE_build": 14.80901,
+        "RCE_verify": 11.37508
+      }
+    },
+    {
+      "topology": "leaf",
+      "centers": 4,
+      "variables": 32,
+      "clauses": 360,
+      "count": 1638400000,
+      "IWM": "EXACT",
+      "RCE": "NOT_RUN",
+      "median_ms": {
+        "DWC_build": 8.493481,
+        "DWC_verify": 91.845217,
+        "conventional_given_graph_count": 0.062779,
+        "IWM_build": 5.067961,
+        "IWM_verify": 71.533587
+      }
+    },
+    {
+      "topology": "sun",
+      "centers": 4,
+      "variables": 32,
+      "clauses": 504,
+      "count": 1269760000,
+      "IWM": "EXACT",
+      "RCE": "NOT_RUN",
+      "median_ms": {
+        "DWC_build": 7.958958,
+        "DWC_verify": 122.426879,
+        "conventional_given_graph_count": 0.046805,
+        "IWM_build": 7.263367,
+        "IWM_verify": 85.298966
+      }
+    },
+    {
+      "topology": "leaf",
+      "centers": 20,
+      "variables": 160,
+      "clauses": 7560,
+      "count": 1027586946672434798500249600000000000000000000,
+      "IWM": "HOLD: weighted bucket budget",
+      "RCE": "NOT_RUN",
+      "median_ms": {
+        "DWC_build": 111.31337,
+        "DWC_verify": 1400.603883,
+        "conventional_given_graph_count": 1.432335
+      }
+    },
+    {
+      "topology": "sun",
+      "centers": 18,
+      "variables": 144,
+      "clauses": 6804,
+      "count": 24644850082475960958976000000000000000000,
+      "IWM": "HOLD: weighted bucket budget",
+      "RCE": "NOT_RUN",
+      "median_ms": {
+        "DWC_build": 89.278448,
+        "DWC_verify": 1205.691099,
+        "conventional_given_graph_count": 1.694622
+      }
+    }
+  ]
+}
