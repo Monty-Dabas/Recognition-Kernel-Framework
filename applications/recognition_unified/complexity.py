@@ -204,3 +204,27 @@ def frontier_width(variables,clauses):
         boundary=set().union(*(a&past for a in ss if a&future))
         width=max(width,len(boundary))
     return width
+
+def grid_family(side):
+    """Positive 2-CNF edges of an even square grid (an easy SAT family)."""
+    if type(side) is not int or side<2 or side%2 or side*side>MAX_VARIABLES:
+        raise ValueError("even grid side within executable budget")
+    v=tuple(range(1,side*side+1));edges=[]
+    for i in v:
+        if (i-1)%side<side-1:edges.append((i,i+1))
+        if i+side<=len(v):edges.append((i,i+side))
+    return v,tuple(edges)
+
+def grid_midpoint_witness(side,assigned):
+    """Greedy crossing induced matching. Each missing edge conflict is removed."""
+    v,edges=grid_family(side);a=set(assigned)
+    if len(a)*2!=len(v) or not a<=set(v):raise ValueError("balanced cut")
+    neighbors={x:set() for x in v}
+    for i,j in edges:neighbors[i].add(j);neighbors[j].add(i)
+    cross=tuple((i,j) if i in a else (j,i) for i,j in edges if (i in a)!=(j in a))
+    todo=list(cross);matching=[]
+    while todo:
+        i,j=todo[0];matching.append((i,j))
+        blocked={i,j}|neighbors[i]|neighbors[j]
+        todo=[(u,w) for u,w in todo if u not in blocked and w not in blocked]
+    return cross,tuple(matching)
