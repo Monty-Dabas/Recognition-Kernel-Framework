@@ -1,0 +1,24 @@
+{
+  "checks": {
+    "certificate": 722,
+    "count": 1122,
+    "curvature": 563,
+    "large": 26,
+    "minimal": 184,
+    "negative": 7,
+    "rank": 215
+  },
+  "schema": "NZR-1",
+  "sha256": {
+    "complexity.py": "be291abda33dd80ad415674f525bafd1f0d32881689274d3167c5f16031955de",
+    "compositional.py": "f284772f062d9fb434d96d44e22a8faf99455f43c4b426cd1c00ed51a8da7cdb",
+    "demand_nonlinear.py": "8638444c1b22e6c47b4599e08e750b456304dee66628e936fdb3364e5d8dff1f",
+    "nonlinear.py": "6d48883ad5d28640c98aaf220b7218e41c002d68b552218057d160d2f4c659a0",
+    "nonlinear_integer.py": "5726de8b4c956fe6ef01e480293be80ffb01405b9a05ff7d9134bc665f6370d1",
+    "prime_curvature.py": "3fdfc901bd408ab151315ebb949401d5f9ed254f55d11f41ab50412d0c36da7d",
+    "zero_recognition.py": "55d1530d1f2c30097a249337908559f4da426f42df5de3a086b3b0fd85c2ec84",
+    "zero_recognition_example.json": "96b61c876d40650d4062cf1a6ffd52d8ebba47a187f45eb7456c0eef2ad7c9a4",
+    "zero_recognition_replay.py": "126be9cb8cc6148dd2bffd69e332feee0d5eac2670e8cfa5b071de1f07292126"
+  },
+  "total": 2839
+}
