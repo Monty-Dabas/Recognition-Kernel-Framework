@@ -1,5 +1,7 @@
 # Recognition Kernel Framework
 
+**[Theorem-to-Technology Atlas — first URE engineering slice](applications/recognition_unified/THEOREM_TECHNOLOGY_ATLAS.md).** Nine source-linked results, conventional equivalences, implementation gaps, matched baselines and priorities.
+
 **31 December — [Unified Recognition Engine v1.0](applications/recognition_unified/README.md).** Exact future-complete memory, minimum observation repair and full action spectral gates in one contract; 243 matched contracts and 3,000 exact responses, explicit refusal and HOLD. No physical joule or speed claim.
 
 **31 December — [Recognition Spectral Engine v0.4: MP Gold spectral edge](applications/recognition_spectral/EDGE.md).** Same-projection exact rational threshold bound with retained/complement coupling, explicit HOLD and externally validated tail boundary. 4,374 matched full-matrix PSD verdict comparisons; no matrix-free, speed, physical energy or RH claim.
