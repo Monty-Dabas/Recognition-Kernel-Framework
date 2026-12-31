@@ -69,8 +69,22 @@ def replay():
     check(sum(x**3 for x in a) != sum(x**3 for x in b))
     # Synthetic symmetric source {−2,2,+i,−i}. p=x appears positive,
     # yet p=x(x²−4) vanishes on real support and squares to −25 on each imaginary mark.
-    check(2*4-2 == 6)
-    check(-2*25 == -50)
+    def mul(z,w):
+        a,b = z
+        c,d = w
+        return (a*c-b*d,a*d+b*c)
+    def moment_square(coeff):
+        total = (Q(0),Q(0))
+        for z in ((Q(-2),Q(0)),(Q(2),Q(0)),(Q(0),Q(1)),(Q(0),Q(-1))):
+            p = (Q(0),Q(0))
+            for c in reversed(coeff):
+                a,b = mul(p,z)
+                p = (a+c,b)
+            a,b = mul(p,p)
+            total = (total[0]+a,total[1]+b)
+        return total
+    check(moment_square([0,1]) == (6,0))
+    check(moment_square([0,-4,0,1]) == (-50,0))
     # Exact cost margin; ties, overhead loss, and a worse candidate are retained.
     for B,C,c,h,want in [(16,8,1,0,8),(8,8,1,0,0),(16,8,1,8,0),
                          (16,8,1,9,-1),(8,16,1,0,-8),(16,8,0,1,-1)]:
