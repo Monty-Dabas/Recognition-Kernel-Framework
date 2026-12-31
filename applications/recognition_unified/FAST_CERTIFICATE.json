@@ -1,0 +1,9 @@
+{
+  "contracts": 243,
+  "implementation_sha256": "5e9048c8d6d073b43dec2f0ea9951cb1888724a07a043301ed541c94bceaa227",
+  "matched_exact_reads": 4800,
+  "nonpass_refusals": 93,
+  "other_controls": 7,
+  "rational_kernel_controls": 27,
+  "schema": "ure-fast/1"
+}

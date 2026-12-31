@@ -1,5 +1,7 @@
 # Recognition Kernel Framework
 
+**31 December — URE v1.1: [sparse exact execution](applications/recognition_unified/FAST.md) and [typed/guarded transitions](applications/recognition_unified/TYPED.md).** Integer sparse kernels preserve v1.0 gates; 4,800 exact matched reads; 661 typed-path outputs and 4,608 guarded-state pair checks. No production authorization or general speed/energy claim.
+
 **[Theorem-to-Technology Atlas — first URE engineering slice](applications/recognition_unified/THEOREM_TECHNOLOGY_ATLAS.md).** Nine source-linked results, conventional equivalences, implementation gaps, matched baselines and priorities.
 
 **31 December — [Unified Recognition Engine v1.0](applications/recognition_unified/README.md).** Exact future-complete memory, minimum observation repair and full action spectral gates in one contract; 243 matched contracts and 3,000 exact responses, explicit refusal and HOLD. No physical joule or speed claim.

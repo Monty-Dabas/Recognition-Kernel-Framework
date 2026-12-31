@@ -1,0 +1,14 @@
+name: Unified Recognition sparse exact execution
+on: [push, pull_request]
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python -Bm applications.recognition_unified.fast_replay --verify
+      - run: python -OBm applications.recognition_unified.fast_replay --verify
+      - run: python -Bm applications.recognition_unified.typed_replay --verify
+      - run: python -OBm applications.recognition_unified.typed_replay --verify
