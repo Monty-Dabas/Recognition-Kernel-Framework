@@ -26,3 +26,6 @@ Sources and current implementation: [URE v1.0](README.md), [AI](https://github.c
 
 ## Adaptive nonlinear recognition v0.2 (31 December)
 [AEG/CRF/IMC theorem-to-engine extension](ADAPTIVE_NONLINEAR.md): exact orthogonal observation layers and bracket defects, current-state minimum-cost repair, switched first returns, conditional isometric budget and preparation-dependent minimal running memory. 5,004 exact local checks; matched full, restricted v0.1, specialized conventional and equal-observation adaptive baselines. No general speed/energy or physical stability claim.
+
+## Demand-driven nonlinear recognition v0.3 (31 December)
+[DNRC-1 / SINE-1](DEMAND_NONLINEAR.md): finite-horizon typed minimum linear feature closure without requiring finite all-word closure; sparse integer execution of exact nonlinear reads, adaptive repairs and IMC memory. The expanding square witness has rank 21 at H=20 with degree 1,048,576. 7,656 exact checks; matched 64-variable and 1,024-coordinate sparse-plane benchmark, including stronger specialized baselines. No universal speed, energy, guard or infinite-horizon claim. Next: actual application traces with calibration, acquisition, compiler and memory cost measured together.
