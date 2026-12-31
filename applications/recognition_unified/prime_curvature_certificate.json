@@ -1,0 +1,21 @@
+{
+  "checks": {
+    "formal": 902,
+    "interval": 468,
+    "labels": 2058,
+    "negative": 5,
+    "projector": 6089,
+    "sign": 904,
+    "source": 2
+  },
+  "schema": "PRCL-1",
+  "sha256": {
+    "complexity.py": "be291abda33dd80ad415674f525bafd1f0d32881689274d3167c5f16031955de",
+    "compositional.py": "f284772f062d9fb434d96d44e22a8faf99455f43c4b426cd1c00ed51a8da7cdb",
+    "demand_nonlinear.py": "8638444c1b22e6c47b4599e08e750b456304dee66628e936fdb3364e5d8dff1f",
+    "nonlinear.py": "6d48883ad5d28640c98aaf220b7218e41c002d68b552218057d160d2f4c659a0",
+    "prime_curvature.py": "3fdfc901bd408ab151315ebb949401d5f9ed254f55d11f41ab50412d0c36da7d",
+    "prime_curvature_replay.py": "823e5e7fb356140b0e39fd5a4211afe7573d7dcab3377e59cdce5ec33bc9ad5d"
+  },
+  "total": 10428
+}
