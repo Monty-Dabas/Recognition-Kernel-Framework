@@ -1,0 +1,65 @@
+{
+  "repeats": 3,
+  "results": [
+    {
+      "logical": 8,
+      "parity_pairs": false,
+      "variables": 8,
+      "clauses": 28,
+      "DSC": "EXACT",
+      "returns": 7,
+      "width": 0,
+      "median_ms": {
+        "SRB_build": 6.294954,
+        "SRB_verify": 4.013733,
+        "conventional_DPLL_decision_checked_witness": 0.151745,
+        "DSC_build": 7.53621,
+        "DSC_verify": 8.28017
+      }
+    },
+    {
+      "logical": 8,
+      "parity_pairs": true,
+      "variables": 16,
+      "clauses": 112,
+      "DSC": "EXACT",
+      "returns": 7,
+      "width": 0,
+      "median_ms": {
+        "SRB_build": 15.662379,
+        "SRB_verify": 11.383544,
+        "conventional_DPLL_decision_checked_witness": 2.350775,
+        "DSC_build": 9.797985,
+        "DSC_verify": 12.305722
+      }
+    },
+    {
+      "logical": 16,
+      "parity_pairs": true,
+      "variables": 32,
+      "clauses": 480,
+      "DSC": "HOLD: seam width budget",
+      "returns": 15,
+      "width": 0,
+      "median_ms": {
+        "SRB_build": 154.143075,
+        "SRB_verify": 57.855168,
+        "conventional_DPLL_decision_checked_witness": 13.785879
+      }
+    },
+    {
+      "logical": 24,
+      "parity_pairs": true,
+      "variables": 48,
+      "clauses": 1104,
+      "DSC": "HOLD: seam width budget",
+      "returns": 23,
+      "width": 0,
+      "median_ms": {
+        "SRB_build": 522.06823,
+        "SRB_verify": 174.993401,
+        "conventional_DPLL_decision_checked_witness": 49.252635
+      }
+    }
+  ]
+}
