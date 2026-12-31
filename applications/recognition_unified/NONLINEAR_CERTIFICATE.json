@@ -1,0 +1,19 @@
+{
+  "counts": {
+    "curvature": 20,
+    "jet_diagonal": 1260,
+    "marked_loop": 120,
+    "mixed_rank": 3,
+    "negative": 10,
+    "nonlinear_outputs": 11100,
+    "quartic": 388,
+    "repair": 8
+  },
+  "schema": "URE_NONLINEAR_0.1",
+  "scope": "finite exact polynomial identities and conditional calibrated mechanics",
+  "source_sha256": {
+    "nonlinear.py": "6d48883ad5d28640c98aaf220b7218e41c002d68b552218057d160d2f4c659a0",
+    "nonlinear_replay.py": "785fbb31e3e1d0ad306baf4366df1c082f44af90b4ea84a3514cb686094d8dfd"
+  },
+  "total": 12909
+}
