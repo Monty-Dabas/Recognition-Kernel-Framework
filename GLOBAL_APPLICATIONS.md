@@ -1,5 +1,8 @@
 # Global applications of the Recognition Kernel framework
 
+**[31 December — Circular recognition and exact relative checkpoints](applications/recognition_ops/CRD_APPLICATION_CHECKPOINTS.md).** All 30 existing evaluator contracts tested over 480 synthetic category sequences. Given a shared total and fixed codebook, a two-category histogram has 8 additional payload bytes vs 16 raw (matched conventional omission ties). Exact G3 signed reconstruction and order-loss/overhead controls. No log deletion, automatic authorization, field or energy claim.
+
+
 **[30 December — Global Application Upgrade II](applications/recognition_ops/PHASE2_ADAPTIVE_RECOGNITION.md).** An additive exact adaptive-evidence planner exercises the existing 30 operational contracts across 15 domains. The finite synthetic two-scenario fixtures match the exhaustive fixed-bank oracle; 30 vs 60 declared unit-cost acquisitions against an intentionally redundant acquire-all bank. An eight-scenario sum-contract fixture gives adaptive worst cost 2 vs fixed 3. No field saving, automatic release or matched-optimizer advantage is established.
 
 **A refrigerated shipment arrives cold. Did it warm up in transit?** The last reading is compatible with both histories. A retained sequence can distinguish them. A separately calibrated logger is needed to check whether the recorded temperatures were accurate.
