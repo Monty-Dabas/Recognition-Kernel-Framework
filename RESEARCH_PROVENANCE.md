@@ -3,9 +3,17 @@
 Canonical repository: **[Parveen117/Recognition-Kernel-Framework](https://github.com/Parveen117/Recognition-Kernel-Framework)**. Maintainer: **@Parveen117**.
 For author and contributor credit, retain the repository's citation metadata and the credits in the specific work being cited.
 
-## Latest verified archive reference — 30 December 2026
+## Latest archive — 1 January 2027
 
-[Recognition Kernel Framework, DOI 10.5281/zenodo.25800773](https://doi.org/10.5281/zenodo.25800773) identifies the December 30 archive of main commit `dbf58ed0b798a1939c909122d320d4352d7b0172` with separately identified development evidence. Its concept DOI is [10.5281/zenodo.21760118](https://doi.org/10.5281/zenodo.21760118). The published record shows CC-BY-4.0 metadata; existing source-specific licence and patent/rights notices remain as recorded. This pointer records public archive metadata, not a new byte-level verification or a new licence grant. The latest engine code, January 1 documentation and later branch work must be cited by their own exact commit or future archive.
+[Recognition Kernel Framework: Recognition Kernel Engine and Technology Applications, version 2027.01.01, DOI 10.5281/zenodo.25860763](https://doi.org/10.5281/zenodo.25860763) adds the exact main commit `57bed2e7fdeded885a25fb003c061d949593c1f2` and preserves both files of the 30 December version. Main ZIP: 8,618 files (169,649,821 uncompressed bytes), SHA-256 `1cc0dc7e6ad6122afb6880da64ea7fb533ae8ad01f5826b7d2ab666087113500`, MD5 `e61abff97c0ae730de7e77adfb4f9bd1` (matches published record); CRC and commit comment checked. All 31 observed push workflows passed at this commit.
+
+The separate engine development supplement (SHA-256 `ec8b04d8a15b6fceb15a1cadeff7b9bf1d286bfc08145f4d54925b667e34ef93`; published MD5 `50215f88ea7ad6d34ca0141ece4bbe2e`) contains 39 changed files and six rights-context files from [draft PR #54](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/54) at `3ac5411ea0bc73a68993d86b41495d4447d98322` (26/26 observed pull-request workflows successful) and [draft PR #61](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/61) at `ef425e1024615e817180037b55089a8537222a10` (30/30). Files match their pinned Git blob IDs, with per-file SHA-256 recorded. Draft work remains unmerged; this archive is not a complete checkout of either draft branch.
+
+[Archive manifest](https://zenodo.org/records/25860763/files/Recognition-Kernel-Framework-SUPPLEMENT-2027.01.01.json?download=1) · [Mathematical collection 10.5281/zenodo.25860692](https://doi.org/10.5281/zenodo.25860692). Existing Zenodo CC-BY-4.0 metadata and source-specific patent and rights notices were preserved. This is a post-archive pointer, not revalidation of scientific claims or an independent complete Git-tree byte comparison. Cite the exact archive or later commit used.
+
+## Previous archive reference — 30 December 2026
+
+[Recognition Kernel Framework, DOI 10.5281/zenodo.25800773](https://doi.org/10.5281/zenodo.25800773) identifies the December 30 archive of main commit `dbf58ed0b798a1939c909122d320d4352d7b0172` with separately identified development evidence. Its concept DOI is [10.5281/zenodo.21760118](https://doi.org/10.5281/zenodo.21760118). The published record shows CC-BY-4.0 metadata; existing source-specific licence and patent/rights notices remain as recorded. This pointer records public archive metadata, not a new byte-level verification or a new licence grant. At the time of this earlier archive, later engine code and January 1 documentation were not yet captured; see the dated archive above.
 
 ## Historical archive: v3.4, 16 December 2026
 

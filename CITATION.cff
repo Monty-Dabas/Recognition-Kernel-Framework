@@ -1,17 +1,17 @@
 cff-version: 1.2.0
-message: "Cite the exact commit and version DOI used; the December 30 archive does not include later main or draft branch work. See RESEARCH_PROVENANCE.md and PATENT_NOTICE.md."
-title: "Recognition Kernel Framework: Engine and Technology Applications"
+message: "Cite the exact commit and version DOI used; the January 1 archive pins main and separately identified draft development; later commits are not included. See RESEARCH_PROVENANCE.md and PATENT_NOTICE.md."
+title: "Recognition Kernel Framework: Recognition Kernel Engine and Technology Applications"
 type: software
 authors:
   - family-names: "Dabas"
     given-names: "Monty"
     orcid: "https://orcid.org/0009-0005-6948-209X"
 repository-code: "https://github.com/Monty-Dabas/Recognition-Kernel-Framework"
-repository-artifact: "https://doi.org/10.5281/zenodo.25800773"
+repository-artifact: "https://doi.org/10.5281/zenodo.25860763"
 identifiers:
   - type: doi
-    value: "10.5281/zenodo.25800773"
-    description: "December 30, 2026 archived main snapshot and separately identified development evidence; not the current live branch."
+    value: "10.5281/zenodo.25860763"
+    description: "January 1, 2027 archived main snapshot and separately identified PR #54 and #61 changed-file evidence; not subsequent commits."
 abstract: >-
   Technology and application repository for the proposed Recognition Kernel
   Framework. The Unified Recognition Engine provides a scoped computational
