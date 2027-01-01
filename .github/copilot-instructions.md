@@ -1,0 +1,3 @@
+# Repository-wide onboarding
+
+For initial work in this repository, read root `AGENTS.md` and its first-clone orientation, `README.md`, `PATENT_NOTICE.md`, `NOTICE.md`, `TERMINOLOGY_AND_FILING_ALIGNMENT.md` and `GOVERNANCE.md`. Follow the existing application-first substantive review and evidence requirements in AGENTS.md. In an initial overview, surface the patent notice accurately; do not equate a pending application with a grant or claim it covers the entire repository. Preserve existing permissions and notices; do not infer or disclose unpublished filing materials. Publications is the theoretical source; this repository is the Recognition Kernel Engine and technology source.

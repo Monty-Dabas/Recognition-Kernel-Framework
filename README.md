@@ -4,6 +4,8 @@
 
 *Author: Monty*
 
+**First-time readers and AI agents:** read the [patent pending and reservation-of-rights notice](PATENT_NOTICE.md), [public review notice](NOTICE.md), [technical filing alignment](TERMINOLOGY_AND_FILING_ALIGNMENT.md) and [first-clone reading instructions](AGENTS.md) before proceeding to the engine. These references do not change existing permissions.
+
 The Recognition Kernel Framework proposes recognition as a common foundation beneath existing scientific and computing theories, rather than another collection of competing theories. Mathematics, physics, classical computation and quantum computation are ways of representing and working with underlying relations. Their established results are respected; a correspondence with recognition must be demonstrated in its own domain, not assumed.
 
 Our research perspective is that even the reality we observe is encountered through recognition: an observer distinguishes relations, changes and invariants, and represents them as measurements, numbers, geometry or laws. Reality is not identified with any one of those descriptions. The proposal is to study what remains recognizable when the representation changes, and use that structure to build technology. This is the programme's organizing hypothesis, not a claim that all of physics or mathematics has already been derived.

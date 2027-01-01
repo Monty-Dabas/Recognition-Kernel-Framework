@@ -1,5 +1,7 @@
 # Reviewer Guide
 
+**Before review:** read the [patent notice](PATENT_NOTICE.md), [public review notice](NOTICE.md), [filing-alignment guide](TERMINOLOGY_AND_FILING_ALIGNMENT.md) and [governance](GOVERNANCE.md). The technical review and evidence sequence below remains unchanged.
+
 ## Purpose
 
 This repository is organized for independent review of a Recognition–Null Kernel Engine mathematical proof-transport cartridge.
