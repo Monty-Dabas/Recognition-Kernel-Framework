@@ -1,0 +1,697 @@
+{
+  "coordinate": [
+    {
+      "action_family": "signed permutation",
+      "compile_only": {
+        "existing_guarded": {
+          "median_ns": 227872,
+          "samples_ns": [
+            179061,
+            262371,
+            183844,
+            227872,
+            254174
+          ]
+        },
+        "general": {
+          "median_ns": 10651046,
+          "samples_ns": [
+            10373950,
+            12125282,
+            10578796,
+            10651046,
+            11568760
+          ]
+        }
+      },
+      "dimension": 8,
+      "rank": 8
+    },
+    {
+      "action_family": "signed permutation",
+      "compile_only": {
+        "existing_guarded": {
+          "median_ns": 540432,
+          "samples_ns": [
+            557615,
+            531266,
+            540432,
+            509802,
+            546003
+          ]
+        },
+        "general": {
+          "median_ns": 113911868,
+          "samples_ns": [
+            113911868,
+            114944824,
+            105689336,
+            114810473,
+            106183563
+          ]
+        }
+      },
+      "dimension": 16,
+      "rank": 16
+    },
+    {
+      "action_family": "mixed rational fallback",
+      "compile_only": {
+        "existing_guarded": {
+          "median_ns": 6412824,
+          "samples_ns": [
+            6412824,
+            7007633,
+            9252921,
+            5976325,
+            5994899
+          ]
+        },
+        "general": {
+          "median_ns": 6977215,
+          "samples_ns": [
+            6542604,
+            7630775,
+            7320707,
+            6977215,
+            6416122
+          ]
+        }
+      },
+      "dimension": 6,
+      "rank": 6
+    }
+  ],
+  "fixed_word": [
+    {
+      "action_family": "signed permutation",
+      "action_word_length": 1,
+      "compile_plus_batch": {
+        "fixed_word_pullback": {
+          "median_ns": 1016915,
+          "samples_ns": [
+            1070271,
+            876950,
+            930378,
+            1016915,
+            1279270
+          ]
+        },
+        "full_forward": {
+          "median_ns": 1050684,
+          "samples_ns": [
+            1048972,
+            1252823,
+            925737,
+            1050684,
+            1504306
+          ]
+        },
+        "general_pullback": {
+          "median_ns": 6025296,
+          "samples_ns": [
+            6025296,
+            6146861,
+            4856317,
+            6808978,
+            5156234
+          ]
+        },
+        "purpose_forward": {
+          "median_ns": 1488391,
+          "samples_ns": [
+            1432775,
+            1488391,
+            1743167,
+            1781478,
+            1368364
+          ]
+        }
+      },
+      "compile_plus_one": {
+        "fixed_word_pullback": {
+          "median_ns": 93560,
+          "samples_ns": [
+            93560,
+            2044943,
+            103559,
+            88682,
+            88204
+          ]
+        },
+        "full_forward": {
+          "median_ns": 169974,
+          "samples_ns": [
+            547891,
+            311004,
+            169974,
+            135942,
+            139108
+          ]
+        },
+        "general_pullback": {
+          "median_ns": 4999107,
+          "samples_ns": [
+            4999107,
+            5278012,
+            4490808,
+            4316575,
+            6028028
+          ]
+        },
+        "purpose_forward": {
+          "median_ns": 350272,
+          "samples_ns": [
+            761488,
+            1060935,
+            256201,
+            240675,
+            350272
+          ]
+        }
+      },
+      "dimension": 8,
+      "output_sha256": "a0f9106d93dfa818d397f821b4826cc895e01151963718b092d874e09b429643",
+      "purpose_rank": 8,
+      "records": 64,
+      "warm_batch": {
+        "fixed_word_pullback": {
+          "median_ns": 662592,
+          "python_peak_traced_bytes": 14280,
+          "samples_ns": [
+            689535,
+            670171,
+            658185,
+            652896,
+            662592
+          ]
+        },
+        "full_forward": {
+          "median_ns": 875855,
+          "python_peak_traced_bytes": 13768,
+          "samples_ns": [
+            831580,
+            778802,
+            875855,
+            932448,
+            895797
+          ]
+        },
+        "general_pullback": {
+          "median_ns": 674416,
+          "python_peak_traced_bytes": 14360,
+          "samples_ns": [
+            790940,
+            711541,
+            648832,
+            674416,
+            664410
+          ]
+        },
+        "purpose_forward": {
+          "median_ns": 1100884,
+          "python_peak_traced_bytes": 14072,
+          "samples_ns": [
+            1142180,
+            1048714,
+            1069851,
+            2258802,
+            1100884
+          ]
+        }
+      }
+    },
+    {
+      "action_family": "signed permutation",
+      "action_word_length": 24,
+      "compile_plus_batch": {
+        "fixed_word_pullback": {
+          "median_ns": 961966,
+          "samples_ns": [
+            892304,
+            1019035,
+            961966,
+            893125,
+            1402869
+          ]
+        },
+        "full_forward": {
+          "median_ns": 7667194,
+          "samples_ns": [
+            7458256,
+            7648686,
+            7667194,
+            9138792,
+            8345658
+          ]
+        },
+        "general_pullback": {
+          "median_ns": 8170631,
+          "samples_ns": [
+            10425604,
+            7854065,
+            8170631,
+            8148561,
+            8859024
+          ]
+        },
+        "purpose_forward": {
+          "median_ns": 8521713,
+          "samples_ns": [
+            8047449,
+            8908184,
+            8521713,
+            8518126,
+            9663318
+          ]
+        }
+      },
+      "compile_plus_one": {
+        "fixed_word_pullback": {
+          "median_ns": 182627,
+          "samples_ns": [
+            204223,
+            182627,
+            172704,
+            175029,
+            184936
+          ]
+        },
+        "full_forward": {
+          "median_ns": 258446,
+          "samples_ns": [
+            243077,
+            338698,
+            258446,
+            246321,
+            259141
+          ]
+        },
+        "general_pullback": {
+          "median_ns": 7229498,
+          "samples_ns": [
+            8118523,
+            7229498,
+            6936350,
+            7054519,
+            8043657
+          ]
+        },
+        "purpose_forward": {
+          "median_ns": 364580,
+          "samples_ns": [
+            371862,
+            373762,
+            364580,
+            364219,
+            334487
+          ]
+        }
+      },
+      "dimension": 8,
+      "output_sha256": "2bd7226ab9c1059d298c6c1e29242c87f9fe3210a481c8c0da375a77735d658d",
+      "purpose_rank": 8,
+      "records": 64,
+      "warm_batch": {
+        "fixed_word_pullback": {
+          "median_ns": 779991,
+          "python_peak_traced_bytes": 14596,
+          "samples_ns": [
+            1038512,
+            637018,
+            774565,
+            779991,
+            830143
+          ]
+        },
+        "full_forward": {
+          "median_ns": 7750473,
+          "python_peak_traced_bytes": 14184,
+          "samples_ns": [
+            7619184,
+            7750473,
+            8119144,
+            7319676,
+            7937936
+          ]
+        },
+        "general_pullback": {
+          "median_ns": 790267,
+          "python_peak_traced_bytes": 14676,
+          "samples_ns": [
+            859570,
+            683208,
+            865911,
+            790267,
+            664774
+          ]
+        },
+        "purpose_forward": {
+          "median_ns": 7925090,
+          "python_peak_traced_bytes": 14488,
+          "samples_ns": [
+            10052437,
+            7923856,
+            10563690,
+            7925090,
+            7825794
+          ]
+        }
+      }
+    },
+    {
+      "action_family": "signed permutation",
+      "action_word_length": 32,
+      "compile_plus_batch": {
+        "fixed_word_pullback": {
+          "median_ns": 5624002,
+          "samples_ns": [
+            5852299,
+            4213991,
+            4541491,
+            6558373,
+            5624002
+          ]
+        },
+        "full_forward": {
+          "median_ns": 71178622,
+          "samples_ns": [
+            69871963,
+            69463462,
+            71178622,
+            75186886,
+            72345464
+          ]
+        },
+        "general_pullback": {
+          "median_ns": 47668548,
+          "samples_ns": [
+            47542295,
+            48378345,
+            48362810,
+            47241764,
+            47668548
+          ]
+        },
+        "purpose_forward": {
+          "median_ns": 75438113,
+          "samples_ns": [
+            71505437,
+            75438113,
+            102552290,
+            79725514,
+            72342693
+          ]
+        }
+      },
+      "compile_plus_one": {
+        "fixed_word_pullback": {
+          "median_ns": 478691,
+          "samples_ns": [
+            396794,
+            478691,
+            522310,
+            372167,
+            716304
+          ]
+        },
+        "full_forward": {
+          "median_ns": 720306,
+          "samples_ns": [
+            788048,
+            689015,
+            720306,
+            683633,
+            1002991
+          ]
+        },
+        "general_pullback": {
+          "median_ns": 45797180,
+          "samples_ns": [
+            47720617,
+            45444398,
+            42760535,
+            49081692,
+            45797180
+          ]
+        },
+        "purpose_forward": {
+          "median_ns": 992319,
+          "samples_ns": [
+            992319,
+            1132270,
+            953908,
+            976738,
+            1360114
+          ]
+        }
+      },
+      "dimension": 16,
+      "output_sha256": "bfc67c8ac4f8587cb6ab9d77058baf44810cfaf239a365813ccd0c8739402053",
+      "purpose_rank": 16,
+      "records": 256,
+      "warm_batch": {
+        "fixed_word_pullback": {
+          "median_ns": 4158622,
+          "python_peak_traced_bytes": 51216,
+          "samples_ns": [
+            4158622,
+            3498506,
+            4819508,
+            3846170,
+            4302849
+          ]
+        },
+        "full_forward": {
+          "median_ns": 76896377,
+          "python_peak_traced_bytes": 51200,
+          "samples_ns": [
+            77448125,
+            77439953,
+            76896377,
+            76794594,
+            75768300
+          ]
+        },
+        "general_pullback": {
+          "median_ns": 3920449,
+          "python_peak_traced_bytes": 51216,
+          "samples_ns": [
+            5961910,
+            3677356,
+            3920449,
+            4782953,
+            3693898
+          ]
+        },
+        "purpose_forward": {
+          "median_ns": 72672779,
+          "python_peak_traced_bytes": 51544,
+          "samples_ns": [
+            72760907,
+            73809863,
+            68924822,
+            72672779,
+            69744928
+          ]
+        }
+      }
+    },
+    {
+      "action_family": "mixed rational",
+      "action_word_length": 12,
+      "compile_plus_batch": {
+        "fixed_word_pullback": {
+          "median_ns": 1818402,
+          "samples_ns": [
+            2205015,
+            1782768,
+            1805749,
+            1838456,
+            1818402
+          ]
+        },
+        "full_forward": {
+          "median_ns": 4164174,
+          "samples_ns": [
+            3943435,
+            4188021,
+            4264557,
+            3874622,
+            4164174
+          ]
+        },
+        "general_pullback": {
+          "median_ns": 4001748,
+          "samples_ns": [
+            3727052,
+            4114909,
+            3537533,
+            4337474,
+            4001748
+          ]
+        },
+        "purpose_forward": {
+          "median_ns": 10631127,
+          "samples_ns": [
+            11890739,
+            10631127,
+            10171020,
+            9956309,
+            17110462
+          ]
+        }
+      },
+      "compile_plus_one": {
+        "fixed_word_pullback": {
+          "median_ns": 1143370,
+          "samples_ns": [
+            1096712,
+            1427227,
+            1143370,
+            1157402,
+            1133259
+          ]
+        },
+        "full_forward": {
+          "median_ns": 176192,
+          "samples_ns": [
+            176192,
+            446938,
+            175618,
+            172104,
+            257900
+          ]
+        },
+        "general_pullback": {
+          "median_ns": 3176928,
+          "samples_ns": [
+            2977067,
+            3817099,
+            3455434,
+            2958494,
+            3176928
+          ]
+        },
+        "purpose_forward": {
+          "median_ns": 6690981,
+          "samples_ns": [
+            7345482,
+            6719259,
+            6690981,
+            6394980,
+            6623569
+          ]
+        }
+      },
+      "dimension": 6,
+      "output_sha256": "0d8708fa47263f39911312ac1cec7cabeec4df058b355e608d37c3a154121382",
+      "purpose_rank": 6,
+      "records": 64,
+      "warm_batch": {
+        "fixed_word_pullback": {
+          "median_ns": 714383,
+          "python_peak_traced_bytes": 14804,
+          "samples_ns": [
+            653403,
+            770257,
+            668282,
+            806172,
+            714383
+          ]
+        },
+        "full_forward": {
+          "median_ns": 3582470,
+          "python_peak_traced_bytes": 14268,
+          "samples_ns": [
+            3582470,
+            4564505,
+            3494901,
+            3623185,
+            3333883
+          ]
+        },
+        "general_pullback": {
+          "median_ns": 661207,
+          "python_peak_traced_bytes": 14884,
+          "samples_ns": [
+            757438,
+            677657,
+            634346,
+            660182,
+            661207
+          ]
+        },
+        "purpose_forward": {
+          "median_ns": 4254269,
+          "python_peak_traced_bytes": 14456,
+          "samples_ns": [
+            4360414,
+            3695617,
+            4254269,
+            5071657,
+            4019174
+          ]
+        }
+      }
+    }
+  ],
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "quick": false,
+  "repeats": 5,
+  "scope": "Local CPython exact finite synthetic contracts; matched same outputs. No physical/simulation/hardware advantage, no external truth. Timings not CI gates; traced allocations exclude native/RSS and are a separate invocation.",
+  "transfer": [
+    {
+      "dimension": 8,
+      "median_by_arm": {
+        "existing_compiled_transfer": {
+          "median_ns": 262383,
+          "python_peak_traced_bytes": 6876,
+          "samples_ns": [
+            295285,
+            248554,
+            259996,
+            387175,
+            262383
+          ]
+        },
+        "recompile_per_record": {
+          "median_ns": 112186937,
+          "python_peak_traced_bytes": 34880,
+          "samples_ns": [
+            223620372,
+            112186937,
+            103236941,
+            124965503,
+            105968642
+          ]
+        },
+        "sdk_compile_per_record": {
+          "median_ns": 1079935,
+          "python_peak_traced_bytes": 13960,
+          "samples_ns": [
+            1079935,
+            1057400,
+            1168396,
+            1026854,
+            1394214
+          ]
+        },
+        "sdk_compiled_readout": {
+          "median_ns": 312595,
+          "python_peak_traced_bytes": 6740,
+          "samples_ns": [
+            350794,
+            389219,
+            251415,
+            265400,
+            312595
+          ]
+        }
+      },
+      "output_sha256": "9c996cdab5787525ce4080ed8c2b564c590bd06f9334f07d5bccbfd1f8788bad",
+      "records": 24
+    }
+  ]
+}
