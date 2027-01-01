@@ -1,4 +1,4 @@
-"""PDRC v0.2: finite typed, proof-carrying operator-network selection.
+"""PDRC v0.3: finite typed, proof-carrying operator-network selection.
 A static record, declared read/compute catalogue, positive additive costs.
 No inferred physical source, arbitrary code execution or autonomous goals.
 """
@@ -6,9 +6,10 @@ from dataclasses import dataclass
 from collections import OrderedDict
 from fractions import Fraction as Q
 from heapq import heappush, heappop
+from math import gcd, lcm
 from types import MappingProxyType
 from .representation import View, Encoded
-from .engine import decoder, dot
+from .engine import decoder, dot, rows
 from .fast import Kernel, Vector
 from .typed import compile_graph
 
@@ -16,6 +17,8 @@ MAX_STATES=200_000
 MAX_FACTS=64
 MAX_RECIPES=128
 MAX_IMAGE_GATES=128
+MAX_SEMANTIC_BASES=256
+MAX_SEMANTIC_ANSWERS=1024
 
 @dataclass(frozen=True)
 class Recipe:
@@ -116,6 +119,100 @@ def _compile_image_gate(facts,n,old,new):
     return _ImageGate(pivots,deps,Kernel.compile(d,len(S)))
 
 
+def _primitive(row):
+    """Canonical representative of a rational row line (zero stays zero)."""
+    d=lcm(*(v.denominator for v in row))
+    return _normalize_row(tuple(v.numerator*(d//v.denominator) for v in row))
+
+
+def _normalize_row(r):
+    g=gcd(*r)
+    if not g:return r
+    if next(v for v in r if v)<0:g=-g
+    return tuple(v//g for v in r) if g!=1 else r
+
+
+def _reduce_row(r,bank):
+    """Exact integer forward residual; no decoder coefficients are needed."""
+    for j,b in bank:
+        v=r[j]
+        if v:
+            a=b[j]
+            # Both multiples are nonzero at the pivot; the new row has
+            # the same class up to nonzero scale modulo the prior span.
+            g=gcd(a,v)
+            r=_normalize_row(tuple((a//g)*x-(v//g)*y for x,y in zip(r,b,strict=True)))
+    return r
+
+
+def _extend_basis(bank,r):
+    r=_reduce_row(r,bank)
+    j=next((i for i,v in enumerate(r) if v),None)
+    if j is None:return bank
+    return tuple(sorted(bank+((j,r),)))
+
+
+def _remember(cache,key,value,cap):
+    cache[key]=value
+    cache.move_to_end(key)
+    if len(cache)>cap:cache.popitem(last=False)
+
+
+class _SemanticGate:
+    """Per-plan structural sufficiency gate; no values or search-state merging.
+
+    A signature identifies a set of primitive nonzero row lines. Equal
+    signatures imply equal spans, but may have different recipe permissions.
+    The Dijkstra frontier continues to use the original named-fact mask.
+    """
+    def __init__(self,facts,n,required):
+        ids={};masks=[]
+        for f in facts.values():
+            mask=0
+            for row in f.matrix:
+                r=_primitive(row)
+                if any(r):mask|=1<<ids.setdefault(r,len(ids))
+            masks.append(mask)
+        self.lines=tuple(ids)
+        self.masks=tuple(masks)
+        self.wanted=tuple(filter(any,(_primitive(x) for x in rows(required,n))))
+        self._bases=OrderedDict()
+        self._answers=OrderedDict()
+
+    def signature(self,state):
+        sig=0
+        while state:
+            bit=state&-state
+            sig|=self.masks[bit.bit_length()-1]
+            state^=bit
+        return sig
+
+    def _basis(self,sig):
+        # Follow deterministic row-prefix ancestry, stopping at a cached
+        # prefix. Iterative even for the full 64 x 64 declared row budget.
+        path=[];cur=sig
+        while cur and cur not in self._bases:
+            bit=1<<(cur.bit_length()-1)
+            path.append((cur,bit.bit_length()-1));cur^=bit
+        bank=self._bases.get(cur,())
+        if cur in self._bases:self._bases.move_to_end(cur)
+        for key,i in reversed(path):
+            bank=_extend_basis(bank,self.lines[i])
+            _remember(self._bases,key,bank,MAX_SEMANTIC_BASES)
+        return bank
+
+    def __call__(self,state):
+        if not self.wanted:return True
+        sig=self.signature(state)
+        if sig in self._answers:
+            self._answers.move_to_end(sig)
+            return self._answers[sig]
+        bank=self._basis(sig)
+        result=all(not any(_reduce_row(r,bank)) for r in self.wanted)
+        _remember(self._answers,sig,result,MAX_SEMANTIC_ANSWERS)
+        return result
+
+
 class Network:
     """Compile declarations once. Facts are named, materialized typed views.
 
@@ -187,10 +284,12 @@ class Network:
                 raise ValueError("purpose source mismatch")
             # Do not prune by matching names: complementary rows may jointly
             # realize the purpose without either being a target-named fact.
-            def complete(s):
-                try:decoder(_stack(self.facts,self.labels(s)),goals.required,self.n)
-                except ValueError:return False
-                return True
+            try:
+                complete=_SemanticGate(self.facts,self.n,goals.required)
+            except ValueError:
+                # Preserve the prior FAIL behavior for a malformed manually
+                # constructed Purpose whose required row widths are invalid.
+                def complete(s):return False
             ids=tuple(k for k in self.recipes if k not in disabled)
         else:
             target=self.mask(goals)
