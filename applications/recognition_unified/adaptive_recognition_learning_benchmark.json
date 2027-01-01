@@ -1,0 +1,207 @@
+{
+  "datasets": {
+    "breast_cancer": {
+      "compile_ns": 19239992,
+      "direct_fit_ns": 347890292,
+      "direct_predict_ns": 19040965,
+      "native_fit_ns": 383060923,
+      "native_predict_ns": 14011267,
+      "sklearn": {
+        "raw_sklearn_tree": {
+          "correct": 134,
+          "fit_ns": 5109195,
+          "n": 143,
+          "query_ns": 163841
+        },
+        "same_encoded_sklearn_forest": {
+          "correct": 138,
+          "fit_ns": 51513719,
+          "n": 143,
+          "query_ns": 2170215
+        },
+        "same_encoded_sklearn_tree": {
+          "correct": 131,
+          "fit_ns": 5779516,
+          "n": 143,
+          "query_ns": 338528
+        }
+      },
+      "v0_1_archived_raw_feature_baselines": {
+        "logistic": {
+          "convergence_warning": false,
+          "correct": 138,
+          "fit_ns": 4995150,
+          "n": 143,
+          "predict_ns": 444231
+        },
+        "mlp": {
+          "convergence_warning": true,
+          "correct": 139,
+          "fit_ns": 238325167,
+          "n": 143,
+          "predict_ns": 507398
+        },
+        "random_forest": {
+          "convergence_warning": false,
+          "correct": 135,
+          "fit_ns": 168635666,
+          "n": 143,
+          "predict_ns": 5423918
+        }
+      }
+    },
+    "digits": {
+      "compile_ns": 81663695,
+      "direct_fit_ns": 2654559827,
+      "direct_predict_ns": 178648174,
+      "native_fit_ns": 2949433521,
+      "native_predict_ns": 222129813,
+      "sklearn": {
+        "raw_sklearn_tree": {
+          "correct": 385,
+          "fit_ns": 21059111,
+          "n": 454,
+          "query_ns": 438481
+        },
+        "same_encoded_sklearn_forest": {
+          "correct": 440,
+          "fit_ns": 181826499,
+          "n": 454,
+          "query_ns": 6476141
+        },
+        "same_encoded_sklearn_tree": {
+          "correct": 387,
+          "fit_ns": 24491675,
+          "n": 454,
+          "query_ns": 658942
+        }
+      },
+      "v0_1_archived_raw_feature_baselines": {
+        "logistic": {
+          "convergence_warning": false,
+          "correct": 440,
+          "fit_ns": 20684329,
+          "n": 454,
+          "predict_ns": 792188
+        },
+        "mlp": {
+          "convergence_warning": false,
+          "correct": 440,
+          "fit_ns": 611716996,
+          "n": 454,
+          "predict_ns": 2420091
+        },
+        "random_forest": {
+          "convergence_warning": false,
+          "correct": 440,
+          "fit_ns": 325641120,
+          "n": 454,
+          "predict_ns": 13400020
+        }
+      }
+    },
+    "iris": {
+      "compile_ns": 1713672,
+      "direct_fit_ns": 56247288,
+      "direct_predict_ns": 4237857,
+      "native_fit_ns": 67417991,
+      "native_predict_ns": 7259762,
+      "sklearn": {
+        "raw_sklearn_tree": {
+          "correct": 38,
+          "fit_ns": 1037877,
+          "n": 39,
+          "query_ns": 233686
+        },
+        "same_encoded_sklearn_forest": {
+          "correct": 36,
+          "fit_ns": 24957992,
+          "n": 39,
+          "query_ns": 2700475
+        },
+        "same_encoded_sklearn_tree": {
+          "correct": 36,
+          "fit_ns": 2169083,
+          "n": 39,
+          "query_ns": 170321
+        }
+      },
+      "v0_1_archived_raw_feature_baselines": {
+        "logistic": {
+          "convergence_warning": false,
+          "correct": 38,
+          "fit_ns": 8673817,
+          "n": 39,
+          "predict_ns": 1334593
+        },
+        "mlp": {
+          "convergence_warning": true,
+          "correct": 36,
+          "fit_ns": 82683961,
+          "n": 39,
+          "predict_ns": 560685
+        },
+        "random_forest": {
+          "convergence_warning": false,
+          "correct": 37,
+          "fit_ns": 120013665,
+          "n": 39,
+          "predict_ns": 6425460
+        }
+      }
+    },
+    "wine": {
+      "compile_ns": 3423838,
+      "direct_fit_ns": 168154138,
+      "direct_predict_ns": 7129813,
+      "native_fit_ns": 158868108,
+      "native_predict_ns": 6445474,
+      "sklearn": {
+        "raw_sklearn_tree": {
+          "correct": 43,
+          "fit_ns": 1430092,
+          "n": 45,
+          "query_ns": 128326
+        },
+        "same_encoded_sklearn_forest": {
+          "correct": 45,
+          "fit_ns": 25823897,
+          "n": 45,
+          "query_ns": 1663324
+        },
+        "same_encoded_sklearn_tree": {
+          "correct": 42,
+          "fit_ns": 1565776,
+          "n": 45,
+          "query_ns": 176752
+        }
+      },
+      "v0_1_archived_raw_feature_baselines": {
+        "logistic": {
+          "convergence_warning": false,
+          "correct": 45,
+          "fit_ns": 3775176,
+          "n": 45,
+          "predict_ns": 316473
+        },
+        "mlp": {
+          "convergence_warning": true,
+          "correct": 45,
+          "fit_ns": 88233575,
+          "n": 45,
+          "predict_ns": 554432
+        },
+        "random_forest": {
+          "convergence_warning": false,
+          "correct": 45,
+          "fit_ns": 119376857,
+          "n": 45,
+          "predict_ns": 4731680
+        }
+      }
+    }
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "timing_note": "Single paired observational run, compile separate, no speed promise."
+}

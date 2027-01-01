@@ -1,0 +1,214 @@
+{
+  "algebra": {
+    "boolean_response_masks": 256,
+    "budget_hold": "pass",
+    "checks": 17933,
+    "historical_return_nonidentifiability": "pass",
+    "xor_blindness_and_repair": "pass"
+  },
+  "datasets": {
+    "breast_cancer": {
+      "all_tree_leaf_slots": 1306,
+      "axis_cuts": 120,
+      "budgeted_atom_repair": {
+        "additions": 4,
+        "defect": "10/3",
+        "status": "HOLD"
+      },
+      "candidate_checks": 32793,
+      "candidate_subsample": 48,
+      "complement_returns": 32793,
+      "data_sha256": "d1a9927bf2bcfb6a7e109641dca400c16bef3e44e031644b2ca5dcb76078e4c4",
+      "ensemble": {
+        "brier": "30370839304872843007916587076413230938930314717692202195671708850459970530206247497170878280197145325487/402490124757501124223856252111188233644689133332532183410713527687966937382417370357282003682104375000000",
+        "correct": 135,
+        "n": 143
+      },
+      "matched_ensemble_vectors": 143,
+      "matched_individual_vectors": 3575,
+      "menu_sha256": "1ab637f3641c1ed20e1c810bf0c41e49c0ba69e5771b84e47da47d7f1924f4e3",
+      "observed_atoms": 426,
+      "redundant_all_node_slots": 2562,
+      "repaired_tree_heldout_diagnostic": {
+        "brier": "210915154490237/1890905311615320",
+        "correct": 132,
+        "n": 143
+      },
+      "root_tree_empirical_defect": "20/3",
+      "rows": 569,
+      "single_tree": {
+        "brier": "1050608838231013/9454526558076600",
+        "correct": 131,
+        "n": 143
+      },
+      "split": {
+        "dev": 142,
+        "fit": 284,
+        "test": 143
+      },
+      "total_internal_splits": 628,
+      "tree_depth_cap": 13,
+      "trees": 25,
+      "v0_1_heldout": {
+        "brier_mean": "1114347740060810/8967641453550351",
+        "correct": 133,
+        "n": 143
+      },
+      "xor_cuts": 45,
+      "xor_internal_splits": 97
+    },
+    "digits": {
+      "all_tree_leaf_slots": 37120,
+      "axis_cuts": 167,
+      "budgeted_atom_repair": {
+        "additions": 4,
+        "defect": "128/3",
+        "status": "HOLD"
+      },
+      "candidate_checks": 194600,
+      "candidate_subsample": 48,
+      "complement_returns": 194600,
+      "data_sha256": "4a1563822da3f5cee997949d92e485599d30a749cad9c631d6e0146c610292c5",
+      "ensemble": {
+        "brier": "15930963748711273910538247076673008671566277335282929969789824722849843866338392040176313819924768391151861000203/75126265705514441545402524020752962527465512462057975375126475727646108388887354174926037721585032790304000000000",
+        "correct": 434,
+        "n": 454
+      },
+      "matched_ensemble_vectors": 454,
+      "matched_individual_vectors": 11350,
+      "menu_sha256": "7ed681c69430ad75cc2d3cfe092cc31c7aa9774915c21a190bc4c447f627d753",
+      "observed_atoms": 1343,
+      "redundant_all_node_slots": 73990,
+      "repaired_tree_heldout_diagnostic": {
+        "brier": "214169400813346374242455816174024502729/900953090819545945193984702096587533312",
+        "correct": 387,
+        "n": 454
+      },
+      "root_tree_empirical_defect": "46",
+      "rows": 1797,
+      "single_tree": {
+        "brier": "214008499800492562667260403988592286153/900953090819545945193984702096587533312",
+        "correct": 387,
+        "n": 454
+      },
+      "split": {
+        "dev": 447,
+        "fit": 896,
+        "test": 454
+      },
+      "total_internal_splits": 3687,
+      "tree_depth_cap": 13,
+      "trees": 25,
+      "v0_1_heldout": {
+        "brier_mean": "26038560045923210575630917307886869559201/41600111569388304387097842589032886763520",
+        "correct": 234,
+        "n": 454
+      },
+      "xor_cuts": 45,
+      "xor_internal_splits": 423
+    },
+    "iris": {
+      "all_tree_leaf_slots": 825,
+      "axis_cuts": 16,
+      "budgeted_atom_repair": {
+        "additions": 4,
+        "defect": "0",
+        "status": "CLOSED"
+      },
+      "candidate_checks": 6050,
+      "candidate_subsample": 48,
+      "complement_returns": 6050,
+      "data_sha256": "2273742ff271189cafce87ec3ac9dc06c0bb4d153b0f955fdcbd5d1112873769",
+      "ensemble": {
+        "brier": "30662820679/183665839500",
+        "correct": 36,
+        "n": 39
+      },
+      "matched_ensemble_vectors": 39,
+      "matched_individual_vectors": 975,
+      "menu_sha256": "b27d68e962933721f79a9339406cc576def0fd59fad22d31f374ae76c0051192",
+      "observed_atoms": 61,
+      "redundant_all_node_slots": 1575,
+      "repaired_tree_heldout_diagnostic": {
+        "brier": "176166347/1133739750",
+        "correct": 36,
+        "n": 39
+      },
+      "root_tree_empirical_defect": "10/3",
+      "rows": 150,
+      "single_tree": {
+        "brier": "30662820679/183665839500",
+        "correct": 36,
+        "n": 39
+      },
+      "split": {
+        "dev": 36,
+        "fit": 75,
+        "test": 39
+      },
+      "total_internal_splits": 250,
+      "tree_depth_cap": 13,
+      "trees": 25,
+      "v0_1_heldout": {
+        "brier_mean": "35029672/127766925",
+        "correct": 33,
+        "n": 39
+      },
+      "xor_cuts": 6,
+      "xor_internal_splits": 0
+    },
+    "wine": {
+      "all_tree_leaf_slots": 1008,
+      "axis_cuts": 52,
+      "budgeted_atom_repair": {
+        "additions": 4,
+        "defect": "7/3",
+        "status": "HOLD"
+      },
+      "candidate_checks": 15516,
+      "candidate_subsample": 48,
+      "complement_returns": 15516,
+      "data_sha256": "6696235dc67583674c249ded17ff7781fc92669f4163dfc225dc6f05fe872cca",
+      "ensemble": {
+        "brier": "10981299056382228125378808026237249/204534258122200902005691330750000000",
+        "correct": 45,
+        "n": 45
+      },
+      "matched_ensemble_vectors": 45,
+      "matched_individual_vectors": 1125,
+      "menu_sha256": "f7d0db1bdf32e70b5d0d08a7d61b66783bf847fbfbdcbc3c821c01f417d88bc7",
+      "observed_atoms": 133,
+      "redundant_all_node_slots": 1941,
+      "repaired_tree_heldout_diagnostic": {
+        "brier": "711296383333/8392056300000",
+        "correct": 42,
+        "n": 45
+      },
+      "root_tree_empirical_defect": "17/3",
+      "rows": 178,
+      "single_tree": {
+        "brier": "745797059233/8392056300000",
+        "correct": 41,
+        "n": 45
+      },
+      "split": {
+        "dev": 45,
+        "fit": 88,
+        "test": 45
+      },
+      "total_internal_splits": 311,
+      "tree_depth_cap": 13,
+      "trees": 25,
+      "v0_1_heldout": {
+        "brier_mean": "6246479/32319000",
+        "correct": 41,
+        "n": 45
+      },
+      "xor_cuts": 45,
+      "xor_internal_splits": 55
+    }
+  },
+  "reference_nrle_v0_1_sha256": "1f3b430acd87175006996f68aa5412cc1406b0c4b1e8bad9c560fe8cd3b56ff3",
+  "schema": "NRLE-0.2",
+  "scikit_learn": "1.8.0"
+}
