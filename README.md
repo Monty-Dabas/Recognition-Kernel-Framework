@@ -24,6 +24,8 @@ Read the [exact common-reference identity, conditional cryptographic non-interfe
 
 **The reference may change; the relations, ownership and security obligations must be preserved.**
 
+**Cryptographic continuity proof and SDK:** [CRNI-1 — exact conditional non-interference theorem and executable public-boundary check](sdk/README.md#cryptographic-safety-under-a-non-operative-reference-shift). SDK 1.0.0rc2 adds this check without changing the ten pinned engine sources or cryptographic primitives; a declared match is not a security audit. The earlier pinned SDK download below remains the historical rc1 source.
+
 ## Download, run and independently verify
 
 **[Download pinned public source (ZIP)](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/archive/dfcad07a65ca6045b7a597bc0ed83cd7b76f12c7.zip)** · [Browse the exact SDK release-candidate revision](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/dfcad07a65ca6045b7a597bc0ed83cd7b76f12c7) · [Fresh-clone reproduction: commands, tested commits and results](sdk/README.md#fresh-clone-reproduction--1-january-2027).
