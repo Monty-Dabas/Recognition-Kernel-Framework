@@ -1,0 +1,236 @@
+{
+  "algebra": {
+    "all_three_exponential_sectors": "pass",
+    "budget_hold": "pass",
+    "checks": 15376,
+    "curvature_sign_and_flat_controls": "pass",
+    "response_masks": 256
+  },
+  "datasets": {
+    "locked": {
+      "breast_cancer": {
+        "classes": 2,
+        "correct": 135,
+        "curvature_candidate_checks": 32793,
+        "data_sha256": "d1a9927bf2bcfb6a7e109641dca400c16bef3e44e031644b2ca5dcb76078e4c4",
+        "dev": 142,
+        "exact_trees_matched": 25,
+        "fit": 284,
+        "joint_rank_slots": 322,
+        "matched_exact_vectors": 143,
+        "menu_sha256": "1ab637f3641c1ed20e1c810bf0c41e49c0ba69e5771b84e47da47d7f1924f4e3",
+        "operator_decisions_matched": 143,
+        "operator_hold": 0,
+        "operator_ties": 0,
+        "rows": 569,
+        "sectors": {
+          "circular": 143,
+          "hyperbolic": 0,
+          "parabolic": 0
+        },
+        "seed": 20270101,
+        "split_sha256": "221a3328775832d9c52fb62b428446acf521a29e47a88a647de7038e4e109178",
+        "test": 143
+      },
+      "digits": {
+        "classes": 10,
+        "correct": 434,
+        "curvature_candidate_checks": 194600,
+        "data_sha256": "4a1563822da3f5cee997949d92e485599d30a749cad9c631d6e0146c610292c5",
+        "dev": 447,
+        "exact_trees_matched": 25,
+        "fit": 896,
+        "joint_rank_slots": 10810,
+        "matched_exact_vectors": 454,
+        "menu_sha256": "7ed681c69430ad75cc2d3cfe092cc31c7aa9774915c21a190bc4c447f627d753",
+        "operator_decisions_matched": 454,
+        "operator_hold": 0,
+        "operator_ties": 652,
+        "rows": 1797,
+        "sectors": {
+          "circular": 2583,
+          "hyperbolic": 1503,
+          "parabolic": 0
+        },
+        "seed": 20270101,
+        "split_sha256": "0a0ff95c5fbf2146cef82022b11755c076ff5f1e485a8147604f5278ed6aafe7",
+        "test": 454
+      },
+      "iris": {
+        "classes": 3,
+        "correct": 36,
+        "curvature_candidate_checks": 6050,
+        "data_sha256": "2273742ff271189cafce87ec3ac9dc06c0bb4d153b0f955fdcbd5d1112873769",
+        "dev": 36,
+        "exact_trees_matched": 25,
+        "fit": 75,
+        "joint_rank_slots": 33,
+        "matched_exact_vectors": 39,
+        "menu_sha256": "b27d68e962933721f79a9339406cc576def0fd59fad22d31f374ae76c0051192",
+        "operator_decisions_matched": 39,
+        "operator_hold": 0,
+        "operator_ties": 16,
+        "rows": 150,
+        "sectors": {
+          "circular": 60,
+          "hyperbolic": 16,
+          "parabolic": 2
+        },
+        "seed": 20270101,
+        "split_sha256": "840637c425739f6bbed0bcd886a874949ed21e12bb1616fddd1edda297ccae53",
+        "test": 39
+      },
+      "wine": {
+        "classes": 3,
+        "correct": 45,
+        "curvature_candidate_checks": 15516,
+        "data_sha256": "6696235dc67583674c249ded17ff7781fc92669f4163dfc225dc6f05fe872cca",
+        "dev": 45,
+        "exact_trees_matched": 25,
+        "fit": 88,
+        "joint_rank_slots": 207,
+        "matched_exact_vectors": 45,
+        "menu_sha256": "f7d0db1bdf32e70b5d0d08a7d61b66783bf847fbfbdcbc3c821c01f417d88bc7",
+        "operator_decisions_matched": 45,
+        "operator_hold": 0,
+        "operator_ties": 7,
+        "rows": 178,
+        "sectors": {
+          "circular": 78,
+          "hyperbolic": 12,
+          "parabolic": 0
+        },
+        "seed": 20270101,
+        "split_sha256": "67ab85f3f80537e624b429d3c2bb88291113917838eaf11726a6cefe08af5bac",
+        "test": 45
+      }
+    },
+    "new_partition": {
+      "breast_cancer": {
+        "classes": 2,
+        "correct": 137,
+        "curvature_candidate_checks": 34212,
+        "data_sha256": "d1a9927bf2bcfb6a7e109641dca400c16bef3e44e031644b2ca5dcb76078e4c4",
+        "dev": 142,
+        "exact_trees_matched": 25,
+        "fit": 284,
+        "joint_rank_slots": 368,
+        "matched_exact_vectors": 143,
+        "menu_sha256": "f33993a3b74042bbb22ad61e7eb5c2df19fcfda50a78c6068d352279507f7bfe",
+        "operator_decisions_matched": 143,
+        "operator_hold": 0,
+        "operator_ties": 0,
+        "rows": 569,
+        "sectors": {
+          "circular": 143,
+          "hyperbolic": 0,
+          "parabolic": 0
+        },
+        "seed": 20270107,
+        "split_sha256": "fa11053b7eef6816fddcb75739d96cf0f8dacc7cac1e3f22abef6cd666a7db22",
+        "test": 143
+      },
+      "diabetes_threshold": {
+        "classes": 2,
+        "correct": 80,
+        "curvature_candidate_checks": 88356,
+        "data_sha256": "0b74fac98d263b1decdb77f89986304c33b1b38d853f8fbd4e7063a5b469831a",
+        "dev": 110,
+        "exact_trees_matched": 25,
+        "fit": 221,
+        "joint_rank_slots": 612,
+        "matched_exact_vectors": 111,
+        "menu_sha256": "e8859b3247fc3fde7d970c92870c6ffa4c14557012aab048c115dbd215a315b6",
+        "operator_decisions_matched": 111,
+        "operator_hold": 0,
+        "operator_ties": 0,
+        "original_regression_target_sha256": "ca7262612086ab58e1e2bb88433d1b08e8650a21326648ca4b971b43c3663b34",
+        "rows": 442,
+        "sectors": {
+          "circular": 111,
+          "hyperbolic": 0,
+          "parabolic": 0
+        },
+        "seed": 20270107,
+        "split_sha256": "5dab2870673fb2ff512e031ae0ef135c76ace948af92fad1bd36e4fb89854612",
+        "task": "artificial binary threshold >=150 on original longitudinal target; not a clinical diagnosis",
+        "test": 111
+      },
+      "digits": {
+        "classes": 10,
+        "correct": 430,
+        "curvature_candidate_checks": 196804,
+        "data_sha256": "4a1563822da3f5cee997949d92e485599d30a749cad9c631d6e0146c610292c5",
+        "dev": 447,
+        "exact_trees_matched": 25,
+        "fit": 896,
+        "joint_rank_slots": 10430,
+        "matched_exact_vectors": 454,
+        "menu_sha256": "c3ed7e64f1af502b92c16c61adfb1a3583b2327dca9f90c0206da13ba172d981",
+        "operator_decisions_matched": 454,
+        "operator_hold": 0,
+        "operator_ties": 655,
+        "rows": 1797,
+        "sectors": {
+          "circular": 2568,
+          "hyperbolic": 1518,
+          "parabolic": 0
+        },
+        "seed": 20270107,
+        "split_sha256": "ffe31141dfee1790b3a5c80f8bf1bb938bb3b000515fb5f3783f2144af58f2f8",
+        "test": 454
+      },
+      "iris": {
+        "classes": 3,
+        "correct": 33,
+        "curvature_candidate_checks": 7700,
+        "data_sha256": "2273742ff271189cafce87ec3ac9dc06c0bb4d153b0f955fdcbd5d1112873769",
+        "dev": 36,
+        "exact_trees_matched": 25,
+        "fit": 75,
+        "joint_rank_slots": 42,
+        "matched_exact_vectors": 39,
+        "menu_sha256": "40430d3721e83467c759dfa885a39cb1d209ccb89d80dcafb81680d91ad38412",
+        "operator_decisions_matched": 39,
+        "operator_hold": 0,
+        "operator_ties": 9,
+        "rows": 150,
+        "sectors": {
+          "circular": 63,
+          "hyperbolic": 11,
+          "parabolic": 4
+        },
+        "seed": 20270107,
+        "split_sha256": "fc51f876519da933c12dac8e6bae584fc781500821ad83c7c3d7afa9be5a0d92",
+        "test": 39
+      },
+      "wine": {
+        "classes": 3,
+        "correct": 41,
+        "curvature_candidate_checks": 10711,
+        "data_sha256": "6696235dc67583674c249ded17ff7781fc92669f4163dfc225dc6f05fe872cca",
+        "dev": 45,
+        "exact_trees_matched": 25,
+        "fit": 88,
+        "joint_rank_slots": 135,
+        "matched_exact_vectors": 45,
+        "menu_sha256": "f414b87ab0a97a4f9608f6e717d3af4b791837cefc49ed9ea8820d8a446f0018",
+        "operator_decisions_matched": 45,
+        "operator_hold": 0,
+        "operator_ties": 5,
+        "rows": 178,
+        "sectors": {
+          "circular": 76,
+          "hyperbolic": 14,
+          "parabolic": 0
+        },
+        "seed": 20270107,
+        "split_sha256": "7b56331d4f1e0bc15372221177704e32039d9f0d3ee9580d437a8b5d3e4f79e8",
+        "test": 45
+      }
+    }
+  },
+  "prior_sha256": "8b7eadb942b3043255fe3a62130286050632fb712973b5064a120c3030a9c1c2",
+  "schema": "NRLE-0.4",
+  "sklearn": "1.8.0"
+}

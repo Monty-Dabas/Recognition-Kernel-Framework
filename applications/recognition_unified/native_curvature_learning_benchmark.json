@@ -1,0 +1,83 @@
+{
+  "datasets": {
+    "locked": {
+      "breast_cancer": {
+        "conventional_integer_fit_ns": 212814696,
+        "curvature_fit_ns": 278687612,
+        "direct_argmax_ns": 149552,
+        "exponential_tournament_ns": 24446417,
+        "old_fraction_fit_ns": 445577943,
+        "repeats": 3
+      },
+      "digits": {
+        "conventional_integer_fit_ns": 1539835563,
+        "curvature_fit_ns": 1989314184,
+        "direct_argmax_ns": 3274377,
+        "exponential_tournament_ns": 478281555,
+        "old_fraction_fit_ns": 2563477588,
+        "repeats": 3
+      },
+      "iris": {
+        "conventional_integer_fit_ns": 54820230,
+        "curvature_fit_ns": 62146473,
+        "direct_argmax_ns": 71745,
+        "exponential_tournament_ns": 11952551,
+        "old_fraction_fit_ns": 87440936,
+        "repeats": 3
+      },
+      "wine": {
+        "conventional_integer_fit_ns": 127405072,
+        "curvature_fit_ns": 126707494,
+        "direct_argmax_ns": 148949,
+        "exponential_tournament_ns": 16397072,
+        "old_fraction_fit_ns": 240828271,
+        "repeats": 3
+      }
+    },
+    "new_partition": {
+      "breast_cancer": {
+        "conventional_integer_fit_ns": 206927252,
+        "curvature_fit_ns": 224545977,
+        "direct_argmax_ns": 175904,
+        "exponential_tournament_ns": 25413803,
+        "old_fraction_fit_ns": 421845364,
+        "repeats": 1
+      },
+      "diabetes_threshold": {
+        "conventional_integer_fit_ns": 417680762,
+        "curvature_fit_ns": 409174915,
+        "direct_argmax_ns": 143213,
+        "exponential_tournament_ns": 15653286,
+        "old_fraction_fit_ns": 958217261,
+        "repeats": 1
+      },
+      "digits": {
+        "conventional_integer_fit_ns": 1482688316,
+        "curvature_fit_ns": 1532518712,
+        "direct_argmax_ns": 3722463,
+        "exponential_tournament_ns": 495237244,
+        "old_fraction_fit_ns": 2608133582,
+        "repeats": 1
+      },
+      "iris": {
+        "conventional_integer_fit_ns": 61905182,
+        "curvature_fit_ns": 68526329,
+        "direct_argmax_ns": 1222115,
+        "exponential_tournament_ns": 10741263,
+        "old_fraction_fit_ns": 104974145,
+        "repeats": 1
+      },
+      "wine": {
+        "conventional_integer_fit_ns": 96427158,
+        "curvature_fit_ns": 104105319,
+        "direct_argmax_ns": 83812,
+        "exponential_tournament_ns": 16796403,
+        "old_fraction_fit_ns": 189417239,
+        "repeats": 1
+      }
+    }
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "timing_note": "Paired medians of three for locked fit and gate comparisons; single observation on new partitions. No timing-based correctness assertion."
+}
