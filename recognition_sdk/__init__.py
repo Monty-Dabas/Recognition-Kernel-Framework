@@ -21,6 +21,11 @@ from .crypto_continuity import (
 
 from .reference_neutrality import ReferenceNeutralityResult, check_reference_neutrality
 
+from .public_assurance import (
+    LedgerReferenceState, shift_ledger_reference, check_ledger_reference,
+    generate_public_assurance_certificate, verify_public_assurance_certificate,
+)
+
 __version__ = "1.0.0rc2"
 Axis = _rep.Axis
 Schema = _rep.Schema
@@ -50,7 +55,9 @@ __all__ = [
     "bound_gate", "Sample", "prepare_spectral", "compile_spectral_bank",
     "Readout", "compile_readout", "compile_word_readout", "verify_engine_sources",
     "CryptoReferenceContract", "CryptoContinuityResult", "compare_crypto_reference",
-    "ReferenceNeutralityResult", "check_reference_neutrality"
+    "ReferenceNeutralityResult", "check_reference_neutrality",
+    "LedgerReferenceState", "shift_ledger_reference", "check_ledger_reference",
+    "generate_public_assurance_certificate", "verify_public_assurance_certificate"
 ]
 
 
