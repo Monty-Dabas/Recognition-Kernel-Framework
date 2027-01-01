@@ -64,6 +64,7 @@ The solid path is the intended direct recognition workflow. Dashed paths are opt
 - [Engine implementation and current releases](applications/recognition_unified/README.md)
 - [Technological architecture and source map](TECHNOLOGICAL_ARCHITECTURE.md)
 - [Scalable URE v1.2](applications/recognition_unified/SCALABLE.md) and [incremental purpose-driven execution](applications/recognition_unified/PURPOSE_EXECUTION.md)
+- [Intrinsic semantic planning (PDRC v0.3)](applications/recognition_unified/SEMANTIC_PLANNING.md) — exact residual admission and bounded structural reuse, with unchanged plans and readout.
 - [Representation interoperability](applications/recognition_unified/REPRESENTATION_INTEROPERABILITY.md) and [prepared representation interface](applications/recognition_unified/PREPARED_REPRESENTATION.md)
 - [Learning and certified decision execution](applications/recognition_unified/ADAPTIVE_RECOGNITION_CAPACITY.md)
 
