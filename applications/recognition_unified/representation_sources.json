@@ -1,0 +1,57 @@
+[
+  {
+    "id": "environment",
+    "repo": "PacktPublishing/Practical-Time-Series-Analysis",
+    "ref": "9105e30913239f81ebd79e6812370797bf63cf9b",
+    "path": "Data Files/PRSA_data_2010.1.1-2014.12.31.csv",
+    "start_line": 35000,
+    "end_line": 37000,
+    "source_blob_sha": "604d55ea26a305fe2312ffffc157e73315dd007f",
+    "selected_sha256": "9322ae50dd2c402dfcd8c458ee62473ce39918d13431f386eba46694d949b8d6",
+    "header": "No,year,month,day,hour,pm2.5,DEWP,TEMP,PRES,cbwd,Iws,Is,Ir"
+  },
+  {
+    "id": "climate",
+    "repo": "datasets/global-temp",
+    "ref": "e118ad7d69eab3da132388a391ea2846c7150028",
+    "path": "data/monthly.csv",
+    "start_line": 1,
+    "end_line": 5000,
+    "source_blob_sha": "39835cdfb3a29ff97d20ced9c09e9cc8cc02a273",
+    "selected_sha256": "5020d00235985ec7ddde45395c53b33f95628df9c1592d89a1e98c53c297b649",
+    "header": null
+  },
+  {
+    "id": "energy",
+    "repo": "jenfly/opsd",
+    "ref": "e62374961f90a1accced6d2bbca5afe7f9e05045",
+    "path": "opsd_germany_daily.csv",
+    "start_line": 3288,
+    "end_line": 4384,
+    "source_blob_sha": "312bc7984e453559155b2df404c5f991148c3e08",
+    "selected_sha256": "4a7530c240c0ef5bed718aacfe27c1867230fdebe44bdb8a158eb3864489dbd7",
+    "header": "Date,Consumption,Wind,Solar,Wind+Solar"
+  },
+  {
+    "id": "financial_market",
+    "repo": "datasets/finance-vix",
+    "ref": "8354ed8aa0a881cbaf20fa443541733c8302c7e8",
+    "path": "data/vix-daily.csv",
+    "start_line": 7300,
+    "end_line": 8750,
+    "source_blob_sha": "2d4d27500170b1756bf52df83a467e9b3b0afeeb",
+    "selected_sha256": "105db32c8c4d1cd12bdeeb5cfc68d5662623745d7222946850903d59395588f6",
+    "header": "DATE,OPEN,HIGH,LOW,CLOSE"
+  },
+  {
+    "id": "supply_chain",
+    "repo": "aniyant/shipment-pricing-prediction-dataset",
+    "ref": "ca1e4916a3e0a6bd4ef9738eadd54431e7f6e210",
+    "path": "SCMS_Delivery_History_Dataset.csv",
+    "start_line": 1,
+    "end_line": 750,
+    "source_blob_sha": "17fd0f390cd0f8cad926883c42996b2fc63c3fb5",
+    "selected_sha256": "7d9bbc632aff5ff5e3880a417a75f2db416dd2ebad6df305dc2c0802107566ea",
+    "header": null
+  }
+]
