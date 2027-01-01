@@ -1,0 +1,60 @@
+{
+  "ai": {
+    "output_sha256": "bba75df6222a590f38b7390b5f02c24b48e876cb21dd6f54d7f08e41d661a00e",
+    "records": 5,
+    "timings": {
+      "existing_direct": {
+        "median_ns": 1115130288,
+        "samples_ns": [
+          1185076865,
+          1115130288,
+          1260179192,
+          1068645020,
+          891008920
+        ]
+      },
+      "sdk_aliases": {
+        "median_ns": 1131498795,
+        "samples_ns": [
+          1131498795,
+          1283220360,
+          1210511878,
+          975858876,
+          1056314066
+        ]
+      }
+    }
+  },
+  "ai_revision": "ab3b8292091f36ac4d145e35366d50d9ffdde15a",
+  "iel": {
+    "output_sha256": "9e01e87f080e046e8602502fb131c956b2b31c16835a3824fe39eb44d1242ba7",
+    "records": 37,
+    "timings": {
+      "existing_direct": {
+        "median_ns": 48946052,
+        "samples_ns": [
+          51554847,
+          48946052,
+          48900325,
+          54898839,
+          47348884
+        ]
+      },
+      "sdk_aliases": {
+        "median_ns": 51762600,
+        "samples_ns": [
+          51762600,
+          50045387,
+          53286883,
+          51158568,
+          52969627
+        ]
+      }
+    }
+  },
+  "iel_revision": "7fea6042d904d4dd34b25fae0672cb633c47b740",
+  "python": "3.12.16",
+  "repeats": 5,
+  "scope": "complete IEL plan and full AI recommend on existing synthetic cases; identical returned records/receipts; temporary candidate only, same underlying exact planning algorithm; SDK provenance checks included, no LLM or hardware timing",
+  "sdk_revision": "dfcad07a65ca6045b7a597bc0ed83cd7b76f12c7"
+}
