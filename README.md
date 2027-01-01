@@ -16,7 +16,7 @@ Our research perspective is that even the reality we observe is encountered thro
 
 ## The Recognition Kernel Engine
 
-**Developer quickstart:** [Recognition Kernel SDK 1.0.0rc1](sdk/README.md) is the documented, buildable release-candidate interface to the pinned existing engine. See the [matched exact performance audit](sdk/PERFORMANCE_AUDIT.md) and its raw timing record, including retained negative cases. No new mathematical layer or application representation is introduced.
+**Developer quickstart:** [Recognition Kernel SDK 1.0.0rc1](sdk/README.md) is the documented, buildable release-candidate interface to the pinned existing engine. See the [matched exact performance audit](sdk/PERFORMANCE_AUDIT.md) and its raw timing record, including retained negative cases. No new mathematical layer or application representation is introduced. [All 19 public repositories and runnable representations](PUBLIC_REPOSITORY_MAP.md) · [application-by-application SDK migration audit](sdk/APPLICATION_MIGRATION_AUDIT.md).
 
 The Unified Recognition Engine (URE) is the computational core of the framework. Its purpose is to recognize what information matters to a task, acquire it when needed, retain what future responses require, and produce a result with a checkable evidence boundary.
 
