@@ -1,0 +1,347 @@
+{
+  "datasets": {
+    "breast_cancer": {
+      "actual_ngre_generic_root_ms": 0.749675,
+      "demand_compilers": {
+        "0": {
+          "cold_plan_batch_ms": 90.353421,
+          "cold_stats": {
+            "cached_columns": 0,
+            "cached_event_weights": 0,
+            "evictions": 0,
+            "hits": 0,
+            "misses": 3575
+          }
+        },
+        "128": {
+          "cold_plan_batch_ms": 36.932155,
+          "cold_stats": {
+            "cached_columns": 128,
+            "cached_event_weights": 2894,
+            "evictions": 718,
+            "hits": 2729,
+            "misses": 846
+          },
+          "warm_plan_batch_ms": 37.885352,
+          "warm_stats": {
+            "cached_columns": 128,
+            "cached_event_weights": 2894,
+            "evictions": 3082,
+            "hits": 11090,
+            "misses": 3210
+          }
+        },
+        "512": {
+          "cold_plan_batch_ms": 30.740602,
+          "cold_stats": {
+            "cached_columns": 398,
+            "cached_event_weights": 3456,
+            "evictions": 0,
+            "hits": 3177,
+            "misses": 398
+          },
+          "warm_plan_batch_ms": 21.892467,
+          "warm_stats": {
+            "cached_columns": 398,
+            "cached_event_weights": 3456,
+            "evictions": 0,
+            "hits": 13902,
+            "misses": 398
+          }
+        },
+        "None": {
+          "cold_plan_batch_ms": 27.417611,
+          "cold_stats": {
+            "cached_columns": 398,
+            "cached_event_weights": 3456,
+            "evictions": 0,
+            "hits": 3177,
+            "misses": 398
+          },
+          "warm_plan_batch_ms": 22.745244,
+          "warm_stats": {
+            "cached_columns": 398,
+            "cached_event_weights": 3456,
+            "evictions": 0,
+            "hits": 13902,
+            "misses": 398
+          }
+        },
+        "eager": {
+          "cold_plan_batch_ms": 30.227422,
+          "cold_stats": {
+            "cached_columns": 490,
+            "cached_event_weights": 3550,
+            "evictions": 0,
+            "hits": 3575,
+            "misses": 490
+          }
+        }
+      },
+      "lazy_schur_popcount_forest_ms": 32.456373,
+      "local_specialized_root_ms": 0.228347,
+      "matched_popcount_curvature_forest_ms": 55.262571,
+      "nrle_conventional_exact_forest_ms": 217.561527,
+      "nrle_original_demand_plan_batch_ms": 64.762877,
+      "nrle_v06_curvature_forest_ms": 185.586707
+    },
+    "digits": {
+      "actual_ngre_generic_root_ms": 1.789252,
+      "demand_compilers": {
+        "0": {
+          "cold_plan_batch_ms": 534.691596,
+          "cold_stats": {
+            "cached_columns": 0,
+            "cached_event_weights": 0,
+            "evictions": 0,
+            "hits": 0,
+            "misses": 11350
+          }
+        },
+        "128": {
+          "cold_plan_batch_ms": 477.474096,
+          "cold_stats": {
+            "cached_columns": 128,
+            "cached_event_weights": 1491,
+            "evictions": 9604,
+            "hits": 1618,
+            "misses": 9732
+          },
+          "warm_plan_batch_ms": 477.563366,
+          "warm_stats": {
+            "cached_columns": 128,
+            "cached_event_weights": 1491,
+            "evictions": 38791,
+            "hits": 6481,
+            "misses": 38919
+          }
+        },
+        "512": {
+          "cold_plan_batch_ms": 317.480492,
+          "cold_stats": {
+            "cached_columns": 512,
+            "cached_event_weights": 5835,
+            "evictions": 5174,
+            "hits": 5664,
+            "misses": 5686
+          },
+          "warm_plan_batch_ms": 300.5076,
+          "warm_stats": {
+            "cached_columns": 512,
+            "cached_event_weights": 5835,
+            "evictions": 21836,
+            "hits": 23052,
+            "misses": 22348
+          }
+        },
+        "None": {
+          "cold_plan_batch_ms": 157.318939,
+          "cold_stats": {
+            "cached_columns": 2178,
+            "cached_event_weights": 10540,
+            "evictions": 0,
+            "hits": 9172,
+            "misses": 2178
+          },
+          "warm_plan_batch_ms": 60.306457,
+          "warm_stats": {
+            "cached_columns": 2178,
+            "cached_event_weights": 10540,
+            "evictions": 0,
+            "hits": 43222,
+            "misses": 2178
+          }
+        },
+        "eager": {
+          "cold_plan_batch_ms": 177.139429,
+          "cold_stats": {
+            "cached_columns": 2870,
+            "cached_event_weights": 11175,
+            "evictions": 0,
+            "hits": 11350,
+            "misses": 2870
+          }
+        }
+      },
+      "lazy_schur_popcount_forest_ms": 335.919662,
+      "local_specialized_root_ms": 0.660871,
+      "matched_popcount_curvature_forest_ms": 567.128544,
+      "nrle_conventional_exact_forest_ms": 987.916212,
+      "nrle_original_demand_plan_batch_ms": 530.594165,
+      "nrle_v06_curvature_forest_ms": 1036.3916
+    },
+    "iris": {
+      "actual_ngre_generic_root_ms": 0.157337,
+      "demand_compilers": {
+        "0": {
+          "cold_plan_batch_ms": 30.922895,
+          "cold_stats": {
+            "cached_columns": 0,
+            "cached_event_weights": 0,
+            "evictions": 0,
+            "hits": 0,
+            "misses": 975
+          }
+        },
+        "128": {
+          "cold_plan_batch_ms": 11.887214,
+          "cold_stats": {
+            "cached_columns": 128,
+            "cached_event_weights": 803,
+            "evictions": 97,
+            "hits": 750,
+            "misses": 225
+          },
+          "warm_plan_batch_ms": 7.310554,
+          "warm_stats": {
+            "cached_columns": 128,
+            "cached_event_weights": 803,
+            "evictions": 472,
+            "hits": 3300,
+            "misses": 600
+          }
+        },
+        "512": {
+          "cold_plan_batch_ms": 9.566081,
+          "cold_stats": {
+            "cached_columns": 200,
+            "cached_event_weights": 850,
+            "evictions": 0,
+            "hits": 775,
+            "misses": 200
+          },
+          "warm_plan_batch_ms": 3.055766,
+          "warm_stats": {
+            "cached_columns": 200,
+            "cached_event_weights": 850,
+            "evictions": 0,
+            "hits": 3700,
+            "misses": 200
+          }
+        },
+        "None": {
+          "cold_plan_batch_ms": 8.427772,
+          "cold_stats": {
+            "cached_columns": 200,
+            "cached_event_weights": 850,
+            "evictions": 0,
+            "hits": 775,
+            "misses": 200
+          },
+          "warm_plan_batch_ms": 1.19555,
+          "warm_stats": {
+            "cached_columns": 200,
+            "cached_event_weights": 850,
+            "evictions": 0,
+            "hits": 3700,
+            "misses": 200
+          }
+        },
+        "eager": {
+          "cold_plan_batch_ms": 8.704371,
+          "cold_stats": {
+            "cached_columns": 225,
+            "cached_event_weights": 900,
+            "evictions": 0,
+            "hits": 975,
+            "misses": 225
+          }
+        }
+      },
+      "lazy_schur_popcount_forest_ms": 10.777209,
+      "local_specialized_root_ms": 0.067755,
+      "matched_popcount_curvature_forest_ms": 20.263265,
+      "nrle_conventional_exact_forest_ms": 52.042896,
+      "nrle_original_demand_plan_batch_ms": 30.519242,
+      "nrle_v06_curvature_forest_ms": 46.442072
+    },
+    "wine": {
+      "actual_ngre_generic_root_ms": 0.52134,
+      "demand_compilers": {
+        "0": {
+          "cold_plan_batch_ms": 32.229904,
+          "cold_stats": {
+            "cached_columns": 0,
+            "cached_event_weights": 0,
+            "evictions": 0,
+            "hits": 0,
+            "misses": 1125
+          }
+        },
+        "128": {
+          "cold_plan_batch_ms": 12.107585,
+          "cold_stats": {
+            "cached_columns": 128,
+            "cached_event_weights": 868,
+            "evictions": 156,
+            "hits": 841,
+            "misses": 284
+          },
+          "warm_plan_batch_ms": 10.490222,
+          "warm_stats": {
+            "cached_columns": 128,
+            "cached_event_weights": 868,
+            "evictions": 849,
+            "hits": 3523,
+            "misses": 977
+          }
+        },
+        "512": {
+          "cold_plan_batch_ms": 8.481286,
+          "cold_stats": {
+            "cached_columns": 199,
+            "cached_event_weights": 1077,
+            "evictions": 0,
+            "hits": 926,
+            "misses": 199
+          },
+          "warm_plan_batch_ms": 2.800986,
+          "warm_stats": {
+            "cached_columns": 199,
+            "cached_event_weights": 1077,
+            "evictions": 0,
+            "hits": 4301,
+            "misses": 199
+          }
+        },
+        "None": {
+          "cold_plan_batch_ms": 7.769166,
+          "cold_stats": {
+            "cached_columns": 199,
+            "cached_event_weights": 1077,
+            "evictions": 0,
+            "hits": 926,
+            "misses": 199
+          },
+          "warm_plan_batch_ms": 3.593381,
+          "warm_stats": {
+            "cached_columns": 199,
+            "cached_event_weights": 1077,
+            "evictions": 0,
+            "hits": 4301,
+            "misses": 199
+          }
+        },
+        "eager": {
+          "cold_plan_batch_ms": 10.41473,
+          "cold_stats": {
+            "cached_columns": 268,
+            "cached_event_weights": 1125,
+            "evictions": 0,
+            "hits": 1125,
+            "misses": 268
+          }
+        }
+      },
+      "lazy_schur_popcount_forest_ms": 30.535969,
+      "local_specialized_root_ms": 0.179615,
+      "matched_popcount_curvature_forest_ms": 53.6231,
+      "nrle_conventional_exact_forest_ms": 110.243112,
+      "nrle_original_demand_plan_batch_ms": 30.544347,
+      "nrle_v06_curvature_forest_ms": 116.824422
+    }
+  },
+  "notes": "median three; forest timings exclude common menu encoding but include bitset compilation; demand cold includes cache construction, warm includes lookup; root shared compiled bit bank; exact identical outputs, no hardware/general advantage guarantee",
+  "python": "3.12.16",
+  "sklearn": "1.8.0"
+}
