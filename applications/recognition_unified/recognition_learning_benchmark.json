@@ -1,0 +1,148 @@
+{
+  "datasets": {
+    "breast_cancer": {
+      "matched_timing": {
+        "MarginalLedger": {
+          "fit_median_ns": 7004344,
+          "query_median_ns": 281362
+        },
+        "RecognitionLedger": {
+          "fit_median_ns": 6819215,
+          "query_median_ns": 792887
+        }
+      },
+      "raw_feature_baselines": {
+        "logistic": {
+          "convergence_warning": false,
+          "correct": 138,
+          "fit_ns": 4995150,
+          "n": 143,
+          "predict_ns": 444231
+        },
+        "mlp": {
+          "convergence_warning": true,
+          "correct": 139,
+          "fit_ns": 238325167,
+          "n": 143,
+          "predict_ns": 507398
+        },
+        "random_forest": {
+          "convergence_warning": false,
+          "correct": 135,
+          "fit_ns": 168635666,
+          "n": 143,
+          "predict_ns": 5423918
+        }
+      }
+    },
+    "digits": {
+      "matched_timing": {
+        "MarginalLedger": {
+          "fit_median_ns": 23323939,
+          "query_median_ns": 2482421
+        },
+        "RecognitionLedger": {
+          "fit_median_ns": 24040346,
+          "query_median_ns": 5985887
+        }
+      },
+      "raw_feature_baselines": {
+        "logistic": {
+          "convergence_warning": false,
+          "correct": 440,
+          "fit_ns": 20684329,
+          "n": 454,
+          "predict_ns": 792188
+        },
+        "mlp": {
+          "convergence_warning": false,
+          "correct": 440,
+          "fit_ns": 611716996,
+          "n": 454,
+          "predict_ns": 2420091
+        },
+        "random_forest": {
+          "convergence_warning": false,
+          "correct": 440,
+          "fit_ns": 325641120,
+          "n": 454,
+          "predict_ns": 13400020
+        }
+      }
+    },
+    "iris": {
+      "matched_timing": {
+        "MarginalLedger": {
+          "fit_median_ns": 829088,
+          "query_median_ns": 75174
+        },
+        "RecognitionLedger": {
+          "fit_median_ns": 898647,
+          "query_median_ns": 215261
+        }
+      },
+      "raw_feature_baselines": {
+        "logistic": {
+          "convergence_warning": false,
+          "correct": 38,
+          "fit_ns": 8673817,
+          "n": 39,
+          "predict_ns": 1334593
+        },
+        "mlp": {
+          "convergence_warning": true,
+          "correct": 36,
+          "fit_ns": 82683961,
+          "n": 39,
+          "predict_ns": 560685
+        },
+        "random_forest": {
+          "convergence_warning": false,
+          "correct": 37,
+          "fit_ns": 120013665,
+          "n": 39,
+          "predict_ns": 6425460
+        }
+      }
+    },
+    "wine": {
+      "matched_timing": {
+        "MarginalLedger": {
+          "fit_median_ns": 2037483,
+          "query_median_ns": 99810
+        },
+        "RecognitionLedger": {
+          "fit_median_ns": 2589389,
+          "query_median_ns": 246961
+        }
+      },
+      "raw_feature_baselines": {
+        "logistic": {
+          "convergence_warning": false,
+          "correct": 45,
+          "fit_ns": 3775176,
+          "n": 45,
+          "predict_ns": 316473
+        },
+        "mlp": {
+          "convergence_warning": true,
+          "correct": 45,
+          "fit_ns": 88233575,
+          "n": 45,
+          "predict_ns": 554432
+        },
+        "random_forest": {
+          "convergence_warning": false,
+          "correct": 45,
+          "fit_ns": 119376857,
+          "n": 45,
+          "predict_ns": 4731680
+        }
+      }
+    }
+  },
+  "notes": "Timing is observational, not a frozen correctness assertion; raw baselines receive all original features.",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "sklearn": "1.8.0"
+}

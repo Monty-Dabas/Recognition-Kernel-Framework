@@ -1,0 +1,285 @@
+{
+  "algebra": {
+    "assertions": 39183,
+    "negative_transfer_control": "pass",
+    "rank_schemas": 256,
+    "same_probability_different_memory": "pass",
+    "two_record_histories": 768
+  },
+  "data_loader": "scikit-learn 1.8.0",
+  "datasets": {
+    "breast_cancer": {
+      "classes": 2,
+      "cut_count": 38,
+      "full_joint_scalar_slots": 512,
+      "heldout": {
+        "brier_mean": "1114347740060810/8967641453550351",
+        "correct": 133,
+        "n": 143
+      },
+      "marginal_scalar_slots": 290,
+      "matched_exact_queries": 5434,
+      "original_features": 30,
+      "recognition_scalar_slots": 84,
+      "rows": 569,
+      "selected_cut": [
+        0,
+        5
+      ],
+      "selected_features": [
+        20,
+        23,
+        22,
+        27,
+        7,
+        26,
+        2,
+        3
+      ],
+      "sha256": "d1a9927bf2bcfb6a7e109641dca400c16bef3e44e031644b2ca5dcb76078e4c4",
+      "source_dev_role_correct": [
+        89,
+        121,
+        122,
+        130
+      ],
+      "split": {
+        "dev": 142,
+        "fit": 284,
+        "test": 143
+      },
+      "split_indices_sha256": "221a3328775832d9c52fb62b428446acf521a29e47a88a647de7038e4e109178",
+      "thresholds_hex": [
+        "0x1.deb851eb851ecp+3",
+        "0x1.5740000000000p+9",
+        "0x1.86a3d70a3d70ap+6",
+        "0x1.93e81450efdcap-4",
+        "0x1.141205bc01a37p-5",
+        "0x1.c6a7ef9db22d1p-3",
+        "0x1.5ca3d70a3d70ap+6",
+        "0x1.179999999999ap+9"
+      ]
+    },
+    "digits": {
+      "classes": 10,
+      "cut_count": 38,
+      "full_joint_scalar_slots": 2560,
+      "heldout": {
+        "brier_mean": "26038560045923210575630917307886869559201/41600111569388304387097842589032886763520",
+        "correct": 234,
+        "n": 454
+      },
+      "marginal_scalar_slots": 1450,
+      "matched_exact_queries": 17252,
+      "original_features": 64,
+      "recognition_scalar_slots": 420,
+      "rows": 1797,
+      "selected_cut": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "selected_features": [
+        30,
+        42,
+        33,
+        20,
+        26,
+        43,
+        54,
+        34
+      ],
+      "sha256": "4a1563822da3f5cee997949d92e485599d30a749cad9c631d6e0146c610292c5",
+      "source_dev_role_correct": [
+        45,
+        84,
+        158,
+        211
+      ],
+      "split": {
+        "dev": 447,
+        "fit": 896,
+        "test": 454
+      },
+      "split_indices_sha256": "0a0ff95c5fbf2146cef82022b11755c076ff5f1e485a8147604f5278ed6aafe7",
+      "thresholds_hex": [
+        "0x0.0p+0",
+        "0x1.8000000000000p+2",
+        "0x0.0p+0",
+        "0x1.8000000000000p+2",
+        "0x1.6000000000000p+3",
+        "0x1.c000000000000p+2",
+        "0x1.0000000000000p+0",
+        "0x1.0000000000000p+3"
+      ]
+    },
+    "iris": {
+      "classes": 3,
+      "cut_count": 16,
+      "full_joint_scalar_slots": 48,
+      "heldout": {
+        "brier_mean": "35029672/127766925",
+        "correct": 33,
+        "n": 39
+      },
+      "marginal_scalar_slots": 243,
+      "matched_exact_queries": 624,
+      "original_features": 4,
+      "recognition_scalar_slots": 48,
+      "rows": 150,
+      "selected_cut": [
+        0,
+        3
+      ],
+      "selected_features": [
+        2,
+        3,
+        0,
+        1
+      ],
+      "sha256": "2273742ff271189cafce87ec3ac9dc06c0bb4d153b0f955fdcbd5d1112873769",
+      "source_dev_role_correct": [
+        12,
+        24,
+        24,
+        29
+      ],
+      "split": {
+        "dev": 36,
+        "fit": 75,
+        "test": 39
+      },
+      "split_indices_sha256": "840637c425739f6bbed0bcd886a874949ed21e12bb1616fddd1edda297ccae53",
+      "thresholds_hex": [
+        "0x1.199999999999ap+2",
+        "0x1.4cccccccccccdp+0",
+        "0x1.799999999999ap+2",
+        "0x1.8000000000000p+1"
+      ]
+    },
+    "wine": {
+      "classes": 3,
+      "cut_count": 38,
+      "full_joint_scalar_slots": 768,
+      "heldout": {
+        "brier_mean": "6246479/32319000",
+        "correct": 41,
+        "n": 45
+      },
+      "marginal_scalar_slots": 435,
+      "matched_exact_queries": 1710,
+      "original_features": 13,
+      "recognition_scalar_slots": 126,
+      "rows": 178,
+      "selected_cut": [
+        0,
+        4
+      ],
+      "selected_features": [
+        6,
+        5,
+        12,
+        0,
+        9,
+        11,
+        10,
+        8
+      ],
+      "sha256": "6696235dc67583674c249ded17ff7781fc92669f4163dfc225dc6f05fe872cca",
+      "source_dev_role_correct": [
+        18,
+        27,
+        27,
+        39
+      ],
+      "split": {
+        "dev": 45,
+        "fit": 88,
+        "test": 45
+      },
+      "split_indices_sha256": "67ab85f3f80537e624b429d3c2bb88291113917838eaf11726a6cefe08af5bac",
+      "thresholds_hex": [
+        "0x1.03d70a3d70a3dp+1",
+        "0x1.199999999999ap+1",
+        "0x1.5180000000000p+9",
+        "0x1.9dc28f5c28f5cp+3",
+        "0x1.2666666666666p+2",
+        "0x1.63d70a3d70a3dp+1",
+        "0x1.0000000000000p+0",
+        "0x1.7ae147ae147aep+0"
+      ]
+    }
+  },
+  "fixed_source": "iris",
+  "prequential_transfer": {
+    "breast_cancer": {
+      "correct": {
+        "cold": 129,
+        "frozen_source": 131,
+        "matched_warm": 131,
+        "warm": 131
+      },
+      "first_window_correct": {
+        "cold": 29,
+        "frozen_source": 31,
+        "matched_warm": 31,
+        "warm": 31
+      },
+      "first_window_n": 32,
+      "n": 143,
+      "target_dev_unused": true,
+      "warm_cold_role_disagreements": 21
+    },
+    "digits": {
+      "correct": {
+        "cold": 228,
+        "frozen_source": 230,
+        "matched_warm": 230,
+        "warm": 230
+      },
+      "first_window_correct": {
+        "cold": 13,
+        "frozen_source": 15,
+        "matched_warm": 15,
+        "warm": 15
+      },
+      "first_window_n": 32,
+      "n": 454,
+      "target_dev_unused": true,
+      "warm_cold_role_disagreements": 6
+    },
+    "wine": {
+      "correct": {
+        "cold": 37,
+        "frozen_source": 39,
+        "matched_warm": 39,
+        "warm": 39
+      },
+      "first_window_correct": {
+        "cold": 26,
+        "frozen_source": 28,
+        "matched_warm": 28,
+        "warm": 28
+      },
+      "first_window_n": 32,
+      "n": 45,
+      "target_dev_unused": true,
+      "warm_cold_role_disagreements": 2
+    }
+  },
+  "prior_strength": 16,
+  "roles": [
+    "global",
+    "single",
+    "pair",
+    "quartet"
+  ],
+  "schema": "NRLE-0.1",
+  "source_role_rates": [
+    "1/3",
+    "2/3",
+    "2/3",
+    "29/36"
+  ]
+}
