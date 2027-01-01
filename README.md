@@ -24,7 +24,7 @@ Read the [exact common-reference identity, conditional cryptographic non-interfe
 
 **The reference may change; the relations, ownership and security obligations must be preserved.**
 
-**Cryptographic continuity proof and SDK:** [CRNI-1 — exact conditional non-interference theorem and executable public-boundary check](sdk/README.md#cryptographic-safety-under-a-non-operative-reference-shift). SDK 1.0.0rc2 adds this check without changing the ten pinned engine sources or cryptographic primitives; a declared match is not a security audit. The earlier pinned SDK download below remains the historical rc1 source.
+**Cryptography remains as safe as before under a purely descriptive reference shift.** CRNI-1 proves that when the cryptographic experiment, including the adversary's capabilities and observable interface, is unchanged, the adversary's winning probability is exactly unchanged: $\Delta_{\mathrm{security}}=0$. See the [mathematical proof in Publications](https://github.com/Monty-Dabas/Publications/blob/main/README.md#2-cryptography-and-digital-assets--non-interference-by-design) and the [SDK 1.0.0rc2 candidate, exact proof and executable check](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/4383f8ea5251c2551c82e285dc90b8a4ceff8af5/sdk/README.md#cryptographic-safety-under-a-non-operative-reference-shift) ([PR #77](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/77)). The candidate passed all 13 SDK tests locally in both normal and optimized Python, with the ten original engine sources unchanged. This preserves existing security bounds; it does not certify all cryptography or authorize transactions. The pinned download below remains the historical rc1 source.
 
 ## Download, run and independently verify
 
