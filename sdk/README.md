@@ -109,6 +109,32 @@ namespace. Outside the checkout:
 /tmp/rkf-sdk-review/bin/python -c 'import recognition_sdk as s; print(s.__version__, s.verify_engine_sources())'
 ```
 
+## Common representation mapping: theorem to conditional predictions
+
+[CRM-1 mathematics, source audit and reviewer guide](REPRESENTATION_MAPPING.md)
+adds a proof-aware *interface* over the existing typed RIP/URE/PDRC machinery.
+A new, explicitly declared finite rational affine predicate over calibrated
+features is pulled back through a supplied representation bridge. The engine
+plans minimum-cost observations, refuses blind or collapsed mappings, computes
+bounded conditional held-out predictions and tests independent readings.
+No automatic theorem proof, physical interpretation or empirical validation.
+
+```sh
+python3.12 -B -m recognition_sdk.representation_mapping --demo
+python3.12 -B -m recognition_sdk.representation_mapping \
+  --catalogue recognition_sdk/mapping_catalogue.json \
+  --requests recognition_sdk/mapping_demo_requests.json
+python3.12 -OB -m unittest discover -s sdk -p test_representation_mapping.py
+```
+
+The public map audits 19 repository snapshots, with 23 declared demonstration
+bridges spanning 17 implementation/evidence repositories (Publications is
+the theorem source and the profile is navigation). The 36 synthetic requests
+include 13 held-out inferences, one deliberately blind catalogue, and 22
+matching separately specified synthetic comparison records. Actual new measurements
+must be supplied independently; general nonlinear feature identification and
+new semantic bridges remain research/engineering obligations.
+
 ## Executable physics examples
 
 The [physics example guide](PHYSICS_EXAMPLES.md) provides 13 exact,

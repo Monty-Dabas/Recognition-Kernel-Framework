@@ -1,0 +1,297 @@
+{
+  "version": 1,
+  "scope": "public repository map as of audited commits; README + selected technical interfaces, not wholesale proof replay",
+  "repositories": [
+    {
+      "repo": "Monty-Dabas/Recognition-Kernel-Framework",
+      "commit": "076281fdecb34a927a1fe20961ae9951766a130b",
+      "readme_blob": "71bb9f87a3451e71be9322c392f94b5283cf8d30",
+      "technical_sources": [
+        {
+          "path": "applications/recognition_unified/README.md",
+          "blob": "8eea9c0293a6b3bca428142e110555195e3b72b8"
+        },
+        {
+          "path": "theorum/morphic_recognition/05_seam_memory_gluing.md",
+          "blob": "5514277f65c811463994412bb2964a71fffa967f"
+        },
+        {
+          "path": "research/panini_grammar/recognition_upgrade/README.md",
+          "blob": "ebdf6a519a2260f846d8cc1d99230c4ed1771654"
+        }
+      ],
+      "bridges": [
+        "instrument-relative-shift",
+        "panini-role-recognition",
+        "typed-action-diagnostic"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/Publications",
+      "commit": "2eadebb1a35435f362e7f1a56b9fbe5a40b234b4",
+      "readme_blob": "c12ba92922deca3f415e390125f1a76675c1afe3",
+      "technical_sources": [
+        {
+          "path": "papers/native-recognition-representations/REP1_COMPOSITION.md",
+          "blob": "cb146d6a3d07ab632b881b7cd3a408897135df13"
+        },
+        {
+          "path": "MATHEMATICAL_FOUNDATION.md",
+          "blob": "794a9cfa455446049177e3b6a1743662acaa3d7d"
+        }
+      ],
+      "bridges": []
+    },
+    {
+      "repo": "Monty-Dabas/Parveen117",
+      "commit": "0b6e07deb0e832ecd51f7edc5236abb040d9bc2c",
+      "readme_blob": "3784bb40d3f32da746f71e136dbaec6a17c86af5",
+      "technical_sources": [],
+      "bridges": []
+    },
+    {
+      "repo": "Monty-Dabas/recognition-seam-calculus",
+      "commit": "f0c01c91fd5fd96f34acddd7d19d8b8bc824bc6a",
+      "readme_blob": "b4496bb069923c561c37013660387e4eee8c1872",
+      "technical_sources": [
+        {
+          "path": "docs/SIGNED_HISTORY.md",
+          "blob": "20c2b2924ddede8fed42cc664ed23417f12214ae"
+        }
+      ],
+      "bridges": [
+        "seam-history-distinction"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/quantum-classical-provisional",
+      "commit": "15f0f446579a004dd19bbd8041cae0805cc56209",
+      "readme_blob": "c83ea722cc66eb910c96d1a82a42a46aee5131d3",
+      "technical_sources": [
+        {
+          "path": "native_relational_qc/BELL_MEMORY.md",
+          "blob": "0bdbd8eef2dc633ee6cab4fb7b08e12c66350127"
+        },
+        {
+          "path": "native_relational_qc/ADAPTIVE_BELL_MEMORY.md",
+          "blob": "72211700319a89652595928a36caf7af5b1fb107"
+        }
+      ],
+      "bridges": [
+        "bell-heldout-xz"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/Quantum-Classical-public",
+      "commit": "cfe203f3ccfbfffce44130f7e180a3c8f698809f",
+      "readme_blob": "368797ba9ce192ad76979710be5942295f7a6c95",
+      "technical_sources": [
+        {
+          "path": "docs/MEMORY_MARGIN.md",
+          "blob": "f53f3e168e15d4aac9bd752189d7d5ecbbb250d8"
+        }
+      ],
+      "bridges": [
+        "quantum-memory-margin"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/Artificial-intelligence",
+      "commit": "8b97d760a8c928cd24e4ac6ada599d88e7b59147",
+      "readme_blob": "6fbc52ae63c81b43ae890e2845087fcb309c2f34",
+      "technical_sources": [
+        {
+          "path": "ai_trust_enablement/law_discovery/relations/THEOREM.md",
+          "blob": "b0ae0b5d0907c325751f008e5a6575d56e165ea6"
+        },
+        {
+          "path": "ai_trust_enablement/EVIDENCE_PLANNING.md",
+          "blob": "a2b89b74763305033029574d0721627a2da1a722"
+        }
+      ],
+      "bridges": [
+        "ai-observed-stationarity"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/RNKE-GATE",
+      "commit": "76948765dd1443d619d94eca11e3b4da0d9f5d4d",
+      "readme_blob": "3b7cddb8210f6ff68d570f7ff9bb1842d51ae125",
+      "technical_sources": [
+        {
+          "path": "benchmark/README.md",
+          "blob": "d14e107dd8605964f9bb696a8fa2cf1f6bb00d60"
+        }
+      ],
+      "bridges": [
+        "gate-bounded-benchmark"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/IEL-Information-Entropy-Ledger",
+      "commit": "4593e2d4f1bea4917dc2f7e48eab090454c8a35d",
+      "readme_blob": "3a17b34c455471905bcbe10aff73dff79eb5512a",
+      "technical_sources": [
+        {
+          "path": "covariant/APPLICATION_GATE.md",
+          "blob": "69034b2db05e194527fb5b8ef86d434d9ef0c5ff"
+        }
+      ],
+      "bridges": [
+        "iel-observed-claim"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/Cryptography-Recognition-Ledger-Systems",
+      "commit": "efb9284e0d153a04d2824761949d5c43c5e77bc8",
+      "readme_blob": "21bfb716835d1282dd9b42d80d4480b4969a8c4d",
+      "technical_sources": [
+        {
+          "path": "README_CURVATURE_SAFE_CRYPTO.md",
+          "blob": "cc8156b86f42a51a56ac5c1d997873b17e6cb63d"
+        }
+      ],
+      "bridges": [
+        "crypto-reference-noninterference"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/ECL-pulic",
+      "commit": "0a89adda3938117282809cf5a108b70d72b8c85c",
+      "readme_blob": "2146b0a42afca55aee1f252ef9c48c6b597f4a07",
+      "technical_sources": [
+        {
+          "path": "docs/HISTORY_CLOSURE.md",
+          "blob": "4fb6e0cb66464ee8b81c1b28f4202185c22881fb"
+        }
+      ],
+      "bridges": [
+        "ecl-history-closure"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/Atomic-validation-public",
+      "commit": "cf7b9de38f1ae4594c82420685f22d4ca0adb161",
+      "readme_blob": "02e5984ebe0ecdf241ea7a0d05607fd10cf3be13",
+      "technical_sources": [
+        {
+          "path": "releases/uam-v4/external_comparison/RISK_FRONTIER.md",
+          "blob": "8fcef52e9e8398e775b78c34c9c09b3febd0bcdc"
+        }
+      ],
+      "bridges": [
+        "atomic-risk-margin"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/EMK-material-response-public",
+      "commit": "dc580eb98b48a99be4f28c0d81fada29896ca803",
+      "readme_blob": "252c5afa5e6f7b87204b533ff19ffefe31724d04",
+      "technical_sources": [
+        {
+          "path": "docs/SIGNED_RESPONSE.md",
+          "blob": "6f64d96abe801255c500b01855e48aa885b5ee63"
+        }
+      ],
+      "bridges": [
+        "material-signed-gap",
+        "material-blind-magnitude"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/Thermodynamics-Reproducibility",
+      "commit": "b3b105457910b9e682b99f755f7e5e7dc4ec3f16",
+      "readme_blob": "05793a37cb9f16782152f5ab405299233f0759e1",
+      "technical_sources": [
+        {
+          "path": "results/ADAPTIVE_RAMAN_AREA.md",
+          "blob": "3ec740a7139550118ceb7433bb3bcff74643c74d"
+        }
+      ],
+      "bridges": [
+        "thermo-maxwell"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/Red-team-Challenge",
+      "commit": "922f244b26e56c980a7b313339487a0b11b1e36d",
+      "readme_blob": "c5e4bb962a68c9d92d4c97e52cd53842fedf69a7",
+      "technical_sources": [
+        {
+          "path": "celextrix_impossible_return_v4/THEOREM.md",
+          "blob": "680ff229501d46fa971ef5f81697a45978fd00ab"
+        }
+      ],
+      "bridges": [
+        "redteam-route-identity"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/Bio-tech",
+      "commit": "8c0d36b83e1d525089d850d6a4c688ae3ee67798",
+      "readme_blob": "8390b90477c6381e3a0d2f92ba382a4d6f5d68a3",
+      "technical_sources": [
+        {
+          "path": "campaigns/B02_CUT_SQUARE_RESPONSE/verify_b02_replay.py",
+          "blob": "b52f6af55c95d2f631364cbc3b867a2640441561"
+        }
+      ],
+      "bridges": [
+        "biotech-plucker"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/Energy",
+      "commit": "06464367690d63f67fe9d691043e4078e1617082",
+      "readme_blob": "07c32d17454333335897e97ccf6d5a315f6f3f24",
+      "technical_sources": [
+        {
+          "path": "audits/CALCE_RANK_MARGIN.md",
+          "blob": "783c6d38267c8cceb345b71d302430f3523e4f75"
+        }
+      ],
+      "bridges": [
+        "battery-order-margin"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/Recognition-Physics-Derivations",
+      "commit": "929b2e3725f85f94e8e955b59525e7c120ef9df8",
+      "readme_blob": "4927715e9ceaf6f1f00cf7505acbfb99a10d39a3",
+      "technical_sources": [
+        {
+          "path": "02-relational-response/NATIVE_DIRECTIONAL_RETURN_PRESERVATION.md",
+          "blob": "ca2876956fd2204ec593a1288d77cebf0dabd49e"
+        },
+        {
+          "path": "02-relational-response/NATIVE_RETURN_PORT_R46.md",
+          "blob": "85c06cb965868ff75f1d987efde33a8c2acee48a"
+        }
+      ],
+      "bridges": [
+        "r46-physical-power",
+        "relativity-rest-invariant",
+        "r8-curvature-repair",
+        "r46-three-section-lab"
+      ]
+    },
+    {
+      "repo": "Monty-Dabas/equilibria-protocol-public",
+      "commit": "4d9fc924a2b162bea6e90c37362d10b74afa879d",
+      "readme_blob": "e4f69ca67fdc784197ee93f7e5d3222e2a663e13",
+      "technical_sources": [
+        {
+          "path": "docs/CIEL_OFFLINE_ACCEPTANCE.md",
+          "blob": "f862ad1c180a20d0fae38b73fc490c22ea888803"
+        },
+        {
+          "path": "docs/URE_CIEL_TYPED.md",
+          "blob": "cab6b3cb057943a2b4f00252d57b90a5b4f00f95"
+        }
+      ],
+      "bridges": [
+        "ciel-accounting"
+      ]
+    }
+  ]
+}

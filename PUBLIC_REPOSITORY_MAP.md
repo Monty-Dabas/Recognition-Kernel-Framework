@@ -17,6 +17,10 @@ This is the public entry map for the **19 public repositories visible on 1 Janua
 
 **Execute the common engine:** [SDK build, exact check and benchmark quickstart](sdk/README.md) · [Measured application adoption audit](sdk/APPLICATION_MIGRATION_AUDIT.md) · [AI evidence planning](https://github.com/Monty-Dabas/Artificial-intelligence/blob/main/ai_trust_enablement/EVIDENCE_PLANNING.md) · [IEL evidence gate](https://github.com/Monty-Dabas/IEL-Information-Entropy-Ledger/blob/main/covariant/APPLICATION_GATE.md) · [Quantum calculator](https://github.com/Monty-Dabas/quantum-classical-provisional/blob/master/native_relational_qc/ADAPTIVE_BELL_MEMORY.md) · [IoT reference demonstrator](applications/iot_demonstrator/README.md). Domain-specific implementations may continue using their direct core interfaces; the SDK is not an automatic performance or validation guarantee.
 
+### Common representation mapping — audited mathematical interfaces
+
+[CRM-1 reviewer guide](sdk/REPRESENTATION_MAPPING.md) · [public source audit](sdk/REPRESENTATION_SOURCE_AUDIT.json) · [typed mapping catalogue](recognition_sdk/mapping_catalogue.json). The 19 repository revisions are audited at the mathematical-interface level; 23 declared bridges cover 17 implementation/evidence repositories, while Publications is the theorem archive and the profile is navigation. Run the offline demo `python3.12 -B -m recognition_sdk.representation_mapping --demo` for explicit theorem pullback, observation repair, held-out prediction and refusal. These are synthetic/conditional examples, not a blanket physical-validation or SDK-migration claim.
+
 ### More existing executable connections — fresh-clone check, 1 January 2027
 
 The following are **already implemented domain interfaces** to the same engine, not new mathematical layers or SDK migrations. Public shallow clones were tested with Python 3.12.16 against [RKF `96c8f37`](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/96c8f37ce319c01fc82f1ed4d36867c874817035) in normal and optimized mode. Both the existing direct routes and their guards remain unchanged.

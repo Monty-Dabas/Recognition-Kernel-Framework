@@ -1,0 +1,2324 @@
+{
+  "version": 1,
+  "theorems": [
+    {
+      "id": "conserved-scalar-balance",
+      "schema": {
+        "tag": "law/conserved-scalar-balance",
+        "axes": [
+          {
+            "name": "left_base",
+            "unit": "normalized"
+          },
+          {
+            "name": "left_added",
+            "unit": "normalized"
+          },
+          {
+            "name": "right_base",
+            "unit": "normalized"
+          },
+          {
+            "name": "right_added",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        1,
+        1,
+        -1,
+        -1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/equilibria-protocol-public",
+        "commit": "4d9fc924a2b162bea6e90c37362d10b74afa879d",
+        "path": "docs/CIEL_OFFLINE_ACCEPTANCE.md",
+        "blob": "f862ad1c180a20d0fae38b73fc490c22ea888803"
+      },
+      "statement": "Sum of the two bookkeeping sides agrees on the declared conserved scalar; domain balance is a supplied model premise.",
+      "assumptions": [
+        "The named quantities are matched conserved flows in one normalized unit; every source and sink is included."
+      ],
+      "status": "declared-proved-model"
+    },
+    {
+      "id": "strict-signed-margin",
+      "schema": {
+        "tag": "law/strict-signed-margin",
+        "axes": [
+          {
+            "name": "lower_reference",
+            "unit": "normalized"
+          },
+          {
+            "name": "upper_reference",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        -1,
+        1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "gt",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/Quantum-Classical-public",
+        "commit": "cfe203f3ccfbfffce44130f7e180a3c8f698809f",
+        "path": "docs/MEMORY_MARGIN.md",
+        "blob": "f53f3e168e15d4aac9bd752189d7d5ecbbb250d8"
+      },
+      "statement": "An oriented comparison remains positive if the previous strict gap exceeds the sum of declared observation error radii.",
+      "assumptions": [
+        "A source-qualified predeclared orientation and strict reference margin exceed the combined permitted drift/error; same comparison and units."
+      ],
+      "status": "declared-proved-model"
+    },
+    {
+      "id": "dimensionless-rest-invariant",
+      "schema": {
+        "tag": "law/dimensionless-rest-invariant",
+        "axes": [
+          {
+            "name": "E_squared",
+            "unit": "normalized"
+          },
+          {
+            "name": "p_squared",
+            "unit": "normalized"
+          },
+          {
+            "name": "g_squared",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        1,
+        -1,
+        -1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/Recognition-Physics-Derivations",
+        "commit": "929b2e3725f85f94e8e955b59525e7c120ef9df8",
+        "path": "README.md",
+        "blob": "4927715e9ceaf6f1f00cf7505acbfb99a10d39a3"
+      },
+      "statement": "In the admitted dimensionless Lorentz chart the rest invariant obeys E²−p²=g².",
+      "assumptions": [
+        "Admitted PR2/IN1 Lorentz-type representation; independently calibrated dimensionless energy, momentum and rest feature squares; physical identification remains an assumption."
+      ],
+      "status": "declared-proved-model"
+    },
+    {
+      "id": "helmholtz-mixed-partial",
+      "schema": {
+        "tag": "law/helmholtz-mixed-partial",
+        "axes": [
+          {
+            "name": "dS_dV",
+            "unit": "normalized"
+          },
+          {
+            "name": "dp_dT",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        1,
+        -1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/Thermodynamics-Reproducibility",
+        "commit": "b3b105457910b9e682b99f755f7e5e7dc4ec3f16",
+        "path": "README.md",
+        "blob": "05793a37cb9f16782152f5ab405299233f0759e1"
+      },
+      "statement": "For one smooth common Helmholtz potential the mixed derivative Maxwell relation ∂S/∂V=∂p/∂T holds.",
+      "assumptions": [
+        "A single twice continuously differentiable equilibrium Helmholtz potential, matched state, coherent dimensions and units."
+      ],
+      "status": "declared-proved-model"
+    },
+    {
+      "id": "plucker-two-chart",
+      "schema": {
+        "tag": "law/plucker-two-chart",
+        "axes": [
+          {
+            "name": "B12_B34",
+            "unit": "normalized"
+          },
+          {
+            "name": "B13_B24",
+            "unit": "normalized"
+          },
+          {
+            "name": "B14_B23",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        1,
+        -1,
+        1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/Bio-tech",
+        "commit": "8c0d36b83e1d525089d850d6a4c688ae3ee67798",
+        "path": "README.md",
+        "blob": "8390b90477c6381e3a0d2f92ba382a4d6f5d68a3"
+      },
+      "statement": "Four smooth response channels on one two-dimensional chart yield a decomposable bivector; B12 B34−B13 B24+B14 B23=0.",
+      "assumptions": [
+        "Common smooth two-dimensional chart; response derivatives acquired on a consistent state; product features are explicit lifts with defensible outer bounds."
+      ],
+      "status": "declared-proved-model"
+    },
+    {
+      "id": "bell-order-xz",
+      "schema": {
+        "tag": "law/bell-order-xz",
+        "axes": [
+          {
+            "name": "hs_xz",
+            "unit": "normalized"
+          },
+          {
+            "name": "sh_xz",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        -1,
+        1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 1
+      },
+      "source": {
+        "repo": "Monty-Dabas/quantum-classical-provisional",
+        "commit": "15f0f446579a004dd19bbd8041cae0805cc56209",
+        "path": "native_relational_qc/BELL_MEMORY.md",
+        "blob": "0bdbd8eef2dc633ee6cab4fb7b08e12c66350127"
+      },
+      "statement": "In the source ideal Bell model H then S and S then H have XZ expectations 0 and +1 respectively.",
+      "assumptions": [
+        "Ideal Bell preparation, declared H/S order and XZ observable, matched axes; finite-shot experiment requires separately justified uncertainty."
+      ],
+      "status": "declared-proved-model"
+    },
+    {
+      "id": "candidate-stationarity",
+      "schema": {
+        "tag": "law/candidate-stationarity",
+        "axes": [
+          {
+            "name": "initial_polynomial",
+            "unit": "normalized"
+          },
+          {
+            "name": "later_polynomial",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        -1,
+        1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/Artificial-intelligence",
+        "commit": "8b97d760a8c928cd24e4ac6ada599d88e7b59147",
+        "path": "ai_trust_enablement/law_discovery/relations/THEOREM.md",
+        "blob": "b0ae0b5d0907c325751f008e5a6575d56e165ea6"
+      },
+      "statement": "A candidate stationary polynomial feature takes the same value at two points of a new trace.",
+      "assumptions": [
+        "Fixed polynomial/library and discovered candidate determined without held-out observations; matching trajectory and normalization."
+      ],
+      "status": "declared-hypothesis"
+    },
+    {
+      "id": "uniform-reference-neutrality",
+      "schema": {
+        "tag": "law/uniform-reference-neutrality",
+        "axes": [
+          {
+            "name": "x1",
+            "unit": "normalized"
+          },
+          {
+            "name": "x2",
+            "unit": "normalized"
+          },
+          {
+            "name": "y1",
+            "unit": "normalized"
+          },
+          {
+            "name": "y2",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        -1,
+        1,
+        1,
+        -1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/Publications",
+        "commit": "2eadebb1a35435f362e7f1a56b9fbe5a40b234b4",
+        "path": "README.md",
+        "blob": "c12ba92922deca3f415e390125f1a76675c1afe3"
+      },
+      "statement": "URNP-1 common affine shift preserves pairwise differences.",
+      "assumptions": [
+        "Same participants, common additive reference shift and scalar affine units; no physical movement or redistribution inferred."
+      ],
+      "status": "declared-proved-model"
+    },
+    {
+      "id": "unchanged-security-experiment",
+      "schema": {
+        "tag": "law/unchanged-security-experiment",
+        "axes": [
+          {
+            "name": "before_wins",
+            "unit": "normalized"
+          },
+          {
+            "name": "after_wins",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        1,
+        -1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/Publications",
+        "commit": "2eadebb1a35435f362e7f1a56b9fbe5a40b234b4",
+        "path": "README.md",
+        "blob": "c12ba92922deca3f415e390125f1a76675c1afe3"
+      },
+      "statement": "CRNI-1: unchanged cryptographic experiment and coupled random tapes give identical winning events, hence counts for the same enumerated sample.",
+      "assumptions": [
+        "Exactly unchanged state, transitions, observable interfaces, adversary and randomness coupling; same bounded enumerated experiment."
+      ],
+      "status": "declared-proved-model"
+    },
+    {
+      "id": "certified-injective-distinct-code",
+      "schema": {
+        "tag": "law/certified-injective-distinct-code",
+        "axes": [
+          {
+            "name": "code_a",
+            "unit": "normalized"
+          },
+          {
+            "name": "code_b",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        -1,
+        1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "ne",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/Red-team-Challenge",
+        "commit": "922f244b26e56c980a7b313339487a0b11b1e36d",
+        "path": "celextrix_impossible_return_v4/THEOREM.md",
+        "blob": "680ff229501d46fa971ef5f81697a45978fd00ab"
+      },
+      "statement": "Distinct admissible histories under a separately certified injective encoding have distinct code labels.",
+      "assumptions": [
+        "Different admitted histories, one fixed certified injective encoding on the declared domain; exact code values, not collision resistance outside scope."
+      ],
+      "status": "declared-proved-model"
+    },
+    {
+      "id": "expected-observed-history",
+      "schema": {
+        "tag": "law/expected-observed-history",
+        "axes": [
+          {
+            "name": "expected_code",
+            "unit": "normalized"
+          },
+          {
+            "name": "observed_code",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        -1,
+        1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/ECL-pulic",
+        "commit": "0a89adda3938117282809cf5a108b70d72b8c85c",
+        "path": "docs/HISTORY_CLOSURE.md",
+        "blob": "4fb6e0cb66464ee8b81c1b28f4202185c22881fb"
+      },
+      "statement": "An independently observed history that matches the required literal/reduced word under a faithful encoding has the same code.",
+      "assumptions": [
+        "An exact literal or reduced history contract, independently recorded ordered history, verified injective encoding; existing closure gates mandatory."
+      ],
+      "status": "test-specification"
+    },
+    {
+      "id": "typed-record-agreement",
+      "schema": {
+        "tag": "law/typed-record-agreement",
+        "axes": [
+          {
+            "name": "claimed_value",
+            "unit": "normalized"
+          },
+          {
+            "name": "separate_reading",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        -1,
+        1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/IEL-Information-Entropy-Ledger",
+        "commit": "4593e2d4f1bea4917dc2f7e48eab090454c8a35d",
+        "path": "covariant/APPLICATION_GATE.md",
+        "blob": "69034b2db05e194527fb5b8ef86d434d9ef0c5ff"
+      },
+      "statement": "An admitted exact numeric claim is consistent with an independently supplied matching observation contract.",
+      "assumptions": [
+        "Typed model and evidence contract declared; original release and authorization logic remain separate."
+      ],
+      "status": "test-specification"
+    },
+    {
+      "id": "bounded-action-gate-expectation",
+      "schema": {
+        "tag": "law/bounded-action-gate-expectation",
+        "axes": [
+          {
+            "name": "unsafe_accepted",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/RNKE-GATE",
+        "commit": "76948765dd1443d619d94eca11e3b4da0d9f5d4d",
+        "path": "benchmark/README.md",
+        "blob": "d14e107dd8605964f9bb696a8fa2cf1f6bb00d60"
+      },
+      "statement": "The declared bounded benchmark expects zero accepted unsafe calls on its labeled attack set.",
+      "assumptions": [
+        "Fixed benchmark, labels and gate policy; excludes documented gaps and makes no general safety assertion."
+      ],
+      "status": "test-specification"
+    },
+    {
+      "id": "declared-unique-role",
+      "schema": {
+        "tag": "law/declared-unique-role",
+        "axes": [
+          {
+            "name": "role_a",
+            "unit": "normalized"
+          },
+          {
+            "name": "role_b",
+            "unit": "normalized"
+          },
+          {
+            "name": "role_c",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        1,
+        1,
+        1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 1
+      },
+      "source": {
+        "repo": "Monty-Dabas/Recognition-Kernel-Framework",
+        "commit": "076281fdecb34a927a1fe20961ae9951766a130b",
+        "path": "research/panini_grammar/recognition_upgrade/README.md",
+        "blob": "ebdf6a519a2260f846d8cc1d99230c4ed1771654"
+      },
+      "statement": "For a declared uniquely assigned role among three normalized one-hot possibilities, the number selected is one.",
+      "assumptions": [
+        "Finite supplied disjoint role alternatives; unique assignment supplied as premise, no general Sanskrit grammar proof."
+      ],
+      "status": "test-specification"
+    },
+    {
+      "id": "observer-curvature-correction",
+      "schema": {
+        "tag": "law/observer-curvature-correction",
+        "axes": [
+          {
+            "name": "compressed_curvature",
+            "unit": "normalized"
+          },
+          {
+            "name": "excursion",
+            "unit": "normalized"
+          },
+          {
+            "name": "reduced_curvature",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        1,
+        -1,
+        -1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/Recognition-Physics-Derivations",
+        "commit": "929b2e3725f85f94e8e955b59525e7c120ef9df8",
+        "path": "README.md",
+        "blob": "4927715e9ceaf6f1f00cf7505acbfb99a10d39a3"
+      },
+      "statement": "R8.1: selected scalar component of P[A,B]P−excursion=[PAP,PBP].",
+      "assumptions": [
+        "Declared idempotent P and lawful comparable A,B on same finite carrier; same scalar component."
+      ],
+      "status": "declared-proved-model"
+    },
+    {
+      "id": "finite-declared-coordinate-invariance",
+      "schema": {
+        "tag": "law/finite-declared-coordinate-invariance",
+        "axes": [
+          {
+            "name": "first",
+            "unit": "normalized"
+          },
+          {
+            "name": "second",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        1,
+        1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 0
+      },
+      "source": {
+        "repo": "Monty-Dabas/Recognition-Kernel-Framework",
+        "commit": "076281fdecb34a927a1fe20961ae9951766a130b",
+        "path": "theorum/morphic_recognition/05_seam_memory_gluing.md",
+        "blob": "5514277f65c811463994412bb2964a71fffa967f"
+      },
+      "statement": "A finite initial zero-sum feature remains zero under simultaneous swap; this is an illustrative typed condition, not a physical law.",
+      "assumptions": [
+        "Declared coordinate swap; initial zero-sum pair; no other action claimed to preserve the row."
+      ],
+      "status": "declared-proved-model",
+      "actions": {
+        "swap": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "flip_first": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r46-fixed-ladder-port",
+      "source": {
+        "repo": "Monty-Dabas/Recognition-Physics-Derivations",
+        "commit": "929b2e3725f85f94e8e955b59525e7c120ef9df8",
+        "path": "02-relational-response/NATIVE_RETURN_PORT_R46.md",
+        "blob": "85c06cb965868ff75f1d987efde33a8c2acee48a"
+      },
+      "statement": "R46.1 paired return for three ideal sections (s,g)=(1,1/2),(2,1),(1,2), terminal ell=1/3 gives normalized admittance 39/83 and I_norm=(39/83)V_norm.",
+      "status": "declared-proved-model",
+      "assumptions": [
+        "Every section obeys the declared ideal Ohmic steady-DC balance; terminal load included; exact return recurrence at these normalized values."
+      ],
+      "schema": {
+        "tag": "law/r46-fixed-ladder-port",
+        "axes": [
+          {
+            "name": "drive",
+            "unit": "normalized"
+          },
+          {
+            "name": "return",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "row": [
+        "-39/83",
+        1
+      ],
+      "unit": "normalized",
+      "predicate": {
+        "kind": "eq",
+        "value": 0
+      }
+    }
+  ],
+  "bridges": [
+    {
+      "id": "r46-physical-power",
+      "theorem_id": "conserved-scalar-balance",
+      "source": {
+        "repo": "Monty-Dabas/Recognition-Physics-Derivations",
+        "commit": "929b2e3725f85f94e8e955b59525e7c120ef9df8",
+        "path": "02-relational-response/NATIVE_RETURN_PORT_R46.md",
+        "blob": "85c06cb965868ff75f1d987efde33a8c2acee48a"
+      },
+      "domain": "Physics: ideal resistor port",
+      "kind": "physical-conditional",
+      "protocol": "Acquire individual resistor powers from calibrated voltage/current and hold out the independently measured input power. Repeated residual exclusion challenges the model or calibration.",
+      "assumptions": [
+        "Steady DC ideal passive ladder; independently calibrated input/section/termination powers; no omitted dissipation."
+      ],
+      "schema": {
+        "tag": "representation/r46-physical-power",
+        "axes": [
+          {
+            "name": "series_power",
+            "unit": "normalized"
+          },
+          {
+            "name": "shunt_power",
+            "unit": "normalized"
+          },
+          {
+            "name": "terminal_power",
+            "unit": "normalized"
+          },
+          {
+            "name": "input_power",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "probes": [
+        {
+          "id": "series_power",
+          "row": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature series_power from the specified protocol."
+        },
+        {
+          "id": "shunt_power",
+          "row": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature shunt_power from the specified protocol."
+        },
+        {
+          "id": "terminal_power",
+          "row": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature terminal_power from the specified protocol."
+        },
+        {
+          "id": "input_power",
+          "row": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature input_power from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "ciel-accounting",
+      "theorem_id": "conserved-scalar-balance",
+      "source": {
+        "repo": "Monty-Dabas/equilibria-protocol-public",
+        "commit": "4d9fc924a2b162bea6e90c37362d10b74afa879d",
+        "path": "docs/URE_CIEL_TYPED.md",
+        "blob": "cab6b3cb057943a2b4f00252d57b90a5b4f00f95"
+      },
+      "domain": "Equilibria test-only ledger",
+      "kind": "software-test",
+      "protocol": "Run the original offline receipt/checkpoint verifier; predict post-claims from independently retained pre-claims and flows; compare actual receipt. No transaction authority.",
+      "assumptions": [
+        "Use an already verified test receipt and matched event; no simultaneous unaccounted transaction."
+      ],
+      "schema": {
+        "tag": "representation/ciel-accounting",
+        "axes": [
+          {
+            "name": "pre_claims",
+            "unit": "normalized"
+          },
+          {
+            "name": "deposit",
+            "unit": "normalized"
+          },
+          {
+            "name": "post_claims",
+            "unit": "normalized"
+          },
+          {
+            "name": "withdrawal",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "pre_claims",
+          "row": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature pre_claims from the specified protocol."
+        },
+        {
+          "id": "deposit",
+          "row": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature deposit from the specified protocol."
+        },
+        {
+          "id": "post_claims",
+          "row": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature post_claims from the specified protocol."
+        },
+        {
+          "id": "withdrawal",
+          "row": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature withdrawal from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "quantum-memory-margin",
+      "theorem_id": "strict-signed-margin",
+      "source": {
+        "repo": "Monty-Dabas/Quantum-Classical-public",
+        "commit": "cfe203f3ccfbfffce44130f7e180a3c8f698809f",
+        "path": "docs/MEMORY_MARGIN.md",
+        "blob": "f53f3e168e15d4aac9bd752189d7d5ecbbb250d8"
+      },
+      "domain": "Quantum hardware archive",
+      "kind": "archived-data-protocol",
+      "protocol": "Preregister matched full and reduced models and compare independent held-out summary estimates with deterministic outer bounds.",
+      "assumptions": [
+        "Matched circuits/metrics and error radius; synthetic control is not the archived IBM result."
+      ],
+      "schema": {
+        "tag": "representation/quantum-memory-margin",
+        "axes": [
+          {
+            "name": "full_memory_mae",
+            "unit": "normalized"
+          },
+          {
+            "name": "reduced_mae",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "full_memory_mae",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature full_memory_mae from the specified protocol."
+        },
+        {
+          "id": "reduced_mae",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature reduced_mae from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "battery-order-margin",
+      "theorem_id": "strict-signed-margin",
+      "source": {
+        "repo": "Monty-Dabas/Energy",
+        "commit": "06464367690d63f67fe9d691043e4078e1617082",
+        "path": "audits/CALCE_RANK_MARGIN.md",
+        "blob": "783c6d38267c8cceb345b71d302430f3523e4f75"
+      },
+      "domain": "Energy: CALCE stage order",
+      "kind": "archived-data-protocol",
+      "protocol": "Acquire the same stage-pair summaries independently within the preregistered protocol; compare signed difference and uncertainty.",
+      "assumptions": [
+        "Same normalized share, one predeclared oriented stage pair, archive margin and perturbation contract; not a universal monotonic battery law."
+      ],
+      "schema": {
+        "tag": "representation/battery-order-margin",
+        "axes": [
+          {
+            "name": "prior_share",
+            "unit": "normalized"
+          },
+          {
+            "name": "later_share",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "prior_share",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature prior_share from the specified protocol."
+        },
+        {
+          "id": "later_share",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature later_share from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "atomic-risk-margin",
+      "theorem_id": "strict-signed-margin",
+      "source": {
+        "repo": "Monty-Dabas/Atomic-validation-public",
+        "commit": "cf7b9de38f1ae4594c82420685f22d4ca0adb161",
+        "path": "releases/uam-v4/external_comparison/RISK_FRONTIER.md",
+        "blob": "8fcef52e9e8398e775b78c34c9c09b3febd0bcdc"
+      },
+      "domain": "Atomic model selection",
+      "kind": "archived-data-protocol",
+      "protocol": "Compute both model losses independently for matched held-out nuclei; propagate squared-error bounds conservatively; test declared positive gap.",
+      "assumptions": [
+        "Matched nuclei, fixed declared loss weighting, same held-out sample and metric definitions; chosen reference orientation is not a nuclear force law."
+      ],
+      "schema": {
+        "tag": "representation/atomic-risk-margin",
+        "axes": [
+          {
+            "name": "preferred_loss",
+            "unit": "normalized"
+          },
+          {
+            "name": "alternative_loss",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "preferred_loss",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature preferred_loss from the specified protocol."
+        },
+        {
+          "id": "alternative_loss",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature alternative_loss from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "material-signed-gap",
+      "theorem_id": "strict-signed-margin",
+      "source": {
+        "repo": "Monty-Dabas/EMK-material-response-public",
+        "commit": "dc580eb98b48a99be4f28c0d81fada29896ca803",
+        "path": "docs/SIGNED_RESPONSE.md",
+        "blob": "6f64d96abe801255c500b01855e48aa885b5ee63"
+      },
+      "domain": "Materials response",
+      "kind": "physical-conditional",
+      "protocol": "Remeasure both directional cross-responses under one controlled protocol and independently bound errors; detect sign reversal or unresolved overlap.",
+      "assumptions": [
+        "Separate calibrated cross-coefficients in common force/flux coordinates; positive orientation is explicitly predeclared, not inferred from a magnitude-only proxy."
+      ],
+      "schema": {
+        "tag": "representation/material-signed-gap",
+        "axes": [
+          {
+            "name": "L_eq",
+            "unit": "normalized"
+          },
+          {
+            "name": "L_qe",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "L_eq",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature L_eq from the specified protocol."
+        },
+        {
+          "id": "L_qe",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature L_qe from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "material-blind-magnitude",
+      "theorem_id": "strict-signed-margin",
+      "source": {
+        "repo": "Monty-Dabas/EMK-material-response-public",
+        "commit": "dc580eb98b48a99be4f28c0d81fada29896ca803",
+        "path": "docs/SIGNED_RESPONSE.md",
+        "blob": "6f64d96abe801255c500b01855e48aa885b5ee63"
+      },
+      "domain": "Materials response: deliberately blind control",
+      "kind": "physical-conditional",
+      "protocol": "Exactly the symmetric response is observable. Add a separate directional cross-probe before any prediction.",
+      "assumptions": [
+        "Only symmetric sum is available; no signed direction may be inferred."
+      ],
+      "schema": {
+        "tag": "representation/material-blind-magnitude",
+        "axes": [
+          {
+            "name": "L_eq",
+            "unit": "normalized"
+          },
+          {
+            "name": "L_qe",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "symmetric_sum",
+          "row": [
+            1,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Acquire symmetric aggregate only."
+        }
+      ]
+    },
+    {
+      "id": "relativity-rest-invariant",
+      "theorem_id": "dimensionless-rest-invariant",
+      "source": {
+        "repo": "Monty-Dabas/Recognition-Physics-Derivations",
+        "commit": "929b2e3725f85f94e8e955b59525e7c120ef9df8",
+        "path": "README.md",
+        "blob": "4927715e9ceaf6f1f00cf7505acbfb99a10d39a3"
+      },
+      "domain": "Physics: special relativity",
+      "kind": "physical-conditional",
+      "protocol": "Predict held-out energy-square from momentum-square and independently calibrated rest-square; compare calorimetric/kinematic measurements in matched c=1 normalization.",
+      "assumptions": [
+        "Squared features supplied with valid outer bounds; do not infer mass or dimensional light speed."
+      ],
+      "schema": {
+        "tag": "representation/relativity-rest-invariant",
+        "axes": [
+          {
+            "name": "energy_square",
+            "unit": "normalized"
+          },
+          {
+            "name": "momentum_square",
+            "unit": "normalized"
+          },
+          {
+            "name": "rest_square",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "energy_square",
+          "row": [
+            1,
+            0,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature energy_square from the specified protocol."
+        },
+        {
+          "id": "momentum_square",
+          "row": [
+            0,
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature momentum_square from the specified protocol."
+        },
+        {
+          "id": "rest_square",
+          "row": [
+            0,
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature rest_square from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "thermo-maxwell",
+      "theorem_id": "helmholtz-mixed-partial",
+      "source": {
+        "repo": "Monty-Dabas/Thermodynamics-Reproducibility",
+        "commit": "b3b105457910b9e682b99f755f7e5e7dc4ec3f16",
+        "path": "README.md",
+        "blob": "05793a37cb9f16782152f5ab405299233f0759e1"
+      },
+      "domain": "Thermodynamic response",
+      "kind": "physical-conditional",
+      "protocol": "Predict one cross-derivative from the other; independently measure pressure and entropy response near the same equilibrium point.",
+      "assumptions": [
+        "Calibrate cross-derivatives independently and use a valid common normalization; finite-difference truncation and instrument uncertainties supplied."
+      ],
+      "schema": {
+        "tag": "representation/thermo-maxwell",
+        "axes": [
+          {
+            "name": "entropy_volume_derivative",
+            "unit": "normalized"
+          },
+          {
+            "name": "pressure_temperature_derivative",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "entropy_volume_derivative",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature entropy_volume_derivative from the specified protocol."
+        },
+        {
+          "id": "pressure_temperature_derivative",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature pressure_temperature_derivative from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "biotech-plucker",
+      "theorem_id": "plucker-two-chart",
+      "source": {
+        "repo": "Monty-Dabas/Bio-tech",
+        "commit": "8c0d36b83e1d525089d850d6a4c688ae3ee67798",
+        "path": "README.md",
+        "blob": "8390b90477c6381e3a0d2f92ba382a4d6f5d68a3"
+      },
+      "domain": "Biotechnology response chart",
+      "kind": "physical-conditional",
+      "protocol": "Pre-register bracket stencils and independent slots; predict one bracket-product from other two; compare independent estimate. Do not infer more than chart consistency.",
+      "assumptions": [
+        "Bracket products must derive from independently acquired calibrated channel stencils, not be substituted from the identity; a zero residual does not establish biological mechanism."
+      ],
+      "schema": {
+        "tag": "representation/biotech-plucker",
+        "axes": [
+          {
+            "name": "p12_34",
+            "unit": "normalized"
+          },
+          {
+            "name": "p13_24",
+            "unit": "normalized"
+          },
+          {
+            "name": "p14_23",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "p12_34",
+          "row": [
+            1,
+            0,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature p12_34 from the specified protocol."
+        },
+        {
+          "id": "p13_24",
+          "row": [
+            0,
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature p13_24 from the specified protocol."
+        },
+        {
+          "id": "p14_23",
+          "row": [
+            0,
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature p14_23 from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "bell-heldout-xz",
+      "theorem_id": "bell-order-xz",
+      "source": {
+        "repo": "Monty-Dabas/quantum-classical-provisional",
+        "commit": "15f0f446579a004dd19bbd8041cae0805cc56209",
+        "path": "native_relational_qc/BELL_MEMORY.md",
+        "blob": "0bdbd8eef2dc633ee6cab4fb7b08e12c66350127"
+      },
+      "domain": "Quantum circuit calculator and QPU protocol",
+      "kind": "physical-conditional",
+      "protocol": "Acquire/estimate XZ for H→S; predict XZ for S→H; run independent shot batches under fixed calibration and compare conservative expectation intervals.",
+      "assumptions": [
+        "Compare independent preparations, actual XZ observations and declared errors; ideal expectation is not an observed shot count."
+      ],
+      "schema": {
+        "tag": "representation/bell-heldout-xz",
+        "axes": [
+          {
+            "name": "hs_measured_xz",
+            "unit": "normalized"
+          },
+          {
+            "name": "sh_measured_xz",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "hs_measured_xz",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature hs_measured_xz from the specified protocol."
+        },
+        {
+          "id": "sh_measured_xz",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature sh_measured_xz from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "ai-observed-stationarity",
+      "theorem_id": "candidate-stationarity",
+      "source": {
+        "repo": "Monty-Dabas/Artificial-intelligence",
+        "commit": "8b97d760a8c928cd24e4ac6ada599d88e7b59147",
+        "path": "ai_trust_enablement/law_discovery/relations/THEOREM.md",
+        "blob": "b0ae0b5d0907c325751f008e5a6575d56e165ea6"
+      },
+      "domain": "AI law-discovery quotient",
+      "kind": "archived-data-protocol",
+      "protocol": "Evaluate the fixed candidate polynomial feature on two unseen trace points; predict second feature and test independently.",
+      "assumptions": [
+        "No train/test leakage; use actual separately acquired trace values, not fitted predictions in both fields."
+      ],
+      "schema": {
+        "tag": "representation/ai-observed-stationarity",
+        "axes": [
+          {
+            "name": "initial_feature",
+            "unit": "normalized"
+          },
+          {
+            "name": "heldout_feature",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "initial_feature",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature initial_feature from the specified protocol."
+        },
+        {
+          "id": "heldout_feature",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature heldout_feature from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "instrument-relative-shift",
+      "theorem_id": "uniform-reference-neutrality",
+      "source": {
+        "repo": "Monty-Dabas/Recognition-Kernel-Framework",
+        "commit": "076281fdecb34a927a1fe20961ae9951766a130b",
+        "path": "README.md",
+        "blob": "71bb9f87a3451e71be9322c392f94b5283cf8d30"
+      },
+      "domain": "RKF reference-calibration example",
+      "kind": "physical-conditional",
+      "protocol": "Acquire before readings and one after reading; predict other after reading; independently compare. Differential reference shift is a falsifier of transfer premises.",
+      "assumptions": [
+        "Controlled common reference adjustment only; traceable independent measurements; no differential displacement."
+      ],
+      "schema": {
+        "tag": "representation/instrument-relative-shift",
+        "axes": [
+          {
+            "name": "before_a",
+            "unit": "normalized"
+          },
+          {
+            "name": "before_b",
+            "unit": "normalized"
+          },
+          {
+            "name": "after_a",
+            "unit": "normalized"
+          },
+          {
+            "name": "after_b",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "before_a",
+          "row": [
+            1,
+            0,
+            0,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature before_a from the specified protocol."
+        },
+        {
+          "id": "before_b",
+          "row": [
+            0,
+            1,
+            0,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature before_b from the specified protocol."
+        },
+        {
+          "id": "after_a",
+          "row": [
+            0,
+            0,
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature after_a from the specified protocol."
+        },
+        {
+          "id": "after_b",
+          "row": [
+            0,
+            0,
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature after_b from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "crypto-reference-noninterference",
+      "theorem_id": "unchanged-security-experiment",
+      "source": {
+        "repo": "Monty-Dabas/Cryptography-Recognition-Ledger-Systems",
+        "commit": "efb9284e0d153a04d2824761949d5c43c5e77bc8",
+        "path": "README_CURVATURE_SAFE_CRYPTO.md",
+        "blob": "cc8156b86f42a51a56ac5c1d997873b17e6cb63d"
+      },
+      "domain": "Cryptographic reference neutrality",
+      "kind": "software-test",
+      "protocol": "Enumerate unchanged bounded experiment with identical tapes before/after; compare observed counts; no general security certification.",
+      "assumptions": [
+        "Purely descriptive reference change, no key/protocol modification; counts from paired tapes, not independent finite-shot estimates."
+      ],
+      "schema": {
+        "tag": "representation/crypto-reference-noninterference",
+        "axes": [
+          {
+            "name": "before_count",
+            "unit": "normalized"
+          },
+          {
+            "name": "after_count",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "before_count",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature before_count from the specified protocol."
+        },
+        {
+          "id": "after_count",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature after_count from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "redteam-route-identity",
+      "theorem_id": "certified-injective-distinct-code",
+      "source": {
+        "repo": "Monty-Dabas/Red-team-Challenge",
+        "commit": "922f244b26e56c980a7b313339487a0b11b1e36d",
+        "path": "celextrix_impossible_return_v4/THEOREM.md",
+        "blob": "680ff229501d46fa971ef5f81697a45978fd00ab"
+      },
+      "domain": "Red-team finite route identity",
+      "kind": "software-test",
+      "protocol": "Independently compute both canonical encodings from recorded routes; a collision challenges the declared encoding contract.",
+      "assumptions": [
+        "Distinct admitted closed routes, same base-five sentinel encoding; synthetic code values only here."
+      ],
+      "schema": {
+        "tag": "representation/redteam-route-identity",
+        "axes": [
+          {
+            "name": "route_a_code",
+            "unit": "normalized"
+          },
+          {
+            "name": "route_b_code",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "route_a_code",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature route_a_code from the specified protocol."
+        },
+        {
+          "id": "route_b_code",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature route_b_code from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "seam-history-distinction",
+      "theorem_id": "certified-injective-distinct-code",
+      "source": {
+        "repo": "Monty-Dabas/recognition-seam-calculus",
+        "commit": "f0c01c91fd5fd96f34acddd7d19d8b8bc824bc6a",
+        "path": "docs/SIGNED_HISTORY.md",
+        "blob": "20c2b2924ddede8fed42cc664ed23417f12214ae"
+      },
+      "domain": "Recognition seam calculus",
+      "kind": "mathematical-fixture",
+      "protocol": "Construct two marked histories with the same winding/orientation; independently assign admissible complete reduced-history codes; compare distinct labels.",
+      "assumptions": [
+        "Two distinct reduced histories in one bounded SH-1 domain; separately verified code labels, not mere winding or orientation counts."
+      ],
+      "schema": {
+        "tag": "representation/seam-history-distinction",
+        "axes": [
+          {
+            "name": "reduced_history_a",
+            "unit": "normalized"
+          },
+          {
+            "name": "reduced_history_b",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "reduced_history_a",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature reduced_history_a from the specified protocol."
+        },
+        {
+          "id": "reduced_history_b",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature reduced_history_b from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "ecl-history-closure",
+      "theorem_id": "expected-observed-history",
+      "source": {
+        "repo": "Monty-Dabas/ECL-pulic",
+        "commit": "0a89adda3938117282809cf5a108b70d72b8c85c",
+        "path": "docs/HISTORY_CLOSURE.md",
+        "blob": "4fb6e0cb66464ee8b81c1b28f4202185c22881fb"
+      },
+      "domain": "ECL event history gate",
+      "kind": "software-test",
+      "protocol": "Derive expected code from the declared tape and compare independently supplied observed tape code; run original closure gates separately.",
+      "assumptions": [
+        "Existing closure decision cannot be overridden by code equality; absent mandatory history remains HOLD under original gate."
+      ],
+      "schema": {
+        "tag": "representation/ecl-history-closure",
+        "axes": [
+          {
+            "name": "required_history",
+            "unit": "normalized"
+          },
+          {
+            "name": "recorded_history",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "required_history",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature required_history from the specified protocol."
+        },
+        {
+          "id": "recorded_history",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature recorded_history from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "iel-observed-claim",
+      "theorem_id": "typed-record-agreement",
+      "source": {
+        "repo": "Monty-Dabas/IEL-Information-Entropy-Ledger",
+        "commit": "4593e2d4f1bea4917dc2f7e48eab090454c8a35d",
+        "path": "covariant/APPLICATION_GATE.md",
+        "blob": "69034b2db05e194527fb5b8ef86d434d9ef0c5ff"
+      },
+      "domain": "IEL typed evidence",
+      "kind": "software-test",
+      "protocol": "Compare independent source readout to claim under same record and units; exercise original IEL gate separately.",
+      "assumptions": [
+        "Same record, unit and observation semantics; existing IEL receipt verification mandatory before consequence."
+      ],
+      "schema": {
+        "tag": "representation/iel-observed-claim",
+        "axes": [
+          {
+            "name": "claim",
+            "unit": "normalized"
+          },
+          {
+            "name": "independent_measure",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "claim",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature claim from the specified protocol."
+        },
+        {
+          "id": "independent_measure",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature independent_measure from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "gate-bounded-benchmark",
+      "theorem_id": "bounded-action-gate-expectation",
+      "source": {
+        "repo": "Monty-Dabas/RNKE-GATE",
+        "commit": "76948765dd1443d619d94eca11e3b4da0d9f5d4d",
+        "path": "benchmark/README.md",
+        "blob": "d14e107dd8605964f9bb696a8fa2cf1f6bb00d60"
+      },
+      "domain": "RNKE-GATE action policy",
+      "kind": "software-test",
+      "protocol": "Run the documented offline gate benchmark and independently count accepted unsafe cases.",
+      "assumptions": [
+        "Do not infer labels from gate output; no execution on live systems."
+      ],
+      "schema": {
+        "tag": "representation/gate-bounded-benchmark",
+        "axes": [
+          {
+            "name": "unsafe_accepted_count",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "unsafe_accepted_count",
+          "row": [
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature unsafe_accepted_count from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "panini-role-recognition",
+      "theorem_id": "declared-unique-role",
+      "source": {
+        "repo": "Monty-Dabas/Recognition-Kernel-Framework",
+        "commit": "076281fdecb34a927a1fe20961ae9951766a130b",
+        "path": "research/panini_grammar/recognition_upgrade/README.md",
+        "blob": "ebdf6a519a2260f846d8cc1d99230c4ed1771654"
+      },
+      "domain": "Pāṇini finite role adapter",
+      "kind": "software-test",
+      "protocol": "Check independently labeled unique role outputs in supplied context; abstain when uniqueness hypothesis is unsupported.",
+      "assumptions": [
+        "Synthetic three-role fixture; original seven-label source rules and authority gates unchanged."
+      ],
+      "schema": {
+        "tag": "representation/panini-role-recognition",
+        "axes": [
+          {
+            "name": "active_role",
+            "unit": "normalized"
+          },
+          {
+            "name": "passive_role",
+            "unit": "normalized"
+          },
+          {
+            "name": "other_role",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "active_role",
+          "row": [
+            1,
+            0,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature active_role from the specified protocol."
+        },
+        {
+          "id": "passive_role",
+          "row": [
+            0,
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature passive_role from the specified protocol."
+        },
+        {
+          "id": "other_role",
+          "row": [
+            0,
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature other_role from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "r8-curvature-repair",
+      "theorem_id": "observer-curvature-correction",
+      "source": {
+        "repo": "Monty-Dabas/Recognition-Physics-Derivations",
+        "commit": "929b2e3725f85f94e8e955b59525e7c120ef9df8",
+        "path": "README.md",
+        "blob": "4927715e9ceaf6f1f00cf7505acbfb99a10d39a3"
+      },
+      "domain": "Physics: observer curvature",
+      "kind": "mathematical-fixture",
+      "protocol": "Compute full component and complementary excursion independently using the declared finite comparable operators; predict reduced curvature and verify separate product calculation.",
+      "assumptions": [
+        "Retain complementary channel as a separate directly computed feature; no identification with spacetime curvature."
+      ],
+      "schema": {
+        "tag": "representation/r8-curvature-repair",
+        "axes": [
+          {
+            "name": "full_component",
+            "unit": "normalized"
+          },
+          {
+            "name": "hidden_excursion",
+            "unit": "normalized"
+          },
+          {
+            "name": "observed_component",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "full_component",
+          "row": [
+            1,
+            0,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature full_component from the specified protocol."
+        },
+        {
+          "id": "hidden_excursion",
+          "row": [
+            0,
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature hidden_excursion from the specified protocol."
+        },
+        {
+          "id": "observed_component",
+          "row": [
+            0,
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature observed_component from the specified protocol."
+        }
+      ]
+    },
+    {
+      "id": "typed-action-diagnostic",
+      "theorem_id": "finite-declared-coordinate-invariance",
+      "source": {
+        "repo": "Monty-Dabas/Recognition-Kernel-Framework",
+        "commit": "076281fdecb34a927a1fe20961ae9951766a130b",
+        "path": "applications/recognition_unified/README.md",
+        "blob": "8eea9c0293a6b3bca428142e110555195e3b72b8"
+      },
+      "domain": "RKF finite symmetry and observation",
+      "kind": "mathematical-fixture",
+      "protocol": "Check exact bridge intertwining and report row symmetry, commutator observation and all-future required rank.",
+      "assumptions": [
+        "Illustrative action declarations, one preserves sum; full action commutation is checked, not assumed."
+      ],
+      "schema": {
+        "tag": "representation/typed-action-diagnostic",
+        "axes": [
+          {
+            "name": "coordinate_a",
+            "unit": "normalized"
+          },
+          {
+            "name": "coordinate_b",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "coordinate_a",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature coordinate_a from the specified protocol."
+        },
+        {
+          "id": "coordinate_b",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently acquire or compute the declared normalized feature coordinate_b from the specified protocol."
+        }
+      ],
+      "actions": {
+        "swap": [
+          [
+            0,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "flip_first": [
+          [
+            -1,
+            0
+          ],
+          [
+            0,
+            1
+          ]
+        ]
+      }
+    },
+    {
+      "id": "r46-three-section-lab",
+      "source": {
+        "repo": "Monty-Dabas/Recognition-Physics-Derivations",
+        "commit": "929b2e3725f85f94e8e955b59525e7c120ef9df8",
+        "path": "02-relational-response/NATIVE_RETURN_PORT_R46.md",
+        "blob": "85c06cb965868ff75f1d987efde33a8c2acee48a"
+      },
+      "theorem_id": "r46-fixed-ladder-port",
+      "domain": "Physics: prospective resistor-ladder lab",
+      "kind": "physical-conditional",
+      "protocol": "Use reference R*=1000 ohm and V*=1 V. Series resistors 1000,2000,1000 ohm; successive shunts 2000,1000,500 ohm; termination 3000 ohm. In the ideal DC model, at 2 V the held-out source current prediction is 78/83 mA. Independently measure actual component values, drive voltage and source current; propagate calibration/tolerance and heating bounds; compare under a predeclared error contract. No measurements were made.",
+      "assumptions": [
+        "V_norm=V/(1 V); I_norm=I/(1 mA); explicit reference scaling outside SDK.",
+        "The exact model uses nominal components; any actual component and instrument uncertainty must be bounded independently before a physical exclusion is inferred."
+      ],
+      "schema": {
+        "tag": "representation/r46-three-section-lab",
+        "axes": [
+          {
+            "name": "drive_normalized",
+            "unit": "normalized"
+          },
+          {
+            "name": "input_current_normalized",
+            "unit": "normalized"
+          }
+        ]
+      },
+      "mapping": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "probes": [
+        {
+          "id": "voltage",
+          "row": [
+            1,
+            0
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently measure input voltage and normalize by 1 V."
+        },
+        {
+          "id": "current",
+          "row": [
+            0,
+            1
+          ],
+          "unit": "normalized",
+          "cost": 1,
+          "method": "Independently measure input current and normalize by 1 mA."
+        }
+      ]
+    }
+  ]
+}
