@@ -1,0 +1,198 @@
+{
+  "datasets": {
+    "climate": {
+      "newest_change": {
+        "output_sha256": "ea3f9811a1fc4b77032ff6eefdf785dd3cd9f889f6cd41f2a96d41809f65f342",
+        "plan": {
+          "cone_size": 20,
+          "cost": 3,
+          "explored": 11,
+          "missing": [],
+          "order": [
+            "read_tail2"
+          ],
+          "status": "PASS"
+        },
+        "read_trace_sha256": "b53439db036b1086608613d1b19238bc7f77ff185e32329a2fea5cae72f7856f",
+        "records": 32,
+        "scalar_readouts": 64
+      },
+      "rolling_four": {
+        "output_sha256": "cee9179c331205ed4ca985e80491c57fa97ba7f30e8e383efa3d99c8a2db3c0e",
+        "plan": {
+          "cone_size": 20,
+          "cost": 13,
+          "explored": 736,
+          "missing": [],
+          "order": [
+            "read_all"
+          ],
+          "status": "PASS"
+        },
+        "read_trace_sha256": "625e2ae84621572c1aed33b6d308c1f866e9c0a6949e17f5b41c03312dd7285e",
+        "records": 32,
+        "scalar_readouts": 128
+      }
+    },
+    "energy": {
+      "newest_change": {
+        "output_sha256": "fcde84139a5845d58624e6a0eaefaa59821ff7f8cc36ecdbb0c0a2b6f14e7a88",
+        "plan": {
+          "cone_size": 20,
+          "cost": 3,
+          "explored": 11,
+          "missing": [],
+          "order": [
+            "read_tail2"
+          ],
+          "status": "PASS"
+        },
+        "read_trace_sha256": "b53439db036b1086608613d1b19238bc7f77ff185e32329a2fea5cae72f7856f",
+        "records": 32,
+        "scalar_readouts": 64
+      },
+      "rolling_four": {
+        "output_sha256": "4f0bcb9078b5ec683eb64a1b6403e5cfd94763c671f3b6a53248f15b462bdc32",
+        "plan": {
+          "cone_size": 20,
+          "cost": 13,
+          "explored": 736,
+          "missing": [],
+          "order": [
+            "read_all"
+          ],
+          "status": "PASS"
+        },
+        "read_trace_sha256": "625e2ae84621572c1aed33b6d308c1f866e9c0a6949e17f5b41c03312dd7285e",
+        "records": 32,
+        "scalar_readouts": 128
+      }
+    },
+    "environment": {
+      "newest_change": {
+        "output_sha256": "63f3dc238bcaab5d65423f33ce55244b757bef6bb78bd3ede2c09abc94f94c98",
+        "plan": {
+          "cone_size": 20,
+          "cost": 3,
+          "explored": 11,
+          "missing": [],
+          "order": [
+            "read_tail2"
+          ],
+          "status": "PASS"
+        },
+        "read_trace_sha256": "b53439db036b1086608613d1b19238bc7f77ff185e32329a2fea5cae72f7856f",
+        "records": 32,
+        "scalar_readouts": 64
+      },
+      "rolling_four": {
+        "output_sha256": "468a8bc0184a8804320af0c4882ed78af3a19f0c854fe853cd433ee3c243fd94",
+        "plan": {
+          "cone_size": 20,
+          "cost": 13,
+          "explored": 736,
+          "missing": [],
+          "order": [
+            "read_all"
+          ],
+          "status": "PASS"
+        },
+        "read_trace_sha256": "625e2ae84621572c1aed33b6d308c1f866e9c0a6949e17f5b41c03312dd7285e",
+        "records": 32,
+        "scalar_readouts": 128
+      }
+    },
+    "financial_market": {
+      "newest_change": {
+        "output_sha256": "c525d70f23332cc7be7758111c3f883245ad581ea381d7c3a34983f0a71dbca1",
+        "plan": {
+          "cone_size": 20,
+          "cost": 3,
+          "explored": 11,
+          "missing": [],
+          "order": [
+            "read_tail2"
+          ],
+          "status": "PASS"
+        },
+        "read_trace_sha256": "b53439db036b1086608613d1b19238bc7f77ff185e32329a2fea5cae72f7856f",
+        "records": 32,
+        "scalar_readouts": 64
+      },
+      "rolling_four": {
+        "output_sha256": "173ef4812659d21f103bfcc5b402dbc72d281de61ab8d50e896196d555fd93f3",
+        "plan": {
+          "cone_size": 20,
+          "cost": 13,
+          "explored": 736,
+          "missing": [],
+          "order": [
+            "read_all"
+          ],
+          "status": "PASS"
+        },
+        "read_trace_sha256": "625e2ae84621572c1aed33b6d308c1f866e9c0a6949e17f5b41c03312dd7285e",
+        "records": 32,
+        "scalar_readouts": 128
+      }
+    },
+    "supply_chain": {
+      "newest_change": {
+        "output_sha256": "41bc2a1490cae8588fb4463ea163dfa3683186021cdd66b92219af4d16169635",
+        "plan": {
+          "cone_size": 20,
+          "cost": 3,
+          "explored": 11,
+          "missing": [],
+          "order": [
+            "read_tail2"
+          ],
+          "status": "PASS"
+        },
+        "read_trace_sha256": "b53439db036b1086608613d1b19238bc7f77ff185e32329a2fea5cae72f7856f",
+        "records": 32,
+        "scalar_readouts": 64
+      },
+      "rolling_four": {
+        "output_sha256": "238c02525fe9e95ccb0543dec1875478b2aeaef7a30952d420def1a08276989e",
+        "plan": {
+          "cone_size": 20,
+          "cost": 13,
+          "explored": 736,
+          "missing": [],
+          "order": [
+            "read_all"
+          ],
+          "status": "PASS"
+        },
+        "read_trace_sha256": "625e2ae84621572c1aed33b6d308c1f866e9c0a6949e17f5b41c03312dd7285e",
+        "records": 32,
+        "scalar_readouts": 128
+      }
+    }
+  },
+  "edge_cases": {
+    "answer_cap": 1024,
+    "basis_cap": 256,
+    "eviction_checks": 2341,
+    "fallback_cost": 11,
+    "fallback_trace": [
+      "alias",
+      "unlock",
+      "backup"
+    ],
+    "large_rational_mask_checks": 16,
+    "named_alias_not_merged": true,
+    "wide_row_catalogue": 1280,
+    "zero_purpose": true
+  },
+  "finite": {
+    "catalogues": 96,
+    "literal_plan_matches": 288,
+    "old_decoder_checks": 1536,
+    "plan_sha256": "94cc8d778042b907546daab84031688318fc4f8aa0554035538d28edf1966215",
+    "rank_membership_checks": 6144,
+    "subset_optima": 96
+  },
+  "schema": "PDRC-0.3"
+}
