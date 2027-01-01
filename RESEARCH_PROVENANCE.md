@@ -3,7 +3,11 @@
 Canonical repository: **[Parveen117/Recognition-Kernel-Framework](https://github.com/Parveen117/Recognition-Kernel-Framework)**. Maintainer: **@Parveen117**.
 For author and contributor credit, retain the repository's citation metadata and the credits in the specific work being cited.
 
-## Current archive: v3.4, 16 December 2026
+## Latest verified archive reference — 30 December 2026
+
+[Recognition Kernel Framework, DOI 10.5281/zenodo.25800773](https://doi.org/10.5281/zenodo.25800773) identifies the December 30 archive of main commit `dbf58ed0b798a1939c909122d320d4352d7b0172` with separately identified development evidence. Its concept DOI is [10.5281/zenodo.21760118](https://doi.org/10.5281/zenodo.21760118). The published record shows CC-BY-4.0 metadata; existing source-specific licence and patent/rights notices remain as recorded. This pointer records public archive metadata, not a new byte-level verification or a new licence grant. The latest engine code, January 1 documentation and later branch work must be cited by their own exact commit or future archive.
+
+## Historical archive: v3.4, 16 December 2026
 
 The [v3.4 release](https://github.com/Parveen117/Recognition-Kernel-Framework/releases/tag/v3.4)
 archives commit `486bd638b580a5598576611fef66b2c890680bab` and tree
