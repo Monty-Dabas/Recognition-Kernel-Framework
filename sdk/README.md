@@ -66,6 +66,54 @@ and compiled objects are trusted in-process Python objects, not safe
 deserialization formats for untrusted declarations. Resource limits beyond the
 core and SDK caps remain the caller's responsibility.
 
+## Independently verify the three public assurance proofs
+
+The exact written proofs are [CRNI-1, URNP-1 and LNI-1 in Publications](https://github.com/Monty-Dabas/Publications/blob/main/README.md#public-assurance--a-shared-foundation-not-a-disruption).
+The public SDK supplies an offline, deterministic synthetic replay certificate
+for the three scoped claims. A reviewer does not need credentials, funds,
+production systems, private data or author assistance.
+
+**LNI-1:** on the typed state $(L,r)$ with immutable public ledger bytes $L$,
+the SDK constructs $F_c(L,r)=(L,r+c)$ and verifies the ledger projection
+$pi_L F_c=pi_L$ by exact byte equality. The fixture independently decodes
+the unchanged balance and ownership record; modifications to either are
+negative controls. This is not a blockchain verifier or ownership attestation.
+
+From the reviewed candidate checkout:
+
+```sh
+git rev-parse HEAD
+python3.12 -B -m unittest discover -s sdk -p test_sdk.py
+python3.12 -OB -m unittest discover -s sdk -p test_sdk.py
+python3.12 -B -c 'import json, recognition_sdk as s; print(s.verify_public_assurance_certificate(json.load(open("sdk/public_assurance_certificate.json"))))'
+python3.12 -B -c 'import json, recognition_sdk as s; print(json.dumps(s.generate_public_assurance_certificate(), sort_keys=True, indent=2))'
+```
+
+The [reference replay certificate](public_assurance_certificate.json) records
+20 exact synthetic checks including negative controls, the pinned engine
+baseline, hashes of the SDK source files and a canonical content SHA-256.
+The verifier reruns the cases, verifies the ten engine source pins and
+compares the full regenerated canonical certificate, refusing changed
+outcomes or source digests. The recorded local test suite passed 18/18
+in both normal and optimized Python.
+
+The SDK API also exposes `LedgerReferenceState`, `shift_ledger_reference`,
+`check_ledger_reference`, `generate_public_assurance_certificate`, and
+`verify_public_assurance_certificate`. Nothing signs or transmits a live
+transaction. Public synthetic inputs only; don't provide private keys,
+wallet credentials or financial records.
+
+**Evidence boundary:** the written proofs establish conditional mathematical
+identities. The replay validates finite public fixtures and their negative
+controls, not every possible implementation, cryptographic hardness assumption,
+ledger truth, financial market outcome or actual adversary model. Hashes are
+reproducibility fingerprints, not digital signatures, trusted timestamps,
+independent audits or author authentication. A third party must obtain a
+trusted reviewed source revision, inspect the theorem assumptions and source,
+run the commands independently, and report both confirming and adverse results.
+The recorded run is author-side evidence; external review is invited, not
+claimed complete.
+
 ## URNP-1 — Universal Reference Neutrality
 
 **A uniform change of reference is common to everyone, not a privileged
