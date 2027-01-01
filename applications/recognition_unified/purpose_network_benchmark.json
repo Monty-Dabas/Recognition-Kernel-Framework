@@ -1,0 +1,98 @@
+{
+  "datasets": {
+    "climate": {
+      "newest_change": {
+        "direct_raw_ns": 20854,
+        "full_plan_execute_ns": 18146307,
+        "purpose_execute_ns": 17981749
+      },
+      "rolling_four": {
+        "direct_raw_ns": 283427,
+        "full_plan_execute_ns": 783385772,
+        "purpose_execute_ns": 791174615
+      }
+    },
+    "energy": {
+      "newest_change": {
+        "direct_raw_ns": 29566,
+        "full_plan_execute_ns": 19020994,
+        "purpose_execute_ns": 18424537
+      },
+      "rolling_four": {
+        "direct_raw_ns": 378009,
+        "full_plan_execute_ns": 790532606,
+        "purpose_execute_ns": 799683271
+      }
+    },
+    "environment": {
+      "newest_change": {
+        "direct_raw_ns": 19702,
+        "full_plan_execute_ns": 17726001,
+        "purpose_execute_ns": 18138463
+      },
+      "rolling_four": {
+        "direct_raw_ns": 188053,
+        "full_plan_execute_ns": 785362827,
+        "purpose_execute_ns": 802553362
+      }
+    },
+    "financial_market": {
+      "newest_change": {
+        "direct_raw_ns": 23853,
+        "full_plan_execute_ns": 18095763,
+        "purpose_execute_ns": 19473105
+      },
+      "rolling_four": {
+        "direct_raw_ns": 288232,
+        "full_plan_execute_ns": 2102732907,
+        "purpose_execute_ns": 2054751868
+      }
+    },
+    "supply_chain": {
+      "newest_change": {
+        "direct_raw_ns": 18961,
+        "full_plan_execute_ns": 17638603,
+        "purpose_execute_ns": 18369950
+      },
+      "rolling_four": {
+        "direct_raw_ns": 259055,
+        "full_plan_execute_ns": 785746400,
+        "purpose_execute_ns": 798472956
+      }
+    }
+  },
+  "planner": {
+    "0:newest_change": {
+      "pruned_ns": 29672,
+      "speedup": 9.278680237260717,
+      "unpruned_ns": 275317
+    },
+    "0:rolling_four": {
+      "pruned_ns": 8417719,
+      "speedup": 0.7915485180724137,
+      "unpruned_ns": 6663033
+    },
+    "4:newest_change": {
+      "pruned_ns": 27317,
+      "speedup": 64.79496284365048,
+      "unpruned_ns": 1770004
+    },
+    "4:rolling_four": {
+      "pruned_ns": 5696112,
+      "speedup": 33.347044791254106,
+      "unpruned_ns": 189948502
+    },
+    "6:newest_change": {
+      "pruned_ns": 27954,
+      "speedup": 104.66394791443085,
+      "unpruned_ns": 2925776
+    },
+    "6:rolling_four": {
+      "pruned_ns": 4507514,
+      "speedup": 146.18226255093163,
+      "unpruned_ns": 658918595
+    }
+  },
+  "python": "3.12.16",
+  "scope": "median 3 local runs; equal cost exact forward-search objective, archive execution separately timed against raw direct readout; costs declared synthetic units, not seconds"
+}
