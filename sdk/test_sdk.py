@@ -222,3 +222,35 @@ class ReferenceNeutralityTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 sdk.check_reference_neutrality(before, after)
 
+class PublicAssuranceTests(unittest.TestCase):
+    def test_exact_ledger_projection_and_changes(self):
+        state = sdk.LedgerReferenceState(b'{"owner":"a","balance":7}', Q(2,3))
+        for c in (0, -100, Q(5,7)):
+            shifted = sdk.shift_ledger_reference(state, c)
+            self.assertEqual(shifted.reference, state.reference + c)
+            self.assertEqual(sdk.check_ledger_reference(state, shifted), "LEDGER_UNCHANGED")
+            self.assertEqual(shifted.ledger_bytes, state.ledger_bytes)
+        self.assertEqual(sdk.check_ledger_reference(state, sdk.LedgerReferenceState(
+            b'{"owner":"b","balance":7}', Q(2,3))), "LEDGER_CHANGED")
+        with self.assertRaises(ValueError):
+            sdk.shift_ledger_reference(state, 1.0)
+        with self.assertRaises(ValueError):
+            sdk.LedgerReferenceState(bytearray(b"public"), 0)
+
+    def test_public_certificate_replay_and_tamper_refusal(self):
+        import copy
+        import json
+        certificate = sdk.generate_public_assurance_certificate()
+        self.assertEqual(certificate["status"], "PASS")
+        self.assertEqual(certificate["check_count"], len(certificate["checks"]))
+        self.assertEqual(sdk.verify_public_assurance_certificate(json.loads(json.dumps(certificate))),
+                         certificate["content_sha256"])
+        altered = copy.deepcopy(certificate)
+        altered["checks"][0]["result"] = "NONUNIFORM_SHIFT"
+        with self.assertRaises(ValueError):
+            sdk.verify_public_assurance_certificate(altered)
+        altered = copy.deepcopy(certificate)
+        altered["sdk_source_sha256"]["public_assurance.py"] = "0"*64
+        with self.assertRaises(ValueError):
+            sdk.verify_public_assurance_certificate(altered)
+
