@@ -1,0 +1,30 @@
+{
+  "datasets": {
+    "breast_cancer": {
+      "ngre_exact_query_ms": 4.960008,
+      "ngre_train_ms": 189.742275,
+      "nrle_exact_query_ms": 39.00653,
+      "nrle_train_ms": 838.752926
+    },
+    "digits": {
+      "ngre_exact_query_ms": 14.452228,
+      "ngre_train_ms": 290.821959,
+      "nrle_exact_query_ms": 167.514398,
+      "nrle_train_ms": 2654.265388
+    },
+    "iris": {
+      "ngre_exact_query_ms": 0.944843,
+      "ngre_train_ms": 5.65405,
+      "nrle_exact_query_ms": 7.698422,
+      "nrle_train_ms": 97.114945
+    },
+    "wine": {
+      "ngre_exact_query_ms": 2.19829,
+      "ngre_train_ms": 85.68923,
+      "nrle_exact_query_ms": 7.126981,
+      "nrle_train_ms": 257.289581
+    }
+  },
+  "notes": "same data and seed, different feature/menu, capacity, objectives and outputs; median three, not same exact service or byte memory",
+  "python": "3.12.16"
+}

@@ -1,0 +1,67 @@
+{
+  "control_commit": "ef0751f41d8fa51d834f7635e5945a71b7b9614b",
+  "control_source_sha256": "f6b6b4c1419f4b0e2b63796754f10cc77580152f834e4287f90a6bb9c242eb75",
+  "datasets": {
+    "breast_cancer": {
+      "data_sha256": "d1a9927bf2bcfb6a7e109641dca400c16bef3e44e031644b2ca5dcb76078e4c4",
+      "ngre_adaptive_ledger_slots": 953,
+      "ngre_bank_width": 79,
+      "ngre_coefficient_slots": 32,
+      "ngre_correct": 129,
+      "ngre_selected_rank": 16,
+      "nrle_correct": 136,
+      "nrle_leaf_count_slots": 1326,
+      "nrle_menu_width": 165,
+      "nrle_predictions_sha256": "2da5cf69b3df871d9133c133b54daac778e92b551142eee8782edc187bc83cd8",
+      "nrle_tree_count": 25,
+      "split_sha256": "831dc8977976888c2ea9624e743a50d8f7c952b600644cc683a3839f70b7a33d",
+      "test": 143
+    },
+    "digits": {
+      "data_sha256": "4a1563822da3f5cee997949d92e485599d30a749cad9c631d6e0146c610292c5",
+      "ngre_adaptive_ledger_slots": 1585,
+      "ngre_bank_width": 79,
+      "ngre_coefficient_slots": 240,
+      "ngre_correct": 340,
+      "ngre_selected_rank": 24,
+      "nrle_correct": 435,
+      "nrle_leaf_count_slots": 37780,
+      "nrle_menu_width": 210,
+      "nrle_predictions_sha256": "98d3b4828d7a5a14a99e208b1d3ab062be503606221f903111c30fe0e770426d",
+      "nrle_tree_count": 25,
+      "split_sha256": "6f3dd540d97124fe541d7650ff412254afa9db240ea8f05ca53d9eb30ad4406f",
+      "test": 454
+    },
+    "iris": {
+      "data_sha256": "2273742ff271189cafce87ec3ac9dc06c0bb4d153b0f955fdcbd5d1112873769",
+      "ngre_adaptive_ledger_slots": 50,
+      "ngre_bank_width": 11,
+      "ngre_coefficient_slots": 12,
+      "ngre_correct": 32,
+      "ngre_selected_rank": 4,
+      "nrle_correct": 36,
+      "nrle_leaf_count_slots": 900,
+      "nrle_menu_width": 21,
+      "nrle_predictions_sha256": "d8f114497edcebaf9a84bcc1cee6a1c95d2667aaff38fa3d9752232ca9900bb2",
+      "nrle_tree_count": 25,
+      "split_sha256": "eea972ae51eb2736ffd21b15155c0c2bccfe94574a4172543f94ddcd02676c3d",
+      "test": 39
+    },
+    "wine": {
+      "data_sha256": "6696235dc67583674c249ded17ff7781fc92669f4163dfc225dc6f05fe872cca",
+      "ngre_adaptive_ledger_slots": 1032,
+      "ngre_bank_width": 79,
+      "ngre_coefficient_slots": 36,
+      "ngre_correct": 38,
+      "ngre_selected_rank": 12,
+      "nrle_correct": 41,
+      "nrle_leaf_count_slots": 906,
+      "nrle_menu_width": 97,
+      "nrle_predictions_sha256": "ccaaa2fb8d2458eb07bfe7e08508133d2a06e5e27a9eddf5c9cae4bee3068b36",
+      "nrle_tree_count": 25,
+      "split_sha256": "43c8d8158b0f5921e127c3b892d284660b0aa92c8c8e356432fd5daa16d380f0",
+      "test": 45
+    }
+  },
+  "schema": "NGRE-v0.3-NRLE-v0.2-COMPARISON"
+}

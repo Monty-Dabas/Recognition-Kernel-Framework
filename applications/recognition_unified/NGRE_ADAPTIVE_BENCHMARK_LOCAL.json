@@ -1,0 +1,68 @@
+{
+  "datasets": {
+    "breast_cancer": {
+      "adaptive_exact_query_ms": 0.936606,
+      "adaptive_exact_refit_ms": 1.910254,
+      "dense_integer_selection_ms": 22.892287,
+      "float_path_same": true,
+      "float_sample_selection_ms": 3.612885,
+      "full_bank_exact_fit_ms": 88.973185,
+      "full_bank_exact_query_ms": 2.422211,
+      "lazy_integer_selection_ms": 12.298415,
+      "raw_full_feature_metric": 1.0,
+      "raw_metric_unit": "accuracy_fraction"
+    },
+    "diabetes": {
+      "adaptive_exact_query_ms": 0.385683,
+      "adaptive_exact_refit_ms": 0.052642,
+      "dense_integer_selection_ms": 8.609386,
+      "float_path_same": true,
+      "float_sample_selection_ms": 2.119262,
+      "full_bank_exact_fit_ms": 39.091714,
+      "full_bank_exact_query_ms": 1.031662,
+      "lazy_integer_selection_ms": 5.919195,
+      "raw_full_feature_metric": 2971.2179497859474,
+      "raw_metric_unit": "MSE"
+    },
+    "digits": {
+      "adaptive_exact_query_ms": 11.632496,
+      "adaptive_exact_refit_ms": 14.951598,
+      "dense_integer_selection_ms": 36.737164,
+      "float_path_same": true,
+      "float_sample_selection_ms": 9.559687,
+      "full_bank_exact_fit_ms": 313.685802,
+      "full_bank_exact_query_ms": 28.946939,
+      "lazy_integer_selection_ms": 22.872546,
+      "raw_full_feature_metric": 0.9647577092511013,
+      "raw_metric_unit": "accuracy_fraction"
+    },
+    "iris": {
+      "adaptive_exact_query_ms": 0.177286,
+      "adaptive_exact_refit_ms": 0.172226,
+      "dense_integer_selection_ms": 0.176232,
+      "float_path_same": true,
+      "float_sample_selection_ms": 0.299058,
+      "full_bank_exact_fit_ms": 0.945127,
+      "full_bank_exact_query_ms": 0.237633,
+      "lazy_integer_selection_ms": 0.218485,
+      "raw_full_feature_metric": 0.9230769230769231,
+      "raw_metric_unit": "accuracy_fraction"
+    },
+    "wine": {
+      "adaptive_exact_query_ms": 0.392393,
+      "adaptive_exact_refit_ms": 1.442976,
+      "dense_integer_selection_ms": 21.788456,
+      "float_path_same": true,
+      "float_sample_selection_ms": 1.549432,
+      "full_bank_exact_fit_ms": 82.31248,
+      "full_bank_exact_query_ms": 1.135632,
+      "lazy_integer_selection_ms": 10.783993,
+      "raw_full_feature_metric": 1.0,
+      "raw_metric_unit": "accuracy_fraction"
+    }
+  },
+  "notes": "median three; selection timings use same fit ledger and exact path, float alternative approximate; raw feature models not matched representation. Query includes compile and cold cache. Full bank refit timing excludes precompiled NormalPlan.",
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "sympy": "1.14.0"
+}
