@@ -1,4 +1,4 @@
-"""PDRC v0.3: finite typed, proof-carrying operator-network selection.
+"""PDRC v0.4: finite typed, proof-carrying operator-network selection.
 A static record, declared read/compute catalogue, positive additive costs.
 No inferred physical source, arbitrary code execution or autonomous goals.
 """
@@ -51,12 +51,46 @@ class Purpose:
     def rank(self):return len(self.required)
 
 
+def _coordinate_purpose(target,actions):
+    """Exact specialized MR-05 closure on coordinate targets and signed permutations."""
+    n=len(target.source.axes);support=set()
+    for r in target.matrix:
+        nz=tuple((i,v) for i,v in enumerate(r) if v)
+        if len(nz)>1:return None
+        if nz:support.add(nz[0][0])
+    maps={}
+    for name,v in actions.items():
+        pairs=[]
+        for r in v.matrix:
+            nz=tuple((i,c) for i,c in enumerate(r) if c)
+            if len(nz)!=1 or nz[0][1] not in (-1,1):return None
+            pairs.append(nz[0])
+        if len({i for i,_ in pairs})!=n:return None
+        maps[name]=tuple(pairs)
+    # Each discovered coordinate is processed once per admitted world action.
+    todo=list(support)
+    for i in todo:
+        for m in maps.values():
+            j=m[i][0]
+            if j not in support:support.add(j);todo.append(j)
+    active=tuple(sorted(support))
+    required=tuple(tuple(Q(i==j) for j in range(n)) for i in active)
+    read=Kernel.compile(tuple(tuple(r[i] for i in active) for r in target.matrix),len(active))
+    # Direct restricted signed rows, not a new action or numerical approximation.
+    world={name:Kernel.compile(tuple(tuple(c if j==k else 0 for k in active)
+                         for i in active for j,c in (m[i],)),len(active))
+           for name,m in maps.items()}
+    return Purpose(target,required,read,MappingProxyType(world))
+
+
 def compile_purpose(target,world_actions=None):
     if type(target) is not View:raise ValueError("typed purpose target")
     actions={} if world_actions is None else dict(world_actions)
     if len(actions)>32 or any(type(k) is not str or not k or type(v) is not View or
             v.source!=target.source or v.target!=target.source for k,v in actions.items()):
         raise ValueError("typed mandatory world actions")
+    special=_coordinate_purpose(target,actions)
+    if special is not None:return special
     n=len(target.source.axes)
     g=compile_graph({"world":n},{"world":target.matrix},
                     {k:("world","world",v.matrix) for k,v in actions.items()})
