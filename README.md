@@ -12,6 +12,8 @@ Our research perspective is that even the reality we observe is encountered thro
 
 **Repository scope:** this is the technology and application repository. It develops the Recognition Kernel Engine, its computational interfaces, software, application prototypes, benchmarks and verification. The theoretical papers and their mathematical derivations belong to the canonical [Publications repository](https://github.com/Monty-Dabas/Publications). The mathematical results named below are references to the foundation, not a second presentation of the theory here.
 
+**Archive and citation:** [30 December 2026 version DOI](https://doi.org/10.5281/zenodo.25800773) · [all archived versions (concept DOI)](https://doi.org/10.5281/zenodo.21760118) · [exact source and provenance](RESEARCH_PROVENANCE.md) · [citation metadata](CITATION.cff). This DOI identifies a pinned earlier archive, not today's live checkout or subsequent development branches. See also the [Publications research collection archive](https://doi.org/10.5281/zenodo.25800958).
+
 ## The Recognition Kernel Engine
 
 The Unified Recognition Engine (URE) is the computational core of the framework. Its purpose is to recognize what information matters to a task, acquire it when needed, retain what future responses require, and produce a result with a checkable evidence boundary.
