@@ -1,0 +1,71 @@
+{
+  "datasets": {
+    "breast_cancer": {
+      "conventional_integer_compile_and_query_ns": 1309893,
+      "conventional_integer_route_compile_query_ns": 3829824,
+      "integer_cache_compile_ns": 400465,
+      "integer_cached_signature_query_ns": 1118161,
+      "integer_route_and_cached_query_ns": 3659984,
+      "joint_ingest_ns": 662172,
+      "leaf_decode_ns": 1759003,
+      "old_v0_2_route_and_fraction_ns": 14386518,
+      "pickle_cold_joint_state_and_support_bytes": 14371,
+      "pickle_direct_counts_bytes": 3933,
+      "pickle_materialized_joint_schema_and_state_bytes": 62831,
+      "rank_compile_ns": 6228246,
+      "route_ns": 2263820,
+      "support_extension_ns": 10205932
+    },
+    "digits": {
+      "conventional_integer_compile_and_query_ns": 24187519,
+      "conventional_integer_route_compile_query_ns": 36009036,
+      "integer_cache_compile_ns": 7072554,
+      "integer_cached_signature_query_ns": 13577554,
+      "integer_route_and_cached_query_ns": 26269237,
+      "joint_ingest_ns": 2829689,
+      "leaf_decode_ns": 52095695,
+      "old_v0_2_route_and_fraction_ns": 148571751,
+      "pickle_cold_joint_state_and_support_bytes": 113259,
+      "pickle_direct_counts_bytes": 85400,
+      "pickle_materialized_joint_schema_and_state_bytes": 604662,
+      "rank_compile_ns": 65242990,
+      "route_ns": 9899575,
+      "support_extension_ns": 177662244
+    },
+    "iris": {
+      "conventional_integer_compile_and_query_ns": 358343,
+      "conventional_integer_route_compile_query_ns": 846198,
+      "integer_cache_compile_ns": 260381,
+      "integer_cached_signature_query_ns": 268159,
+      "integer_route_and_cached_query_ns": 684598,
+      "joint_ingest_ns": 103020,
+      "leaf_decode_ns": 738283,
+      "old_v0_2_route_and_fraction_ns": 3954891,
+      "pickle_cold_joint_state_and_support_bytes": 856,
+      "pickle_direct_counts_bytes": 2215,
+      "pickle_materialized_joint_schema_and_state_bytes": 3520,
+      "rank_compile_ns": 338635,
+      "route_ns": 481497,
+      "support_extension_ns": null
+    },
+    "wine": {
+      "conventional_integer_compile_and_query_ns": 496896,
+      "conventional_integer_route_compile_query_ns": 1088601,
+      "integer_cache_compile_ns": 247971,
+      "integer_cached_signature_query_ns": 362616,
+      "integer_route_and_cached_query_ns": 953013,
+      "joint_ingest_ns": 170409,
+      "leaf_decode_ns": 1142918,
+      "old_v0_2_route_and_fraction_ns": 5188586,
+      "pickle_cold_joint_state_and_support_bytes": 5010,
+      "pickle_direct_counts_bytes": 2703,
+      "pickle_materialized_joint_schema_and_state_bytes": 21407,
+      "rank_compile_ns": 2228809,
+      "route_ns": 558520,
+      "support_extension_ns": 4124263
+    }
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "timing_note": "Median paired local timings, cache and route/query costs distinct; cached signatures are same feature routes not precomputed predictions."
+}
