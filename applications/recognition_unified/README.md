@@ -16,3 +16,5 @@ Track acquisition, compilation, encoding, update, read and verification costs se
 ## Native recognition learning extension
 
 [NRLE v0.5 — Native exponential curvature learning](NATIVE_EXPONENTIAL_LEARNING.md) reuses the v0.4 finite curvature learner and executes exact supervised complementary restoration with chronological affine block memory. This is an additive specialized learner, not a replacement of the URE linear service above. See its proof, source pins, matched baseline results and scope.
+
+[NRLE v0.6 — Intrinsic exponential memory compression](INTRINSIC_EXPONENTIAL_MEMORY.md) adds an exact word-information lower bound, lossless archive formats, certified shared tail memory, a self-contained bounded streaming decision mode and query-specific demand acquisition. Exact full probability output and decision-only PASS/HOLD remain separate interfaces. Routing, cache and acquisition costs are measured explicitly; the previous URE service and v0.5 exact learner remain unchanged.
