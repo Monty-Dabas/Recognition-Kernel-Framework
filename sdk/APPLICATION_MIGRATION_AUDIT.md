@@ -1,5 +1,7 @@
 # Application SDK migration audit — 1 January 2027
 
+**Merge disposition — 1 January 2027 (after this audit):** [Quantum PR #37](https://github.com/Monty-Dabas/quantum-classical-provisional/pull/37) passed both the dedicated SDK fixed-word Bell batch and full Quantum Native Bridge Pro CI workflows and merged at [`421e4541528872bd77d05126fb9c52db4f0e6220`](https://github.com/Monty-Dabas/quantum-classical-provisional/tree/421e4541528872bd77d05126fb9c52db4f0e6220). Post-merge focused replay on the actual merged public checkout passed 4/4 tests in normal and optimized Python against the fresh canonical SDK checkout. The [opt-in batch and refusal/fallback contract](https://github.com/Monty-Dabas/quantum-classical-provisional/blob/421e4541528872bd77d05126fb9c52db4f0e6220/native_relational_qc/SDK_BELL_BATCH.md) is now in master; single/short paths, AI/IEL direct interfaces and the original audit measurements remain unchanged. The pre-merge wording below is retained as the historical record.
+
 Monty. Stable-interface SDK release candidate 1.0.0rc1 was merged at
 `dfcad07a65ca6045b7a597bc0ed83cd7b76f12c7` following 32 successful
 GitHub workflows ([SDK PR #72](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/72)).
