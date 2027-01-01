@@ -1,0 +1,710 @@
+{
+  "requests": [
+    {
+      "bridge": "r46-physical-power",
+      "record": {
+        "record_id": "r46-physical-power/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "series_power": {
+            "unit": "normalized",
+            "lower": 3,
+            "upper": 3
+          },
+          "shunt_power": {
+            "unit": "normalized",
+            "lower": 2,
+            "upper": 2
+          },
+          "terminal_power": {
+            "unit": "normalized",
+            "lower": 1,
+            "upper": 1
+          }
+        }
+      },
+      "heldout": "input_power"
+    },
+    {
+      "bridge": "r46-physical-power",
+      "record": {
+        "record_id": "r46-physical-power/synthetic",
+        "evidence_kind": "synthetic",
+        "values": {
+          "series_power": {
+            "unit": "normalized",
+            "lower": 3,
+            "upper": 3
+          },
+          "shunt_power": {
+            "unit": "normalized",
+            "lower": 2,
+            "upper": 2
+          },
+          "terminal_power": {
+            "unit": "normalized",
+            "lower": 1,
+            "upper": 1
+          },
+          "input_power": {
+            "unit": "normalized",
+            "lower": 6,
+            "upper": 6
+          }
+        }
+      }
+    },
+    {
+      "bridge": "ciel-accounting",
+      "record": {
+        "record_id": "ciel-accounting/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "pre_claims": {
+            "unit": "normalized",
+            "lower": 12,
+            "upper": 12
+          },
+          "deposit": {
+            "unit": "normalized",
+            "lower": 5,
+            "upper": 5
+          },
+          "withdrawal": {
+            "unit": "normalized",
+            "lower": 2,
+            "upper": 2
+          }
+        }
+      },
+      "heldout": "post_claims"
+    },
+    {
+      "bridge": "ciel-accounting",
+      "record": {
+        "record_id": "ciel-accounting/synthetic",
+        "evidence_kind": "synthetic",
+        "values": {
+          "pre_claims": {
+            "unit": "normalized",
+            "lower": 12,
+            "upper": 12
+          },
+          "deposit": {
+            "unit": "normalized",
+            "lower": 5,
+            "upper": 5
+          },
+          "post_claims": {
+            "unit": "normalized",
+            "lower": 15,
+            "upper": 15
+          },
+          "withdrawal": {
+            "unit": "normalized",
+            "lower": 2,
+            "upper": 2
+          }
+        }
+      }
+    },
+    {
+      "bridge": "quantum-memory-margin",
+      "record": {
+        "record_id": "quantum-memory-margin/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "full_memory_mae": {
+            "unit": "normalized",
+            "lower": "1/10",
+            "upper": "11/100"
+          },
+          "reduced_mae": {
+            "unit": "normalized",
+            "lower": "1/5",
+            "upper": "21/100"
+          }
+        }
+      }
+    },
+    {
+      "bridge": "battery-order-margin",
+      "record": {
+        "record_id": "battery-order-margin/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "prior_share": {
+            "unit": "normalized",
+            "lower": "2/10",
+            "upper": "21/100"
+          },
+          "later_share": {
+            "unit": "normalized",
+            "lower": "3/10",
+            "upper": "31/100"
+          }
+        }
+      }
+    },
+    {
+      "bridge": "atomic-risk-margin",
+      "record": {
+        "record_id": "atomic-risk-margin/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "preferred_loss": {
+            "unit": "normalized",
+            "lower": "4/5",
+            "upper": "9/10"
+          },
+          "alternative_loss": {
+            "unit": "normalized",
+            "lower": "1",
+            "upper": "11/10"
+          }
+        }
+      }
+    },
+    {
+      "bridge": "material-signed-gap",
+      "record": {
+        "record_id": "material-signed-gap/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "L_eq": {
+            "unit": "normalized",
+            "lower": "1",
+            "upper": "11/10"
+          },
+          "L_qe": {
+            "unit": "normalized",
+            "lower": "7/5",
+            "upper": "3/2"
+          }
+        }
+      }
+    },
+    {
+      "bridge": "material-blind-magnitude"
+    },
+    {
+      "bridge": "relativity-rest-invariant",
+      "record": {
+        "record_id": "relativity-rest-invariant/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "momentum_square": {
+            "unit": "normalized",
+            "lower": 9,
+            "upper": 9
+          },
+          "rest_square": {
+            "unit": "normalized",
+            "lower": 16,
+            "upper": 16
+          }
+        }
+      },
+      "heldout": "energy_square"
+    },
+    {
+      "bridge": "relativity-rest-invariant",
+      "record": {
+        "record_id": "relativity-rest-invariant/synthetic",
+        "evidence_kind": "synthetic",
+        "values": {
+          "energy_square": {
+            "unit": "normalized",
+            "lower": 25,
+            "upper": 25
+          },
+          "momentum_square": {
+            "unit": "normalized",
+            "lower": 9,
+            "upper": 9
+          },
+          "rest_square": {
+            "unit": "normalized",
+            "lower": 16,
+            "upper": 16
+          }
+        }
+      }
+    },
+    {
+      "bridge": "thermo-maxwell",
+      "record": {
+        "record_id": "thermo-maxwell/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "entropy_volume_derivative": {
+            "unit": "normalized",
+            "lower": -3,
+            "upper": -3
+          }
+        }
+      },
+      "heldout": "pressure_temperature_derivative"
+    },
+    {
+      "bridge": "thermo-maxwell",
+      "record": {
+        "record_id": "thermo-maxwell/synthetic",
+        "evidence_kind": "synthetic",
+        "values": {
+          "entropy_volume_derivative": {
+            "unit": "normalized",
+            "lower": -3,
+            "upper": -3
+          },
+          "pressure_temperature_derivative": {
+            "unit": "normalized",
+            "lower": -3,
+            "upper": -3
+          }
+        }
+      }
+    },
+    {
+      "bridge": "biotech-plucker",
+      "record": {
+        "record_id": "biotech-plucker/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "p12_34": {
+            "unit": "normalized",
+            "lower": 2,
+            "upper": 2
+          },
+          "p14_23": {
+            "unit": "normalized",
+            "lower": 3,
+            "upper": 3
+          }
+        }
+      },
+      "heldout": "p13_24"
+    },
+    {
+      "bridge": "biotech-plucker",
+      "record": {
+        "record_id": "biotech-plucker/synthetic",
+        "evidence_kind": "synthetic",
+        "values": {
+          "p12_34": {
+            "unit": "normalized",
+            "lower": 2,
+            "upper": 2
+          },
+          "p13_24": {
+            "unit": "normalized",
+            "lower": 5,
+            "upper": 5
+          },
+          "p14_23": {
+            "unit": "normalized",
+            "lower": 3,
+            "upper": 3
+          }
+        }
+      }
+    },
+    {
+      "bridge": "bell-heldout-xz",
+      "record": {
+        "record_id": "bell-heldout-xz/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "hs_measured_xz": {
+            "unit": "normalized",
+            "lower": 0,
+            "upper": 0
+          }
+        }
+      },
+      "heldout": "sh_measured_xz"
+    },
+    {
+      "bridge": "bell-heldout-xz",
+      "record": {
+        "record_id": "bell-heldout-xz/synthetic",
+        "evidence_kind": "synthetic",
+        "values": {
+          "hs_measured_xz": {
+            "unit": "normalized",
+            "lower": 0,
+            "upper": 0
+          },
+          "sh_measured_xz": {
+            "unit": "normalized",
+            "lower": 1,
+            "upper": 1
+          }
+        }
+      }
+    },
+    {
+      "bridge": "ai-observed-stationarity",
+      "record": {
+        "record_id": "ai-observed-stationarity/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "initial_feature": {
+            "unit": "normalized",
+            "lower": "7/3",
+            "upper": "7/3"
+          }
+        }
+      },
+      "heldout": "heldout_feature"
+    },
+    {
+      "bridge": "ai-observed-stationarity",
+      "record": {
+        "record_id": "ai-observed-stationarity/synthetic",
+        "evidence_kind": "synthetic",
+        "values": {
+          "initial_feature": {
+            "unit": "normalized",
+            "lower": "7/3",
+            "upper": "7/3"
+          },
+          "heldout_feature": {
+            "unit": "normalized",
+            "lower": "7/3",
+            "upper": "7/3"
+          }
+        }
+      }
+    },
+    {
+      "bridge": "instrument-relative-shift",
+      "record": {
+        "record_id": "instrument-relative-shift/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "before_a": {
+            "unit": "normalized",
+            "lower": 3,
+            "upper": 3
+          },
+          "before_b": {
+            "unit": "normalized",
+            "lower": 8,
+            "upper": 8
+          },
+          "after_a": {
+            "unit": "normalized",
+            "lower": 7,
+            "upper": 7
+          }
+        }
+      },
+      "heldout": "after_b"
+    },
+    {
+      "bridge": "instrument-relative-shift",
+      "record": {
+        "record_id": "instrument-relative-shift/synthetic",
+        "evidence_kind": "synthetic",
+        "values": {
+          "before_a": {
+            "unit": "normalized",
+            "lower": 3,
+            "upper": 3
+          },
+          "before_b": {
+            "unit": "normalized",
+            "lower": 8,
+            "upper": 8
+          },
+          "after_a": {
+            "unit": "normalized",
+            "lower": 7,
+            "upper": 7
+          },
+          "after_b": {
+            "unit": "normalized",
+            "lower": 12,
+            "upper": 12
+          }
+        }
+      }
+    },
+    {
+      "bridge": "crypto-reference-noninterference",
+      "record": {
+        "record_id": "crypto-reference-noninterference/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "before_count": {
+            "unit": "normalized",
+            "lower": 4,
+            "upper": 4
+          }
+        }
+      },
+      "heldout": "after_count"
+    },
+    {
+      "bridge": "crypto-reference-noninterference",
+      "record": {
+        "record_id": "crypto-reference-noninterference/synthetic",
+        "evidence_kind": "synthetic",
+        "values": {
+          "before_count": {
+            "unit": "normalized",
+            "lower": 4,
+            "upper": 4
+          },
+          "after_count": {
+            "unit": "normalized",
+            "lower": 4,
+            "upper": 4
+          }
+        }
+      }
+    },
+    {
+      "bridge": "redteam-route-identity",
+      "record": {
+        "record_id": "redteam-route-identity/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "route_a_code": {
+            "unit": "normalized",
+            "lower": 100,
+            "upper": 100
+          },
+          "route_b_code": {
+            "unit": "normalized",
+            "lower": 101,
+            "upper": 101
+          }
+        }
+      }
+    },
+    {
+      "bridge": "seam-history-distinction",
+      "record": {
+        "record_id": "seam-history-distinction/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "reduced_history_a": {
+            "unit": "normalized",
+            "lower": 11,
+            "upper": 11
+          },
+          "reduced_history_b": {
+            "unit": "normalized",
+            "lower": 19,
+            "upper": 19
+          }
+        }
+      }
+    },
+    {
+      "bridge": "ecl-history-closure",
+      "record": {
+        "record_id": "ecl-history-closure/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "required_history": {
+            "unit": "normalized",
+            "lower": 9,
+            "upper": 9
+          }
+        }
+      },
+      "heldout": "recorded_history"
+    },
+    {
+      "bridge": "ecl-history-closure",
+      "record": {
+        "record_id": "ecl-history-closure/synthetic",
+        "evidence_kind": "synthetic",
+        "values": {
+          "required_history": {
+            "unit": "normalized",
+            "lower": 9,
+            "upper": 9
+          },
+          "recorded_history": {
+            "unit": "normalized",
+            "lower": 9,
+            "upper": 9
+          }
+        }
+      }
+    },
+    {
+      "bridge": "iel-observed-claim",
+      "record": {
+        "record_id": "iel-observed-claim/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "claim": {
+            "unit": "normalized",
+            "lower": 37,
+            "upper": 37
+          }
+        }
+      },
+      "heldout": "independent_measure"
+    },
+    {
+      "bridge": "iel-observed-claim",
+      "record": {
+        "record_id": "iel-observed-claim/synthetic",
+        "evidence_kind": "synthetic",
+        "values": {
+          "claim": {
+            "unit": "normalized",
+            "lower": 37,
+            "upper": 37
+          },
+          "independent_measure": {
+            "unit": "normalized",
+            "lower": 37,
+            "upper": 37
+          }
+        }
+      }
+    },
+    {
+      "bridge": "gate-bounded-benchmark",
+      "record": {
+        "record_id": "gate-bounded-benchmark/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "unsafe_accepted_count": {
+            "unit": "normalized",
+            "lower": 0,
+            "upper": 0
+          }
+        }
+      }
+    },
+    {
+      "bridge": "panini-role-recognition",
+      "record": {
+        "record_id": "panini-role-recognition/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "active_role": {
+            "unit": "normalized",
+            "lower": 0,
+            "upper": 0
+          },
+          "passive_role": {
+            "unit": "normalized",
+            "lower": 1,
+            "upper": 1
+          },
+          "other_role": {
+            "unit": "normalized",
+            "lower": 0,
+            "upper": 0
+          }
+        }
+      }
+    },
+    {
+      "bridge": "r8-curvature-repair",
+      "record": {
+        "record_id": "r8-curvature-repair/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "full_component": {
+            "unit": "normalized",
+            "lower": 2,
+            "upper": 2
+          },
+          "hidden_excursion": {
+            "unit": "normalized",
+            "lower": 2,
+            "upper": 2
+          }
+        }
+      },
+      "heldout": "observed_component"
+    },
+    {
+      "bridge": "r8-curvature-repair",
+      "record": {
+        "record_id": "r8-curvature-repair/synthetic",
+        "evidence_kind": "synthetic",
+        "values": {
+          "full_component": {
+            "unit": "normalized",
+            "lower": 2,
+            "upper": 2
+          },
+          "hidden_excursion": {
+            "unit": "normalized",
+            "lower": 2,
+            "upper": 2
+          },
+          "observed_component": {
+            "unit": "normalized",
+            "lower": 0,
+            "upper": 0
+          }
+        }
+      }
+    },
+    {
+      "bridge": "typed-action-diagnostic",
+      "record": {
+        "record_id": "typed-action-diagnostic/conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "coordinate_a": {
+            "unit": "normalized",
+            "lower": 2,
+            "upper": 2
+          },
+          "coordinate_b": {
+            "unit": "normalized",
+            "lower": -2,
+            "upper": -2
+          }
+        }
+      }
+    },
+    {
+      "bridge": "r46-three-section-lab",
+      "record": {
+        "record_id": "lab-synthetic-conditioning",
+        "evidence_kind": "synthetic",
+        "values": {
+          "voltage": {
+            "unit": "normalized",
+            "lower": 2,
+            "upper": 2
+          }
+        }
+      },
+      "heldout": "current"
+    },
+    {
+      "bridge": "r46-three-section-lab",
+      "record": {
+        "record_id": "lab-synthetic-confirming",
+        "evidence_kind": "synthetic",
+        "values": {
+          "voltage": {
+            "unit": "normalized",
+            "lower": 2,
+            "upper": 2
+          },
+          "current": {
+            "unit": "normalized",
+            "lower": "78/83",
+            "upper": "78/83"
+          }
+        }
+      }
+    }
+  ]
+}
