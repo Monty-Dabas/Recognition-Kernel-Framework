@@ -1,0 +1,117 @@
+{
+  "check_count": 20,
+  "checks": [
+    {
+      "expected": "UNIFORM_SHIFT",
+      "id": "URNP-1/common-rational-shift",
+      "result": "UNIFORM_SHIFT"
+    },
+    {
+      "expected": "7/5",
+      "id": "URNP-1/common-shift-value",
+      "result": "7/5"
+    },
+    {
+      "expected": true,
+      "id": "URNP-1/pairwise-independent-oracle",
+      "result": true
+    },
+    {
+      "expected": "NONUNIFORM_SHIFT",
+      "id": "URNP-1/differential-shift-negative",
+      "result": "NONUNIFORM_SHIFT"
+    },
+    {
+      "expected": "NONUNIFORM_SHIFT",
+      "id": "URNP-1/non-unit-scale-negative",
+      "result": "NONUNIFORM_SHIFT"
+    },
+    {
+      "expected": "DECLARED_MATCH",
+      "id": "CRNI-1/public-boundary-match",
+      "result": "DECLARED_MATCH"
+    },
+    {
+      "expected": true,
+      "id": "CRNI-1/synthetic-HMAC-match",
+      "result": true
+    },
+    {
+      "expected": "MISMATCH",
+      "id": "CRNI-1/changed-protected-bytes-negative",
+      "result": "MISMATCH"
+    },
+    {
+      "expected": "MISMATCH",
+      "id": "CRNI-1/changed-implementation-negative",
+      "result": "MISMATCH"
+    },
+    {
+      "expected": "MISMATCH",
+      "id": "CRNI-1/changed-encoding-negative",
+      "result": "MISMATCH"
+    },
+    {
+      "expected": "MISMATCH",
+      "id": "CRNI-1/changed-key_and_state_model-negative",
+      "result": "MISMATCH"
+    },
+    {
+      "expected": "MISMATCH",
+      "id": "CRNI-1/changed-randomness_model-negative",
+      "result": "MISMATCH"
+    },
+    {
+      "expected": "MISMATCH",
+      "id": "CRNI-1/changed-adversary_model-negative",
+      "result": "MISMATCH"
+    },
+    {
+      "expected": "MISMATCH",
+      "id": "CRNI-1/changed-verification_and_transition_rules-negative",
+      "result": "MISMATCH"
+    },
+    {
+      "expected": "MISMATCH",
+      "id": "CRNI-1/changed-observable_interface-negative",
+      "result": "MISMATCH"
+    },
+    {
+      "expected": "7/5",
+      "id": "LNI-1/reference-shift-value",
+      "result": "7/5"
+    },
+    {
+      "expected": "LEDGER_UNCHANGED",
+      "id": "LNI-1/ledger-byte-projection",
+      "result": "LEDGER_UNCHANGED"
+    },
+    {
+      "expected": true,
+      "id": "LNI-1/decoded-balance-ownership-independent-oracle",
+      "result": true
+    },
+    {
+      "expected": "LEDGER_CHANGED",
+      "id": "LNI-1/changed-balance-negative",
+      "result": "LEDGER_CHANGED"
+    },
+    {
+      "expected": "LEDGER_CHANGED",
+      "id": "LNI-1/changed-ownership-negative",
+      "result": "LEDGER_CHANGED"
+    }
+  ],
+  "content_sha256": "04f744a789dcee809f80e67ddbd34fb4ad4b3251f8f676555b2ebaa7822c5045",
+  "engine_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+  "schema": "recognition-public-assurance-replay-v1",
+  "scope": "public synthetic exact replay; not security, ownership, or market certification",
+  "sdk_source_sha256": {
+    "__init__.py": "bc6f7c132144ba4aa3a4c1eab976e1d0f8c578dac2815bf07ef7e64d5b0c7362",
+    "crypto_continuity.py": "5a0ec992ec549ee02f7211c8d9344057a11d9d5d12a22a70578f539982fb74bb",
+    "engine_sources.json": "bc9574f6284f9c2cea15566461cb46cd68bf6e239ba283f932d369f393a99195",
+    "public_assurance.py": "e0362ad6780cd28473b8fdf9c620a26d83d152023bcd0297a3d5253b24406783",
+    "reference_neutrality.py": "86fa57c19bf96333a132fb738f709cdd086caf33204179bf564a5d7c795d3594"
+  },
+  "status": "PASS"
+}

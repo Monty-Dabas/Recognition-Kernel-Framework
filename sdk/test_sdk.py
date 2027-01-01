@@ -135,3 +135,122 @@ class GuardAudit(unittest.TestCase):
 class ManifestTest(unittest.TestCase):
     def test_pinned_sources(self):
         self.assertEqual(sdk.verify_engine_sources(),"cf0b368ff476c187e0c45db598b3f78c9ce4ad05")
+class CryptoContinuityTests(unittest.TestCase):
+    def setUp(self):
+        self.contract = sdk.CryptoReferenceContract(
+            "synthetic HMAC-SHA256 fixture v1", "ASCII relative integer v1",
+            "fixed public test key only", "deterministic fixture",
+            "offline public fixture", "HMAC equality only", "public tag only",
+        )
+
+    def compare(self, before, after, contract=None):
+        return sdk.compare_crypto_reference(
+            before, after, before_contract=self.contract,
+            after_contract=self.contract if contract is None else contract,
+        )
+
+    def test_reference_shift_preserves_protected_bytes_and_hmac(self):
+        import hmac
+        s = sdk.Schema("heights", (sdk.Axis("ground", "count"), sdk.Axis("height", "count")))
+        target = sdk.make_view(s, "relative", (sdk.Axis("difference", "count"),), ((-1, 1),))
+        read = sdk.compile_readout(sdk.identity_view(s), target)
+        def payload(a, b):
+            value, = read.read("public-fixture", (a, b), units=("count",)*2).value.fractions()
+            return str(value).encode("ascii")
+        before = payload(100, 107)
+        for c in (-1000, -1, 0, 1, 1000, Q(3, 7)):
+            after = payload(100+c, 107+c)
+            self.assertEqual(self.compare(before, after).status, "DECLARED_MATCH")
+            self.assertEqual(hmac.digest(b"public demo key", before, "sha256"),
+                             hmac.digest(b"public demo key", after, "sha256"))
+        self.assertEqual(self.compare(before, payload(100, 108)).differences, ("protected_bytes",))
+
+    def test_absolute_encoding_and_every_changed_contract_field_refuse(self):
+        from dataclasses import fields, replace
+        self.assertEqual(self.compare(b"100", b"110").status, "MISMATCH")
+        for field in fields(self.contract):
+            changed = replace(self.contract, **{field.name: "different public descriptor"})
+            result = self.compare(b"7", b"7", changed)
+            self.assertEqual(result.status, "MISMATCH")
+            self.assertEqual(result.differences, (field.name,))
+        changed = replace(self.contract, adversary_model="stronger adversary")
+        self.assertEqual(self.compare(b"7", b"8", changed).differences,
+                         ("protected_bytes", "adversary_model"))
+
+    def test_invalid_public_inputs_refuse(self):
+        from dataclasses import replace
+        for value in ("7", bytearray(b"7"), None):
+            with self.assertRaises(ValueError):
+                self.compare(b"7", value)
+        with self.assertRaises(ValueError):
+            self.compare(b"7", b"7", {})
+        with self.assertRaises(ValueError):
+            replace(self.contract, encoding=" ")
+
+class ReferenceNeutralityTests(unittest.TestCase):
+    def test_uniform_exact_shifts_preserve_all_pairs_and_order(self):
+        before = {"A": Q(7, 3), "B": Q(-2, 5), "C": Q(7, 3), "D": 0}
+        for shift in (0, -1000, 1000, Q(13, 17), Q(-5, 19)):
+            after = {k: v + shift for k, v in reversed(tuple(before.items()))}
+            result = sdk.check_reference_neutrality(before, after)
+            self.assertEqual((result.status, result.common_shift, result.relative_offset_changes),
+                             ("UNIFORM_SHIFT", shift, ()))
+            for i in before:
+                for j in before:
+                    self.assertEqual(before[i]-before[j], after[i]-after[j])
+                    self.assertEqual(before[i] > before[j], after[i] > after[j])
+
+    def test_nonuniform_shift_and_scaling_refused_even_if_order_preserved(self):
+        before = {"A": 1, "B": 2, "C": 3}
+        for after in ({"A": 11, "B": 12, "C": 14}, {"A": 2, "B": 4, "C": 6}):
+            result = sdk.check_reference_neutrality(before, after)
+            self.assertEqual(result.status, "NONUNIFORM_SHIFT")
+            self.assertIsNone(result.common_shift)
+            self.assertTrue(result.relative_offset_changes)
+        self.assertEqual(sdk.check_reference_neutrality(before, {"A": 11, "B": 12, "C": 14})
+                         .relative_offset_changes, (("C", Q(1)),))
+
+    def test_identity_exactness_and_input_refusal(self):
+        result = sdk.check_reference_neutrality({"a": "1/3", "b": "2/3"}, {"b": "1", "a": "2/3"})
+        self.assertEqual(result.common_shift, Q(1, 3))
+        for before, after in (({"a": 1}, {"a": 2}),
+                              ({"a": 1, "b": 2}, {"a": 2, "c": 3}),
+                              ({"a": True, "b": 2}, {"a": 2, "b": 3}),
+                              ({"a": 1, "b": 2}, {"a": 2.0, "b": 3}),
+                              ({"a": 1, "b": 2}, {"a": "1/0", "b": 3}),
+                              ({"": 1, "b": 2}, {"": 2, "b": 3})):
+            with self.assertRaises(ValueError):
+                sdk.check_reference_neutrality(before, after)
+
+class PublicAssuranceTests(unittest.TestCase):
+    def test_exact_ledger_projection_and_changes(self):
+        state = sdk.LedgerReferenceState(b'{"owner":"a","balance":7}', Q(2,3))
+        for c in (0, -100, Q(5,7)):
+            shifted = sdk.shift_ledger_reference(state, c)
+            self.assertEqual(shifted.reference, state.reference + c)
+            self.assertEqual(sdk.check_ledger_reference(state, shifted), "LEDGER_UNCHANGED")
+            self.assertEqual(shifted.ledger_bytes, state.ledger_bytes)
+        self.assertEqual(sdk.check_ledger_reference(state, sdk.LedgerReferenceState(
+            b'{"owner":"b","balance":7}', Q(2,3))), "LEDGER_CHANGED")
+        with self.assertRaises(ValueError):
+            sdk.shift_ledger_reference(state, 1.0)
+        with self.assertRaises(ValueError):
+            sdk.LedgerReferenceState(bytearray(b"public"), 0)
+
+    def test_public_certificate_replay_and_tamper_refusal(self):
+        import copy
+        import json
+        certificate = sdk.generate_public_assurance_certificate()
+        self.assertEqual(certificate["status"], "PASS")
+        self.assertEqual(certificate["check_count"], len(certificate["checks"]))
+        self.assertEqual(sdk.verify_public_assurance_certificate(json.loads(json.dumps(certificate))),
+                         certificate["content_sha256"])
+        altered = copy.deepcopy(certificate)
+        altered["checks"][0]["result"] = "NONUNIFORM_SHIFT"
+        with self.assertRaises(ValueError):
+            sdk.verify_public_assurance_certificate(altered)
+        altered = copy.deepcopy(certificate)
+        altered["sdk_source_sha256"]["public_assurance.py"] = "0"*64
+        with self.assertRaises(ValueError):
+            sdk.verify_public_assurance_certificate(altered)
+
