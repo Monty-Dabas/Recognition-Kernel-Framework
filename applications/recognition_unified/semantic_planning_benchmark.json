@@ -1,0 +1,166 @@
+{
+  "python": "3.12.16",
+  "scope": "local interleaved 3 cold per-plan runs; same typed model and literal Plan; construction and execution excluded; alternative gates are conventional exact controls",
+  "tasks": {
+    "0:newest_change": {
+      "cost": 3,
+      "explored": 11,
+      "median_ns": {
+        "incremental_signature": 557570,
+        "integer_signature_rebuild": 492055,
+        "prior_decoder": 5719438,
+        "rational_rank_only": 4028279
+      },
+      "samples_ns": {
+        "incremental_signature": [
+          557570,
+          495116,
+          670276
+        ],
+        "integer_signature_rebuild": [
+          492055,
+          1056648,
+          461479
+        ],
+        "prior_decoder": [
+          5213936,
+          5719438,
+          5878266
+        ],
+        "rational_rank_only": [
+          4028279,
+          3930450,
+          4287663
+        ]
+      }
+    },
+    "0:rolling_four": {
+      "cost": 13,
+      "explored": 736,
+      "median_ns": {
+        "incremental_signature": 11722706,
+        "integer_signature_rebuild": 13621940,
+        "prior_decoder": 310383287,
+        "rational_rank_only": 387983067
+      },
+      "samples_ns": {
+        "incremental_signature": [
+          11553130,
+          11722706,
+          11773070
+        ],
+        "integer_signature_rebuild": [
+          13621940,
+          15048902,
+          13601463
+        ],
+        "prior_decoder": [
+          589732779,
+          293687813,
+          310383287
+        ],
+        "rational_rank_only": [
+          387983067,
+          364964537,
+          521166401
+        ]
+      }
+    },
+    "3:newest_change": {
+      "cost": 3,
+      "explored": 42,
+      "median_ns": {
+        "incremental_signature": 1085955,
+        "integer_signature_rebuild": 1204042,
+        "prior_decoder": 13980801,
+        "rational_rank_only": 13179857
+      },
+      "samples_ns": {
+        "incremental_signature": [
+          1019111,
+          1085955,
+          1213202
+        ],
+        "integer_signature_rebuild": [
+          1233967,
+          1149524,
+          1204042
+        ],
+        "prior_decoder": [
+          13980801,
+          14272068,
+          12937089
+        ],
+        "rational_rank_only": [
+          12875220,
+          13375236,
+          13179857
+        ]
+      }
+    },
+    "3:rolling_four": {
+      "cost": 12,
+      "explored": 3346,
+      "median_ns": {
+        "incremental_signature": 50580067,
+        "integer_signature_rebuild": 66989061,
+        "prior_decoder": 2001918888,
+        "rational_rank_only": 2440703050
+      },
+      "samples_ns": {
+        "incremental_signature": [
+          48838620,
+          50580067,
+          99827713
+        ],
+        "integer_signature_rebuild": [
+          68076188,
+          50045907,
+          66989061
+        ],
+        "prior_decoder": [
+          1703213664,
+          2001918888,
+          7801896685
+        ],
+        "rational_rank_only": [
+          2312173218,
+          2633204353,
+          2440703050
+        ]
+      }
+    },
+    "dense10": {
+      "cost": 10,
+      "explored": 1024,
+      "median_ns": {
+        "incremental_signature": 133033880,
+        "integer_signature_rebuild": 176726782,
+        "prior_decoder": 1238803291,
+        "rational_rank_only": 3333321440
+      },
+      "samples_ns": {
+        "incremental_signature": [
+          131646957,
+          133033880,
+          141842821
+        ],
+        "integer_signature_rebuild": [
+          354019977,
+          153818637,
+          176726782
+        ],
+        "prior_decoder": [
+          842964263,
+          1238803291,
+          3191845461
+        ],
+        "rational_rank_only": [
+          2012898413,
+          3333321440,
+          3490639338
+        ]
+      }
+    }
+  }
+}
