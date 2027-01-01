@@ -1,0 +1,768 @@
+{
+  "algebra_checks": 14220,
+  "datasets": {
+    "breast_cancer": {
+      "batch_policies": {
+        "adaptive": {
+          "curve": {
+            "0": {
+              "hold": 143,
+              "pass": 0
+            },
+            "106": {
+              "hold": 0,
+              "pass": 143
+            },
+            "14": {
+              "hold": 22,
+              "pass": 121
+            },
+            "142": {
+              "hold": 0,
+              "pass": 143
+            },
+            "35": {
+              "hold": 4,
+              "pass": 139
+            },
+            "71": {
+              "hold": 0,
+              "pass": 143
+            }
+          },
+          "trace_sha256": "e0d3c10ea9d9f4b4ef0b1c799c5ddb275535ae0e79670f8f69468443877b3c9f",
+          "unique_label_reads": 42
+        },
+        "recent": {
+          "curve": {
+            "0": {
+              "hold": 143,
+              "pass": 0
+            },
+            "106": {
+              "hold": 4,
+              "pass": 139
+            },
+            "14": {
+              "hold": 20,
+              "pass": 123
+            },
+            "142": {
+              "hold": 0,
+              "pass": 143
+            },
+            "35": {
+              "hold": 14,
+              "pass": 129
+            },
+            "71": {
+              "hold": 9,
+              "pass": 134
+            }
+          },
+          "trace_sha256": "4859328ce3c2bc25178991a8422e6519c3d678d57867ea826c0bd8a8740231d2",
+          "unique_label_reads": 116
+        },
+        "sequential_mass": {
+          "curve": {
+            "0": {
+              "hold": 143,
+              "pass": 0
+            },
+            "106": {
+              "hold": 0,
+              "pass": 143
+            },
+            "14": {
+              "hold": 29,
+              "pass": 114
+            },
+            "142": {
+              "hold": 0,
+              "pass": 143
+            },
+            "35": {
+              "hold": 4,
+              "pass": 139
+            },
+            "71": {
+              "hold": 0,
+              "pass": 143
+            }
+          },
+          "trace_sha256": "b6be6319ef53f40ed232dff9776493e388745305c4d814b294b877f4e8bd2a17",
+          "unique_label_reads": 42
+        },
+        "sequential_recent": {
+          "curve": {
+            "0": {
+              "hold": 143,
+              "pass": 0
+            },
+            "106": {
+              "hold": 5,
+              "pass": 138
+            },
+            "14": {
+              "hold": 30,
+              "pass": 113
+            },
+            "142": {
+              "hold": 0,
+              "pass": 143
+            },
+            "35": {
+              "hold": 11,
+              "pass": 132
+            },
+            "71": {
+              "hold": 6,
+              "pass": 137
+            }
+          },
+          "trace_sha256": "bd6273fb2f1bc4dd5271ecf00ec773de7eef79a24f00bfd7853aaaf14aafad4d",
+          "unique_label_reads": 114
+        },
+        "static": {
+          "curve": {
+            "0": {
+              "hold": 143,
+              "pass": 0
+            },
+            "106": {
+              "hold": 0,
+              "pass": 143
+            },
+            "14": {
+              "hold": 24,
+              "pass": 119
+            },
+            "142": {
+              "hold": 0,
+              "pass": 143
+            },
+            "35": {
+              "hold": 12,
+              "pass": 131
+            },
+            "71": {
+              "hold": 0,
+              "pass": 143
+            }
+          },
+          "trace_sha256": "183e555fbf8fae9548e2cb5b7393e96730154f8e3fb5278f5d55eb0a20aa333d",
+          "unique_label_reads": 62
+        }
+      },
+      "classes": 2,
+      "compiled_row_payload_bytes": 49911,
+      "dev": 142,
+      "fit": 284,
+      "frontier_stats": {
+        "adaptive": {
+          "gate_checks": 881,
+          "priority_updates": 1427
+        },
+        "recent": {
+          "gate_checks": 1020,
+          "priority_updates": 1306
+        },
+        "static": {
+          "gate_checks": 922,
+          "priority_updates": 1321
+        }
+      },
+      "full_relevant_coefficients": 9407,
+      "full_row_occurrences": 137046,
+      "label_reads_independent": 625,
+      "lazy_discovered_coefficients": 1214,
+      "lazy_exact_trace_matches": 143,
+      "lazy_row_entries_scanned": 11534,
+      "leaves": 490,
+      "materialized_query_payload_bytes": 165168,
+      "ordinary_demanded_unique_reads": 142,
+      "probability_sha256": "fbed8f294f9d48c083b4bb638c159296a5cce87bf3b3e1cb7c06944b451b7830",
+      "repeated_route_control": {
+        "compiled_distinct": 88,
+        "requests": 572
+      },
+      "routing_sha256": "8d7896ffeb05fb16a11e40765bf536e0c6b12ac727629d34b9b27c843328fe9d",
+      "rows": 569,
+      "test": 143,
+      "unique_query_routes": 88
+    },
+    "digits": {
+      "batch_policies": {
+        "adaptive": {
+          "curve": {
+            "0": {
+              "hold": 454,
+              "pass": 0
+            },
+            "111": {
+              "hold": 104,
+              "pass": 350
+            },
+            "223": {
+              "hold": 23,
+              "pass": 431
+            },
+            "335": {
+              "hold": 0,
+              "pass": 454
+            },
+            "44": {
+              "hold": 294,
+              "pass": 160
+            },
+            "447": {
+              "hold": 0,
+              "pass": 454
+            }
+          },
+          "trace_sha256": "175e09e1410e3fc6c38557403436e3a5d11052022680f7137f997b8cc70e753e",
+          "unique_label_reads": 293
+        },
+        "recent": {
+          "curve": {
+            "0": {
+              "hold": 454,
+              "pass": 0
+            },
+            "111": {
+              "hold": 171,
+              "pass": 283
+            },
+            "223": {
+              "hold": 60,
+              "pass": 394
+            },
+            "335": {
+              "hold": 23,
+              "pass": 431
+            },
+            "44": {
+              "hold": 337,
+              "pass": 117
+            },
+            "447": {
+              "hold": 0,
+              "pass": 454
+            }
+          },
+          "trace_sha256": "3532a736a7c95853e301cea02fe141549a593fded6ce0c980490bcc342d32570",
+          "unique_label_reads": 409
+        },
+        "sequential_mass": {
+          "curve": {
+            "0": {
+              "hold": 454,
+              "pass": 0
+            },
+            "111": {
+              "hold": 240,
+              "pass": 214
+            },
+            "223": {
+              "hold": 40,
+              "pass": 414
+            },
+            "335": {
+              "hold": 0,
+              "pass": 454
+            },
+            "44": {
+              "hold": 379,
+              "pass": 75
+            },
+            "447": {
+              "hold": 0,
+              "pass": 454
+            }
+          },
+          "trace_sha256": "a0da76ee588ead9dba1dd3045c6f0b59b515145ef64e167029e5bc72407fa1bc",
+          "unique_label_reads": 310
+        },
+        "sequential_recent": {
+          "curve": {
+            "0": {
+              "hold": 454,
+              "pass": 0
+            },
+            "111": {
+              "hold": 260,
+              "pass": 194
+            },
+            "223": {
+              "hold": 86,
+              "pass": 368
+            },
+            "335": {
+              "hold": 8,
+              "pass": 446
+            },
+            "44": {
+              "hold": 376,
+              "pass": 78
+            },
+            "447": {
+              "hold": 0,
+              "pass": 454
+            }
+          },
+          "trace_sha256": "a9e60eda1d6f0385330740fb16a586b4d8e307cada1a3d7b515f286edf0d80c9",
+          "unique_label_reads": 405
+        },
+        "static": {
+          "curve": {
+            "0": {
+              "hold": 454,
+              "pass": 0
+            },
+            "111": {
+              "hold": 133,
+              "pass": 321
+            },
+            "223": {
+              "hold": 42,
+              "pass": 412
+            },
+            "335": {
+              "hold": 5,
+              "pass": 449
+            },
+            "44": {
+              "hold": 264,
+              "pass": 190
+            },
+            "447": {
+              "hold": 0,
+              "pass": 454
+            }
+          },
+          "trace_sha256": "07f8b8a42f4eeaa531ab78623c27fea19ccf716fd329cadef7476c8be3408cfa",
+          "unique_label_reads": 351
+        }
+      },
+      "classes": 10,
+      "compiled_row_payload_bytes": 131196,
+      "dev": 447,
+      "fit": 896,
+      "frontier_stats": {
+        "adaptive": {
+          "gate_checks": 6421,
+          "priority_updates": 8128
+        },
+        "recent": {
+          "gate_checks": 7671,
+          "priority_updates": 6708
+        },
+        "static": {
+          "gate_checks": 6811,
+          "priority_updates": 7588
+        }
+      },
+      "full_relevant_coefficients": 26722,
+      "full_row_occurrences": 178346,
+      "label_reads_independent": 3970,
+      "lazy_discovered_coefficients": 10890,
+      "lazy_exact_trace_matches": 454,
+      "lazy_row_entries_scanned": 44812,
+      "leaves": 2870,
+      "materialized_query_payload_bytes": 490513,
+      "ordinary_demanded_unique_reads": 447,
+      "probability_sha256": "c327f8dc154df677a353f3a2baeae6da7833d15c6f0568eef5dc232165009a76",
+      "repeated_route_control": {
+        "compiled_distinct": 423,
+        "requests": 1816
+      },
+      "routing_sha256": "88589e7bc7a97958098503c2b3d7418d980ff8f89be4bb4cc90eae3d3d1992a0",
+      "rows": 1797,
+      "test": 454,
+      "unique_query_routes": 423
+    },
+    "iris": {
+      "batch_policies": {
+        "adaptive": {
+          "curve": {
+            "0": {
+              "hold": 37,
+              "pass": 2
+            },
+            "18": {
+              "hold": 0,
+              "pass": 39
+            },
+            "27": {
+              "hold": 0,
+              "pass": 39
+            },
+            "3": {
+              "hold": 25,
+              "pass": 14
+            },
+            "36": {
+              "hold": 0,
+              "pass": 39
+            },
+            "9": {
+              "hold": 1,
+              "pass": 38
+            }
+          },
+          "trace_sha256": "409c50da8b0d469b929b5e28fe2af358fa7f8ff435e63848e7d35ff89b1b0c93",
+          "unique_label_reads": 10
+        },
+        "recent": {
+          "curve": {
+            "0": {
+              "hold": 37,
+              "pass": 2
+            },
+            "18": {
+              "hold": 0,
+              "pass": 39
+            },
+            "27": {
+              "hold": 0,
+              "pass": 39
+            },
+            "3": {
+              "hold": 25,
+              "pass": 14
+            },
+            "36": {
+              "hold": 0,
+              "pass": 39
+            },
+            "9": {
+              "hold": 2,
+              "pass": 37
+            }
+          },
+          "trace_sha256": "fd36e64c8260c136661d673cd8acf372b0b054a38f61577b798a0a411b8b3781",
+          "unique_label_reads": 10
+        },
+        "sequential_mass": {
+          "curve": {
+            "0": {
+              "hold": 37,
+              "pass": 2
+            },
+            "18": {
+              "hold": 0,
+              "pass": 39
+            },
+            "27": {
+              "hold": 0,
+              "pass": 39
+            },
+            "3": {
+              "hold": 31,
+              "pass": 8
+            },
+            "36": {
+              "hold": 0,
+              "pass": 39
+            },
+            "9": {
+              "hold": 1,
+              "pass": 38
+            }
+          },
+          "trace_sha256": "854c1b1ecf8901d56babf1c498183e85b6b89bdacbc9da418cf10ade9e68fb45",
+          "unique_label_reads": 10
+        },
+        "sequential_recent": {
+          "curve": {
+            "0": {
+              "hold": 37,
+              "pass": 2
+            },
+            "18": {
+              "hold": 0,
+              "pass": 39
+            },
+            "27": {
+              "hold": 0,
+              "pass": 39
+            },
+            "3": {
+              "hold": 31,
+              "pass": 8
+            },
+            "36": {
+              "hold": 0,
+              "pass": 39
+            },
+            "9": {
+              "hold": 1,
+              "pass": 38
+            }
+          },
+          "trace_sha256": "854c1b1ecf8901d56babf1c498183e85b6b89bdacbc9da418cf10ade9e68fb45",
+          "unique_label_reads": 10
+        },
+        "static": {
+          "curve": {
+            "0": {
+              "hold": 37,
+              "pass": 2
+            },
+            "18": {
+              "hold": 0,
+              "pass": 39
+            },
+            "27": {
+              "hold": 0,
+              "pass": 39
+            },
+            "3": {
+              "hold": 25,
+              "pass": 14
+            },
+            "36": {
+              "hold": 0,
+              "pass": 39
+            },
+            "9": {
+              "hold": 1,
+              "pass": 38
+            }
+          },
+          "trace_sha256": "409c50da8b0d469b929b5e28fe2af358fa7f8ff435e63848e7d35ff89b1b0c93",
+          "unique_label_reads": 10
+        }
+      },
+      "classes": 3,
+      "compiled_row_payload_bytes": 4875,
+      "dev": 36,
+      "fit": 75,
+      "frontier_stats": {
+        "adaptive": {
+          "gate_checks": 105,
+          "priority_updates": 23
+        },
+        "recent": {
+          "gate_checks": 105,
+          "priority_updates": 23
+        },
+        "static": {
+          "gate_checks": 105,
+          "priority_updates": 23
+        }
+      },
+      "full_relevant_coefficients": 255,
+      "full_row_occurrences": 6375,
+      "label_reads_independent": 66,
+      "lazy_discovered_coefficients": 66,
+      "lazy_exact_trace_matches": 39,
+      "lazy_row_entries_scanned": 1650,
+      "leaves": 225,
+      "materialized_query_payload_bytes": 227,
+      "ordinary_demanded_unique_reads": 34,
+      "probability_sha256": "590dc03b82010f439b7a6c433a71579d4bb09b2838b9b29648af0f632def592c",
+      "repeated_route_control": {
+        "compiled_distinct": 8,
+        "requests": 156
+      },
+      "routing_sha256": "2d5b6d51f254fa1dc3f51fc34e24344ad7f8b99905b9ba81e40e0fb1696c0bac",
+      "rows": 150,
+      "test": 39,
+      "unique_query_routes": 8
+    },
+    "wine": {
+      "batch_policies": {
+        "adaptive": {
+          "curve": {
+            "0": {
+              "hold": 45,
+              "pass": 0
+            },
+            "11": {
+              "hold": 13,
+              "pass": 32
+            },
+            "22": {
+              "hold": 1,
+              "pass": 44
+            },
+            "33": {
+              "hold": 1,
+              "pass": 44
+            },
+            "4": {
+              "hold": 45,
+              "pass": 0
+            },
+            "45": {
+              "hold": 0,
+              "pass": 45
+            }
+          },
+          "trace_sha256": "218bc881c7ff6b701ce994572fcf0f3016c271cc88c75113f8e0d531b48780f5",
+          "unique_label_reads": 36
+        },
+        "recent": {
+          "curve": {
+            "0": {
+              "hold": 45,
+              "pass": 0
+            },
+            "11": {
+              "hold": 35,
+              "pass": 10
+            },
+            "22": {
+              "hold": 4,
+              "pass": 41
+            },
+            "33": {
+              "hold": 1,
+              "pass": 44
+            },
+            "4": {
+              "hold": 44,
+              "pass": 1
+            },
+            "45": {
+              "hold": 0,
+              "pass": 45
+            }
+          },
+          "trace_sha256": "f3799bf96a0e1cc905c79aef7853103133db88725eb91dcbeac16b9e06040dc4",
+          "unique_label_reads": 42
+        },
+        "sequential_mass": {
+          "curve": {
+            "0": {
+              "hold": 45,
+              "pass": 0
+            },
+            "11": {
+              "hold": 14,
+              "pass": 31
+            },
+            "22": {
+              "hold": 2,
+              "pass": 43
+            },
+            "33": {
+              "hold": 2,
+              "pass": 43
+            },
+            "4": {
+              "hold": 30,
+              "pass": 15
+            },
+            "45": {
+              "hold": 0,
+              "pass": 45
+            }
+          },
+          "trace_sha256": "f11993721ced14031c946e514f08633398dd0d29f5c46c39944ee15b62bddf0d",
+          "unique_label_reads": 36
+        },
+        "sequential_recent": {
+          "curve": {
+            "0": {
+              "hold": 45,
+              "pass": 0
+            },
+            "11": {
+              "hold": 14,
+              "pass": 31
+            },
+            "22": {
+              "hold": 2,
+              "pass": 43
+            },
+            "33": {
+              "hold": 1,
+              "pass": 44
+            },
+            "4": {
+              "hold": 44,
+              "pass": 1
+            },
+            "45": {
+              "hold": 0,
+              "pass": 45
+            }
+          },
+          "trace_sha256": "4f56d28d4cc1797b73967ce1117fb0d46fbbe9ec693c0d396b7a6acf8c96fc9e",
+          "unique_label_reads": 41
+        },
+        "static": {
+          "curve": {
+            "0": {
+              "hold": 45,
+              "pass": 0
+            },
+            "11": {
+              "hold": 20,
+              "pass": 25
+            },
+            "22": {
+              "hold": 4,
+              "pass": 41
+            },
+            "33": {
+              "hold": 1,
+              "pass": 44
+            },
+            "4": {
+              "hold": 45,
+              "pass": 0
+            },
+            "45": {
+              "hold": 0,
+              "pass": 45
+            }
+          },
+          "trace_sha256": "70886a97339dc9d30bba59b03e1913f5b6c985f50492c90b98d26fec044322d2",
+          "unique_label_reads": 35
+        }
+      },
+      "classes": 3,
+      "compiled_row_payload_bytes": 6953,
+      "dev": 45,
+      "fit": 88,
+      "frontier_stats": {
+        "adaptive": {
+          "gate_checks": 290,
+          "priority_updates": 193
+        },
+        "recent": {
+          "gate_checks": 354,
+          "priority_updates": 152
+        },
+        "static": {
+          "gate_checks": 302,
+          "priority_updates": 175
+        }
+      },
+      "full_relevant_coefficients": 841,
+      "full_row_occurrences": 10807,
+      "label_reads_independent": 198,
+      "lazy_discovered_coefficients": 389,
+      "lazy_exact_trace_matches": 45,
+      "lazy_row_entries_scanned": 3946,
+      "leaves": 268,
+      "materialized_query_payload_bytes": 5119,
+      "ordinary_demanded_unique_reads": 45,
+      "probability_sha256": "88d055dfc5cb3c37d318eb1a20166ad2a94e0af32965a119f2086e4621ee5a30",
+      "repeated_route_control": {
+        "compiled_distinct": 28,
+        "requests": 180
+      },
+      "routing_sha256": "dbe42e2b1f23b9c61998d9ea1b50d5f245f507fe5990bfab56d8c70bf4427e7b",
+      "rows": 178,
+      "test": 45,
+      "unique_query_routes": 28
+    }
+  },
+  "schema": "NRLE-0.7",
+  "sklearn": "1.8.0",
+  "v06_certificate_sha256": "aeb1127706e6bcf12132e187adc2f5c1a3524587f58337ab9a06ddbf73f77fe7"
+}
