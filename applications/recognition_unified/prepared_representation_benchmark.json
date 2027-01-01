@@ -1,0 +1,86 @@
+{
+  "datasets": {
+    "climate": {
+      "last_and_change": {
+        "compile_ns": 22532116,
+        "direct_incremental_ns": 693755,
+        "direct_window_ns": 1010269,
+        "prepared_ns": 4054602,
+        "speedup_vs_best_direct": 0.17110310703738615
+      },
+      "rolling_four": {
+        "compile_ns": 39243042,
+        "direct_incremental_ns": 945712,
+        "direct_window_ns": 956730,
+        "prepared_ns": 6017708,
+        "speedup_vs_best_direct": 0.15715485031842688
+      }
+    },
+    "energy": {
+      "last_and_change": {
+        "compile_ns": 22200546,
+        "direct_incremental_ns": 1768946,
+        "direct_window_ns": 1947844,
+        "prepared_ns": 10190308,
+        "speedup_vs_best_direct": 0.17359102394157272
+      },
+      "rolling_four": {
+        "compile_ns": 40279666,
+        "direct_incremental_ns": 2457842,
+        "direct_window_ns": 2561543,
+        "prepared_ns": 17675379,
+        "speedup_vs_best_direct": 0.1390545571894102
+      }
+    },
+    "environment": {
+      "last_and_change": {
+        "compile_ns": 23353180,
+        "direct_incremental_ns": 2856824,
+        "direct_window_ns": 3333590,
+        "prepared_ns": 15354954,
+        "speedup_vs_best_direct": 0.18605226691007998
+      },
+      "rolling_four": {
+        "compile_ns": 41089651,
+        "direct_incremental_ns": 3399242,
+        "direct_window_ns": 4285866,
+        "prepared_ns": 25887609,
+        "speedup_vs_best_direct": 0.1313076846919312
+      }
+    },
+    "financial_market": {
+      "last_and_change": {
+        "compile_ns": 21736665,
+        "direct_incremental_ns": 2322467,
+        "direct_window_ns": 2377054,
+        "prepared_ns": 12170249,
+        "speedup_vs_best_direct": 0.19083151051387692
+      },
+      "rolling_four": {
+        "compile_ns": 39584548,
+        "direct_incremental_ns": 3157076,
+        "direct_window_ns": 3049751,
+        "prepared_ns": 16909707,
+        "speedup_vs_best_direct": 0.18035504695616547
+      }
+    },
+    "supply_chain": {
+      "last_and_change": {
+        "compile_ns": 22890164,
+        "direct_incremental_ns": 1092991,
+        "direct_window_ns": 1393088,
+        "prepared_ns": 6349992,
+        "speedup_vs_best_direct": 0.17212478377925516
+      },
+      "rolling_four": {
+        "compile_ns": 42482982,
+        "direct_incremental_ns": 1659697,
+        "direct_window_ns": 1447898,
+        "prepared_ns": 10618131,
+        "speedup_vs_best_direct": 0.1363609094670239
+      }
+    }
+  },
+  "python": "3.12.16",
+  "scope": "median of 3 writing runs; normalized exact Vector outputs; same pinned input rows, no IO/parse; compile separate; specialized direct incremental and raw-window baselines"
+}
