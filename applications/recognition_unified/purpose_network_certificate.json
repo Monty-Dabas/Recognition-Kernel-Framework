@@ -1,0 +1,189 @@
+{
+  "algebra": {
+    "budget_hold": true,
+    "conditional_replan_cost": 5,
+    "equal_row_named_port_distinguished": true,
+    "feasible": 231,
+    "infeasible": 153,
+    "negative_controls": 6,
+    "oracle_queries": 384,
+    "planner_oracle_comparisons": 768,
+    "random_catalogues": 128,
+    "retained_replan_total": 6,
+    "semantic_oracle_matches": 48,
+    "semantic_purpose": {
+      "complementary_views_selected": true,
+      "current_cost": 2,
+      "current_rank": 1,
+      "future_cost": 3,
+      "future_rank": 2,
+      "future_world_swap_verified": true
+    },
+    "shared_individual_costs": [
+      4,
+      4
+    ],
+    "shared_joint_cost": 7,
+    "unavailable_shared_total": 9
+  },
+  "datasets": {
+    "climate": {
+      "archive_windows": 533,
+      "selected_windows": 32,
+      "tasks": {
+        "newest_change": {
+          "declared_cost": 4,
+          "matched_records": 32,
+          "outputs_sha256": "ea3f9811a1fc4b77032ff6eefdf785dd3cd9f889f6cd41f2a96d41809f65f342"
+        },
+        "rolling_four": {
+          "declared_cost": 18,
+          "matched_records": 32,
+          "outputs_sha256": "cee9179c331205ed4ca985e80491c57fa97ba7f30e8e383efa3d99c8a2db3c0e"
+        }
+      }
+    },
+    "energy": {
+      "archive_windows": 1090,
+      "selected_windows": 32,
+      "tasks": {
+        "newest_change": {
+          "declared_cost": 4,
+          "matched_records": 32,
+          "outputs_sha256": "fcde84139a5845d58624e6a0eaefaa59821ff7f8cc36ecdbb0c0a2b6f14e7a88"
+        },
+        "rolling_four": {
+          "declared_cost": 18,
+          "matched_records": 32,
+          "outputs_sha256": "4f0bcb9078b5ec683eb64a1b6403e5cfd94763c671f3b6a53248f15b462bdc32"
+        }
+      }
+    },
+    "environment": {
+      "archive_windows": 1917,
+      "selected_windows": 32,
+      "tasks": {
+        "newest_change": {
+          "declared_cost": 4,
+          "matched_records": 32,
+          "outputs_sha256": "63f3dc238bcaab5d65423f33ce55244b757bef6bb78bd3ede2c09abc94f94c98"
+        },
+        "rolling_four": {
+          "declared_cost": 18,
+          "matched_records": 32,
+          "outputs_sha256": "468a8bc0184a8804320af0c4882ed78af3a19f0c854fe853cd433ee3c243fd94"
+        }
+      }
+    },
+    "financial_market": {
+      "archive_windows": 1444,
+      "selected_windows": 32,
+      "tasks": {
+        "newest_change": {
+          "declared_cost": 4,
+          "matched_records": 32,
+          "outputs_sha256": "c525d70f23332cc7be7758111c3f883245ad581ea381d7c3a34983f0a71dbca1"
+        },
+        "rolling_four": {
+          "declared_cost": 18,
+          "matched_records": 32,
+          "outputs_sha256": "173ef4812659d21f103bfcc5b402dbc72d281de61ab8d50e896196d555fd93f3"
+        }
+      }
+    },
+    "supply_chain": {
+      "archive_windows": 742,
+      "selected_windows": 32,
+      "tasks": {
+        "newest_change": {
+          "declared_cost": 4,
+          "matched_records": 32,
+          "outputs_sha256": "41bc2a1490cae8588fb4463ea163dfa3683186021cdd66b92219af4d16169635"
+        },
+        "rolling_four": {
+          "declared_cost": 18,
+          "matched_records": 32,
+          "outputs_sha256": "238c02525fe9e95ccb0543dec1875478b2aeaef7a30952d420def1a08276989e"
+        }
+      }
+    }
+  },
+  "planner": {
+    "0:newest_change": {
+      "all_recipes": 20,
+      "cone_recipes": 8,
+      "cost": 4,
+      "full_states": 40,
+      "pruned_order": [
+        "read_tail2",
+        "fuse_short"
+      ],
+      "pruned_states": 7
+    },
+    "0:rolling_four": {
+      "all_recipes": 20,
+      "cone_recipes": 19,
+      "cost": 18,
+      "full_states": 892,
+      "pruned_order": [
+        "read_all",
+        "fuse_short",
+        "last_first",
+        "sum_direct",
+        "sum_right"
+      ],
+      "pruned_states": 754
+    },
+    "4:newest_change": {
+      "all_recipes": 24,
+      "cone_recipes": 8,
+      "cost": 4,
+      "full_states": 143,
+      "pruned_order": [
+        "read_tail2",
+        "fuse_short"
+      ],
+      "pruned_states": 7
+    },
+    "4:rolling_four": {
+      "all_recipes": 24,
+      "cone_recipes": 19,
+      "cost": 18,
+      "full_states": 13818,
+      "pruned_order": [
+        "read_all",
+        "fuse_short",
+        "last_first",
+        "sum_direct",
+        "sum_right"
+      ],
+      "pruned_states": 754
+    },
+    "6:newest_change": {
+      "all_recipes": 26,
+      "cone_recipes": 8,
+      "cost": 4,
+      "full_states": 276,
+      "pruned_order": [
+        "read_tail2",
+        "fuse_short"
+      ],
+      "pruned_states": 7
+    },
+    "6:rolling_four": {
+      "all_recipes": 26,
+      "cone_recipes": 19,
+      "cost": 18,
+      "full_states": 53121,
+      "pruned_order": [
+        "read_all",
+        "fuse_short",
+        "last_first",
+        "sum_direct",
+        "sum_right"
+      ],
+      "pruned_states": 754
+    }
+  },
+  "schema": "PDRC-0.1"
+}
