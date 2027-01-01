@@ -17,6 +17,30 @@ This is the public entry map for the **19 public repositories visible on 1 Janua
 
 **Execute the common engine:** [SDK build, exact check and benchmark quickstart](sdk/README.md) · [Measured application adoption audit](sdk/APPLICATION_MIGRATION_AUDIT.md) · [AI evidence planning](https://github.com/Monty-Dabas/Artificial-intelligence/blob/main/ai_trust_enablement/EVIDENCE_PLANNING.md) · [IEL evidence gate](https://github.com/Monty-Dabas/IEL-Information-Entropy-Ledger/blob/main/covariant/APPLICATION_GATE.md) · [Quantum calculator](https://github.com/Monty-Dabas/quantum-classical-provisional/blob/master/native_relational_qc/ADAPTIVE_BELL_MEMORY.md) · [IoT reference demonstrator](applications/iot_demonstrator/README.md). Domain-specific implementations may continue using their direct core interfaces; the SDK is not an automatic performance or validation guarantee.
 
+### More existing executable connections — fresh-clone check, 1 January 2027
+
+The following are **already implemented domain interfaces** to the same engine, not new mathematical layers or SDK migrations. Public shallow clones were tested with Python 3.12.16 against [RKF `96c8f37`](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/96c8f37ce319c01fc82f1ed4d36867c874817035) in normal and optimized mode. Both the existing direct routes and their guards remain unchanged.
+
+| Existing representation | Actual interface and test result (each mode) |
+| --- | --- |
+| Energy / CALCE | [Purpose query guide](https://github.com/Monty-Dabas/Energy/blob/06464367690d63f67fe9d691043e4078e1617082/README.md#shared-purpose-query) — direct PDRC on frozen archive: 2/2 tests, 31 difference banks × 6 cells (186 cases), matched exact outputs and minimum declared catalogue cost, insufficient-catalogue refusal. |
+| Atomic validation | [Risk frontier guide](https://github.com/Monty-Dabas/Atomic-validation-public/blob/cf7b9de38f1ae4594c82420685f22d4ca0adb161/releases/uam-v4/external_comparison/RISK_FRONTIER.md#1-january--shared-recognition-engine-interface) — direct typed box readout on 3,448-nucleus historical summary: 2/2 tests, 72 parameter combinations matched, independent tail gates and unchanged frozen report. |
+| Equilibria / C-IEL | [Offline typed diagnostic](https://github.com/Monty-Dabas/equilibria-protocol-public/blob/4d9fc924a2b162bea6e90c37362d10b74afa879d/docs/URE_CIEL_TYPED.md) — existing IEL verifier first, typed arithmetic afterward: frozen output verified, 15 exact scalar comparisons and 5 negative refusals; authorization and live finality both false. Tested IEL [`4593e2d`](https://github.com/Monty-Dabas/IEL-Information-Entropy-Ledger/tree/4593e2d4f1bea4917dc2f7e48eab090454c8a35d). |
+
+From the parent directory of these public checkouts at the linked revisions (see clone instructions below):
+
+```bash
+RKF="$PWD/Recognition-Kernel-Framework"
+IEL="$PWD/IEL-Information-Entropy-Ledger"
+for mode in -B -OB; do
+  (cd Energy && ENERGY_RKF_ROOT="$RKF" python3.12 "$mode" -m unittest discover -s scripts -p test_calce_purpose_query.py) || exit 1
+  (cd Atomic-validation-public && ATOMIC_RKF_ROOT="$RKF" python3.12 "$mode" -m unittest discover -s releases/uam-v4/external_comparison -p test_rkf_risk_interface.py) || exit 1
+  (cd equilibria-protocol-public && PYTHONPATH="$RKF:$IEL" python3.12 "$mode" recognition/ure_ciel_replay.py --verify) || exit 1
+done
+```
+
+These are assistant-run public-source reproduction checks, not new speed measurements, independent laboratory results, physical sensor installations, or live settlement. The wider repository inventory below includes other evidence and research routes; inclusion alone does not establish a runnable central-engine binding.
+
 ## Why the other repositories matter
 
 | Public repository | Role in the programme |
