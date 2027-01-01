@@ -1,0 +1,811 @@
+{
+  "design": {
+    "cases": [
+      {
+        "comparison_kind": "digital-fixture",
+        "domain": "IoT (one-channel adjacent ADC slots)",
+        "id": "iot",
+        "preparation": [
+          1000,
+          1200
+        ],
+        "protocol": "Replay two calibrated ADC slots in opposite order; obtain total from a separate raw logger, signed difference from instrument, second slot from another acquisition or retained sample.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "71bb9f87a3451e71be9322c392f94b5283cf8d30",
+          "commit": "076281fdecb34a927a1fe20961ae9951766a130b",
+          "path": "README.md",
+          "repo": "Monty-Dabas/Recognition-Kernel-Framework"
+        },
+        "tolerance": "0",
+        "unit": "ADC count"
+      },
+      {
+        "comparison_kind": "physical-model",
+        "domain": "Physics (two equal resistor branches)",
+        "id": "physics",
+        "preparation": [
+          1,
+          3
+        ],
+        "protocol": "Apply 1 V and 3 V across two independently driven 1 k\u03a9 resistors, then swap drives. Measure signed branch-current difference independently of total/second-branch meter; nominal ideal values only.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "85c06cb965868ff75f1d987efde33a8c2acee48a",
+          "commit": "929b2e3725f85f94e8e955b59525e7c120ef9df8",
+          "path": "02-relational-response/NATIVE_RETURN_PORT_R46.md",
+          "repo": "Monty-Dabas/Recognition-Physics-Derivations"
+        },
+        "tolerance": "1/100",
+        "unit": "mA"
+      },
+      {
+        "comparison_kind": "physical-model",
+        "domain": "Quantum circuit calculator (two site occupation)",
+        "id": "quantum-calculator",
+        "preparation": [
+          0,
+          1
+        ],
+        "protocol": "Prepare |01> and |10>; independently estimate total occupation, signed occupation difference and second-site occupation from disjoint shot batches. Ideal computational-basis occupations; not a claim of quantum advantage.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "0bdbd8eef2dc633ee6cab4fb7b08e12c66350127",
+          "commit": "15f0f446579a004dd19bbd8041cae0805cc56209",
+          "path": "native_relational_qc/BELL_MEMORY.md",
+          "repo": "Monty-Dabas/quantum-classical-provisional"
+        },
+        "tolerance": "1/100",
+        "unit": "probability"
+      },
+      {
+        "comparison_kind": "digital-fixture",
+        "domain": "AI evidence planning (two labeled evidence slots)",
+        "id": "ai",
+        "preparation": [
+          0,
+          1
+        ],
+        "protocol": "Inject two labeled binary evidence fields and swap their values, holding count fixed. Hold out required-role evidence and compare the actual declared policy. Not LLM model accuracy.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "b0ae0b5d0907c325751f008e5a6575d56e165ea6",
+          "commit": "8b97d760a8c928cd24e4ac6ada599d88e7b59147",
+          "path": "ai_trust_enablement/law_discovery/relations/THEOREM.md",
+          "repo": "Monty-Dabas/Artificial-intelligence"
+        },
+        "tolerance": "0",
+        "unit": "evidence bit"
+      },
+      {
+        "comparison_kind": "digital-fixture",
+        "domain": "IEL (two tagged record quantities)",
+        "id": "iel",
+        "preparation": [
+          3,
+          7
+        ],
+        "protocol": "Create separate local test-only records with tagged quantities; compare pooled summary against signed label readout from replay. No transaction.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "69034b2db05e194527fb5b8ef86d434d9ef0c5ff",
+          "commit": "4593e2d4f1bea4917dc2f7e48eab090454c8a35d",
+          "path": "covariant/APPLICATION_GATE.md",
+          "repo": "Monty-Dabas/IEL-Information-Entropy-Ledger"
+        },
+        "tolerance": "0",
+        "unit": "test count"
+      },
+      {
+        "comparison_kind": "physical-model",
+        "domain": "Thermodynamics (two equal heat capacities)",
+        "id": "thermodynamics",
+        "preparation": [
+          1,
+          3
+        ],
+        "protocol": "Two separately calibrated 10 J/K systems, temperature increments 1 K and 3 K then exchanged; measure heat independently of temperature in a regime of constant heat capacity and negligible losses.",
+        "scale": 10,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "05793a37cb9f16782152f5ab405299233f0759e1",
+          "commit": "b3b105457910b9e682b99f755f7e5e7dc4ec3f16",
+          "path": "README.md",
+          "repo": "Monty-Dabas/Thermodynamics-Reproducibility"
+        },
+        "tolerance": "1/10",
+        "unit": "J"
+      },
+      {
+        "comparison_kind": "archive-feature-protocol",
+        "domain": "Quantum/Classical matched error summaries",
+        "id": "quantum-archive",
+        "preparation": [
+          "1/10",
+          "3/10"
+        ],
+        "protocol": "Re-label two frozen model-error summaries; compare computed total and signed difference using independently retained labeled data. No new hardware data.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "f53f3e168e15d4aac9bd752189d7d5ecbbb250d8",
+          "commit": "cfe203f3ccfbfffce44130f7e180a3c8f698809f",
+          "path": "docs/MEMORY_MARGIN.md",
+          "repo": "Monty-Dabas/Quantum-Classical-public"
+        },
+        "tolerance": "0",
+        "unit": "normalized loss"
+      },
+      {
+        "comparison_kind": "archive-feature-protocol",
+        "domain": "Energy/CALCE stage summaries",
+        "id": "energy",
+        "preparation": [
+          "1/4",
+          "3/4"
+        ],
+        "protocol": "Freeze two stage summaries under matched cells; exchange LABELS in a replay, not physical time. Compare labeled raw-source summary; real cell behavior not inferred.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "783c6d38267c8cceb345b71d302430f3523e4f75",
+          "commit": "06464367690d63f67fe9d691043e4078e1617082",
+          "path": "audits/CALCE_RANK_MARGIN.md",
+          "repo": "Monty-Dabas/Energy"
+        },
+        "tolerance": "0",
+        "unit": "normalized share"
+      },
+      {
+        "comparison_kind": "archive-feature-protocol",
+        "domain": "Atomic candidate model losses",
+        "id": "atomic",
+        "preparation": [
+          2,
+          5
+        ],
+        "protocol": "Retain independently computed losses for two matched candidate labels; exchange labels and test loss-order sign using matched held-out dataset.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "8fcef52e9e8398e775b78c34c9c09b3febd0bcdc",
+          "commit": "cf7b9de38f1ae4594c82420685f22d4ca0adb161",
+          "path": "releases/uam-v4/external_comparison/RISK_FRONTIER.md",
+          "repo": "Monty-Dabas/Atomic-validation-public"
+        },
+        "tolerance": "0",
+        "unit": "normalized loss"
+      },
+      {
+        "comparison_kind": "archive-feature-protocol",
+        "domain": "Material directional response",
+        "id": "materials",
+        "preparation": [
+          2,
+          5
+        ],
+        "protocol": "Exchange directional measurement roles on a matched pair; compare independently calibrated cross-response results. Physical reproducibility of exchange must itself be established.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "6f64d96abe801255c500b01855e48aa885b5ee63",
+          "commit": "dc580eb98b48a99be4f28c0d81fada29896ca803",
+          "path": "docs/SIGNED_RESPONSE.md",
+          "repo": "Monty-Dabas/EMK-material-response-public"
+        },
+        "tolerance": "1/100",
+        "unit": "normalized response"
+      },
+      {
+        "comparison_kind": "archive-feature-protocol",
+        "domain": "Bio chart response features",
+        "id": "biotech",
+        "preparation": [
+          2,
+          5
+        ],
+        "protocol": "Use two declared equal-unit chart-feature labels and swap them in the recorded-feature view. Recompute from retained independent chart data; no biological mechanism inference.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "8390b90477c6381e3a0d2f92ba382a4d6f5d68a3",
+          "commit": "8c0d36b83e1d525089d850d6a4c688ae3ee67798",
+          "path": "README.md",
+          "repo": "Monty-Dabas/Bio-tech"
+        },
+        "tolerance": "0",
+        "unit": "normalized chart feature"
+      },
+      {
+        "comparison_kind": "digital-fixture",
+        "domain": "Cryptography test experiment count",
+        "id": "crypto",
+        "preparation": [
+          2,
+          5
+        ],
+        "protocol": "Exchange two labeled OFFLINE test-batch count summaries; check total and signed count contrast. Not security probability, cryptographic breaking or protocol changes.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "cc8156b86f42a51a56ac5c1d997873b17e6cb63d",
+          "commit": "efb9284e0d153a04d2824761949d5c43c5e77bc8",
+          "path": "README_CURVATURE_SAFE_CRYPTO.md",
+          "repo": "Monty-Dabas/Cryptography-Recognition-Ledger-Systems"
+        },
+        "tolerance": "0",
+        "unit": "test count"
+      },
+      {
+        "comparison_kind": "digital-fixture",
+        "domain": "Red-team distinct route summaries",
+        "id": "redteam",
+        "preparation": [
+          2,
+          5
+        ],
+        "protocol": "Use two labeled finite route-code fixture values, exchange label assignment and verify signed code contrast. No actual security exploitation.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "680ff229501d46fa971ef5f81697a45978fd00ab",
+          "commit": "922f244b26e56c980a7b313339487a0b11b1e36d",
+          "path": "celextrix_impossible_return_v4/THEOREM.md",
+          "repo": "Monty-Dabas/Red-team-Challenge"
+        },
+        "tolerance": "0",
+        "unit": "test code"
+      },
+      {
+        "comparison_kind": "digital-fixture",
+        "domain": "Recognition seam histories",
+        "id": "seam",
+        "preparation": [
+          2,
+          5
+        ],
+        "protocol": "Two labeled finite history-feature counts swapped in an isolated test record; verify difference with separate retained labels.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "20c2b2924ddede8fed42cc664ed23417f12214ae",
+          "commit": "f0c01c91fd5fd96f34acddd7d19d8b8bc824bc6a",
+          "path": "docs/SIGNED_HISTORY.md",
+          "repo": "Monty-Dabas/recognition-seam-calculus"
+        },
+        "tolerance": "0",
+        "unit": "test count"
+      },
+      {
+        "comparison_kind": "digital-fixture",
+        "domain": "ECL event-history summaries",
+        "id": "ecl",
+        "preparation": [
+          2,
+          5
+        ],
+        "protocol": "Swap two labeled synthetic event counts, compare independent local log counts and contrast. Does not certify real event timing.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "4fb6e0cb66464ee8b81c1b28f4202185c22881fb",
+          "commit": "0a89adda3938117282809cf5a108b70d72b8c85c",
+          "path": "docs/HISTORY_CLOSURE.md",
+          "repo": "Monty-Dabas/ECL-pulic"
+        },
+        "tolerance": "0",
+        "unit": "event count"
+      },
+      {
+        "comparison_kind": "digital-fixture",
+        "domain": "RNKE-GATE labeled policy fixtures",
+        "id": "rnke-gate",
+        "preparation": [
+          2,
+          5
+        ],
+        "protocol": "Exchange labels of two offline decision-count batches; inspect independent labels rather than pooled count. No action authorization.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "d14e107dd8605964f9bb696a8fa2cf1f6bb00d60",
+          "commit": "76948765dd1443d619d94eca11e3b4da0d9f5d4d",
+          "path": "benchmark/README.md",
+          "repo": "Monty-Dabas/RNKE-GATE"
+        },
+        "tolerance": "0",
+        "unit": "test count"
+      },
+      {
+        "comparison_kind": "digital-fixture",
+        "domain": "Equilibria/C-IEL local test balances",
+        "id": "equilibria",
+        "preparation": [
+          2,
+          5
+        ],
+        "protocol": "Use two test-only account-label balances, exchange allocation in a synthetic receipt and check pooled conservation and signed contrast from separately retained records. No live ledger or value transfer.",
+        "scale": 1,
+        "scope": "New CRP-1 proposed labeled-pair protocol inspired by pinned domain source; examples are not replays of the source certificate or evidence of universal physical behavior.",
+        "source": {
+          "blob": "cab6b3cb057943a2b4f00252d57b90a5b4f00f95",
+          "commit": "4d9fc924a2b162bea6e90c37362d10b74afa879d",
+          "path": "docs/URE_CIEL_TYPED.md",
+          "repo": "Monty-Dabas/equilibria-protocol-public"
+        },
+        "tolerance": "0",
+        "unit": "test unit"
+      }
+    ],
+    "version": 1
+  },
+  "evidence": "predictions only; no observations used",
+  "format": "CRP-1/prediction/1",
+  "results": [
+    {
+      "absolute_readout_tolerance": "0",
+      "domain": "IoT (one-channel adjacent ADC slots)",
+      "id": "iot",
+      "kind": "digital-fixture",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "200",
+          "repair_b": "1200",
+          "run": "A",
+          "sum": "2200"
+        },
+        {
+          "contrast": "-200",
+          "repair_b": "1000",
+          "run": "B",
+          "sum": "2200"
+        }
+      ],
+      "unit": "ADC count",
+      "worst_case_abs_error_at_least": "200"
+    },
+    {
+      "absolute_readout_tolerance": "1/100",
+      "domain": "Physics (two equal resistor branches)",
+      "id": "physics",
+      "kind": "physical-model",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "2",
+          "repair_b": "3",
+          "run": "A",
+          "sum": "4"
+        },
+        {
+          "contrast": "-2",
+          "repair_b": "1",
+          "run": "B",
+          "sum": "4"
+        }
+      ],
+      "unit": "mA",
+      "worst_case_abs_error_at_least": "2"
+    },
+    {
+      "absolute_readout_tolerance": "1/100",
+      "domain": "Quantum circuit calculator (two site occupation)",
+      "id": "quantum-calculator",
+      "kind": "physical-model",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "1",
+          "repair_b": "1",
+          "run": "A",
+          "sum": "1"
+        },
+        {
+          "contrast": "-1",
+          "repair_b": "0",
+          "run": "B",
+          "sum": "1"
+        }
+      ],
+      "unit": "probability",
+      "worst_case_abs_error_at_least": "1"
+    },
+    {
+      "absolute_readout_tolerance": "0",
+      "domain": "AI evidence planning (two labeled evidence slots)",
+      "id": "ai",
+      "kind": "digital-fixture",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "1",
+          "repair_b": "1",
+          "run": "A",
+          "sum": "1"
+        },
+        {
+          "contrast": "-1",
+          "repair_b": "0",
+          "run": "B",
+          "sum": "1"
+        }
+      ],
+      "unit": "evidence bit",
+      "worst_case_abs_error_at_least": "1"
+    },
+    {
+      "absolute_readout_tolerance": "0",
+      "domain": "IEL (two tagged record quantities)",
+      "id": "iel",
+      "kind": "digital-fixture",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "4",
+          "repair_b": "7",
+          "run": "A",
+          "sum": "10"
+        },
+        {
+          "contrast": "-4",
+          "repair_b": "3",
+          "run": "B",
+          "sum": "10"
+        }
+      ],
+      "unit": "test count",
+      "worst_case_abs_error_at_least": "4"
+    },
+    {
+      "absolute_readout_tolerance": "1/10",
+      "domain": "Thermodynamics (two equal heat capacities)",
+      "id": "thermodynamics",
+      "kind": "physical-model",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "20",
+          "repair_b": "30",
+          "run": "A",
+          "sum": "40"
+        },
+        {
+          "contrast": "-20",
+          "repair_b": "10",
+          "run": "B",
+          "sum": "40"
+        }
+      ],
+      "unit": "J",
+      "worst_case_abs_error_at_least": "20"
+    },
+    {
+      "absolute_readout_tolerance": "0",
+      "domain": "Quantum/Classical matched error summaries",
+      "id": "quantum-archive",
+      "kind": "archive-feature-protocol",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "1/5",
+          "repair_b": "3/10",
+          "run": "A",
+          "sum": "2/5"
+        },
+        {
+          "contrast": "-1/5",
+          "repair_b": "1/10",
+          "run": "B",
+          "sum": "2/5"
+        }
+      ],
+      "unit": "normalized loss",
+      "worst_case_abs_error_at_least": "1/5"
+    },
+    {
+      "absolute_readout_tolerance": "0",
+      "domain": "Energy/CALCE stage summaries",
+      "id": "energy",
+      "kind": "archive-feature-protocol",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "1/2",
+          "repair_b": "3/4",
+          "run": "A",
+          "sum": "1"
+        },
+        {
+          "contrast": "-1/2",
+          "repair_b": "1/4",
+          "run": "B",
+          "sum": "1"
+        }
+      ],
+      "unit": "normalized share",
+      "worst_case_abs_error_at_least": "1/2"
+    },
+    {
+      "absolute_readout_tolerance": "0",
+      "domain": "Atomic candidate model losses",
+      "id": "atomic",
+      "kind": "archive-feature-protocol",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "3",
+          "repair_b": "5",
+          "run": "A",
+          "sum": "7"
+        },
+        {
+          "contrast": "-3",
+          "repair_b": "2",
+          "run": "B",
+          "sum": "7"
+        }
+      ],
+      "unit": "normalized loss",
+      "worst_case_abs_error_at_least": "3"
+    },
+    {
+      "absolute_readout_tolerance": "1/100",
+      "domain": "Material directional response",
+      "id": "materials",
+      "kind": "archive-feature-protocol",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "3",
+          "repair_b": "5",
+          "run": "A",
+          "sum": "7"
+        },
+        {
+          "contrast": "-3",
+          "repair_b": "2",
+          "run": "B",
+          "sum": "7"
+        }
+      ],
+      "unit": "normalized response",
+      "worst_case_abs_error_at_least": "3"
+    },
+    {
+      "absolute_readout_tolerance": "0",
+      "domain": "Bio chart response features",
+      "id": "biotech",
+      "kind": "archive-feature-protocol",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "3",
+          "repair_b": "5",
+          "run": "A",
+          "sum": "7"
+        },
+        {
+          "contrast": "-3",
+          "repair_b": "2",
+          "run": "B",
+          "sum": "7"
+        }
+      ],
+      "unit": "normalized chart feature",
+      "worst_case_abs_error_at_least": "3"
+    },
+    {
+      "absolute_readout_tolerance": "0",
+      "domain": "Cryptography test experiment count",
+      "id": "crypto",
+      "kind": "digital-fixture",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "3",
+          "repair_b": "5",
+          "run": "A",
+          "sum": "7"
+        },
+        {
+          "contrast": "-3",
+          "repair_b": "2",
+          "run": "B",
+          "sum": "7"
+        }
+      ],
+      "unit": "test count",
+      "worst_case_abs_error_at_least": "3"
+    },
+    {
+      "absolute_readout_tolerance": "0",
+      "domain": "Red-team distinct route summaries",
+      "id": "redteam",
+      "kind": "digital-fixture",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "3",
+          "repair_b": "5",
+          "run": "A",
+          "sum": "7"
+        },
+        {
+          "contrast": "-3",
+          "repair_b": "2",
+          "run": "B",
+          "sum": "7"
+        }
+      ],
+      "unit": "test code",
+      "worst_case_abs_error_at_least": "3"
+    },
+    {
+      "absolute_readout_tolerance": "0",
+      "domain": "Recognition seam histories",
+      "id": "seam",
+      "kind": "digital-fixture",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "3",
+          "repair_b": "5",
+          "run": "A",
+          "sum": "7"
+        },
+        {
+          "contrast": "-3",
+          "repair_b": "2",
+          "run": "B",
+          "sum": "7"
+        }
+      ],
+      "unit": "test count",
+      "worst_case_abs_error_at_least": "3"
+    },
+    {
+      "absolute_readout_tolerance": "0",
+      "domain": "ECL event-history summaries",
+      "id": "ecl",
+      "kind": "digital-fixture",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "3",
+          "repair_b": "5",
+          "run": "A",
+          "sum": "7"
+        },
+        {
+          "contrast": "-3",
+          "repair_b": "2",
+          "run": "B",
+          "sum": "7"
+        }
+      ],
+      "unit": "event count",
+      "worst_case_abs_error_at_least": "3"
+    },
+    {
+      "absolute_readout_tolerance": "0",
+      "domain": "RNKE-GATE labeled policy fixtures",
+      "id": "rnke-gate",
+      "kind": "digital-fixture",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "3",
+          "repair_b": "5",
+          "run": "A",
+          "sum": "7"
+        },
+        {
+          "contrast": "-3",
+          "repair_b": "2",
+          "run": "B",
+          "sum": "7"
+        }
+      ],
+      "unit": "test count",
+      "worst_case_abs_error_at_least": "3"
+    },
+    {
+      "absolute_readout_tolerance": "0",
+      "domain": "Equilibria/C-IEL local test balances",
+      "id": "equilibria",
+      "kind": "digital-fixture",
+      "minimum_extra_rows": 1,
+      "repair_coefficients": [
+        -1,
+        2
+      ],
+      "runs": [
+        {
+          "contrast": "3",
+          "repair_b": "5",
+          "run": "A",
+          "sum": "7"
+        },
+        {
+          "contrast": "-3",
+          "repair_b": "2",
+          "run": "B",
+          "sum": "7"
+        }
+      ],
+      "unit": "test unit",
+      "worst_case_abs_error_at_least": "3"
+    }
+  ],
+  "sha256": "a91a5be28363de397a2261fec224d43af9b7ec0d15e37c7bb20fe14fc573dd1a"
+}
