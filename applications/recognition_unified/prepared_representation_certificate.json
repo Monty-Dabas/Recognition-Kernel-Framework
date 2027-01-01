@@ -1,0 +1,147 @@
+{
+  "algebra": {
+    "emk_rank": 2,
+    "emk_words": 4,
+    "hankel_ranks": 128,
+    "late_return_lengths": [
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "linear_feedback_rank": 2,
+    "negative_controls": 6,
+    "nonlinear_feedback_prefixes": 9,
+    "prefix_matches": 4608,
+    "raw_bypass_ranks": [
+      1,
+      2
+    ],
+    "reachable_ranks": 128,
+    "systems": 128,
+    "view_admission": {
+      "geometric_extra": 2,
+      "nonclosed_rejected": true,
+      "rank_one": 1,
+      "spectral_full": 2
+    },
+    "zero_rank": 0
+  },
+  "datasets": {
+    "climate": {
+      "rows": 540,
+      "segments": 1,
+      "tasks": {
+        "last_and_change": {
+          "digest": "4116934c4a9ef23c46ef300bcd89a251794da62363f01cb3dbdbccfa4c751f74",
+          "future_rank": 2,
+          "instantaneous_view_future_closed": true,
+          "matches": 533,
+          "reachable_rank": 8
+        },
+        "rolling_four": {
+          "digest": "3c97abf32e99d8b1516b2325489f46d6248f6239ddf3315ac6430e84ffb30318",
+          "future_rank": 8,
+          "instantaneous_view_future_closed": false,
+          "matches": 533,
+          "reachable_rank": 8
+        }
+      },
+      "unit": "degC anomaly",
+      "windows": 533
+    },
+    "energy": {
+      "rows": 1097,
+      "segments": 1,
+      "tasks": {
+        "last_and_change": {
+          "digest": "37e0462471b2abf7cbf02a46a8c7667c936d99522c9f3f01dcbb4a36485d4378",
+          "future_rank": 2,
+          "instantaneous_view_future_closed": true,
+          "matches": 1090,
+          "reachable_rank": 8
+        },
+        "rolling_four": {
+          "digest": "df4edabaca9c7899d47a00f8f56d2ab5ca6aa37f85a9210cf5d9d8e0cc637759",
+          "future_rank": 8,
+          "instantaneous_view_future_closed": false,
+          "matches": 1090,
+          "reachable_rank": 8
+        }
+      },
+      "unit": "GWh/day",
+      "windows": 1090
+    },
+    "environment": {
+      "rows": 1973,
+      "segments": 8,
+      "tasks": {
+        "last_and_change": {
+          "digest": "8e2b0e7739c74e4c94f8994f819eb9198379efe44a65a7a5de2242344cefea4d",
+          "future_rank": 2,
+          "instantaneous_view_future_closed": true,
+          "matches": 1917,
+          "reachable_rank": 8
+        },
+        "rolling_four": {
+          "digest": "69c8d4fbd7a351482a1337b10a75564547029e1b1015c1d14b595236eee15c36",
+          "future_rank": 8,
+          "instantaneous_view_future_closed": false,
+          "matches": 1917,
+          "reachable_rank": 8
+        }
+      },
+      "unit": "ug/m3",
+      "windows": 1917
+    },
+    "financial_market": {
+      "rows": 1451,
+      "segments": 1,
+      "tasks": {
+        "last_and_change": {
+          "digest": "28dd74ad52e3534c56c99b626aecad3f18480deb6e176e89fa20a61c34426191",
+          "future_rank": 2,
+          "instantaneous_view_future_closed": true,
+          "matches": 1444,
+          "reachable_rank": 8
+        },
+        "rolling_four": {
+          "digest": "c85797e5c28ca3769a81b28efbf5f1bc0a2fe6e1714a46373ed2993ca412f0f1",
+          "future_rank": 8,
+          "instantaneous_view_future_closed": false,
+          "matches": 1444,
+          "reachable_rank": 8
+        }
+      },
+      "unit": "VIX points",
+      "windows": 1444
+    },
+    "supply_chain": {
+      "rows": 749,
+      "segments": 1,
+      "tasks": {
+        "last_and_change": {
+          "digest": "7454d5961f7d650c4b6a11c746596f477da52fada0fb6e121d54dbd4991c3993",
+          "future_rank": 2,
+          "instantaneous_view_future_closed": true,
+          "matches": 742,
+          "reachable_rank": 8
+        },
+        "rolling_four": {
+          "digest": "36955b6386cac7a94e3abb0d2d4184a1b10087453de8f7d5f96d016e249ea30a",
+          "future_rank": 8,
+          "instantaneous_view_future_closed": false,
+          "matches": 742,
+          "reachable_rank": 8
+        }
+      },
+      "unit": "declared USD line item value",
+      "windows": 742
+    }
+  },
+  "schema": "RIP-0.2-prepared",
+  "source_manifest_sha256": "3c74e33e2e82d0c23f0332c4bf1ac0816b6841a362d4592e215539e0a889a238"
+}

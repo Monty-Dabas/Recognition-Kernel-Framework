@@ -188,3 +188,122 @@ def bound_gate(interval,threshold):
     lo,hi=map(rational,interval);t=rational(threshold)
     if lo>hi:raise ValueError("invalid interval")
     return "PASS" if lo>=t else "FAIL" if hi<t else "HOLD"
+
+# REP-1 prepared continuation: use the existing forward basis/decoder,
+# MR-05 backward closure, and URE compiled integer kernels.
+from math import lcm
+from collections.abc import Mapping
+from types import MappingProxyType
+from .engine import mul
+from .typed import compile_graph
+
+
+def _columns(a,width):
+    """Transpose a matrix even when it has zero rows."""
+    return tuple(tuple(row[j] for row in a) for j in range(width))
+
+
+def _product(a,b,width):
+    return tuple(tuple(dot(r,c) for c in _columns(b,width)) for r in a)
+
+
+def _vector(x):
+    return x if type(x) is Vector else Vector.from_values(x)
+
+
+@dataclass(frozen=True)
+class Prepared:
+    """Compiled declared reachable, all-future quotient; trusted in-process API.
+
+    State coordinates are internal, not a physical view or authenticated record.
+    The only admitted initialization is prepare(u), or the zero prepared state.
+    """
+    input_schema: Schema
+    output_schema: Schema
+    reachable_rank: int
+    rank: int
+    minimum_rank: int
+    preparation: Kernel
+    observation: Kernel
+    updates: MappingProxyType
+    closure_history: tuple
+
+    def prepare(self, values):
+        return self.preparation.apply(_vector(values))
+
+    def read(self, state):
+        if type(state) is not Vector:
+            raise ValueError("prepared state vector required")
+        return self.observation.apply(state)
+
+    def step(self, state, label, values):
+        if type(state) is not Vector or len(state.numerators)!=self.rank:
+            raise ValueError("prepared state width")
+        if type(label) is not str or label not in self.updates:
+            raise ValueError("undeclared prepared action")
+        u=_vector(values)
+        if len(u.numerators)!=len(self.input_schema.axes):
+            raise ValueError("prepared input width")
+        d=lcm(state.denominator,u.denominator)
+        # Fuse the old state and new declared input into one exact kernel call.
+        v=Vector(tuple(a*(d//state.denominator) for a in state.numerators)+
+                 tuple(a*(d//u.denominator) for a in u.numerators),d)
+        return self.updates[label].apply(v)
+
+
+def compile_prepared(preparation, observation, actions, *, retained_view=None):
+    """REP1-T1/T2 on finite rational typed port declarations.
+
+    x0=B u0, x+=A[label] x+B u, y=O x. No arbitrary hidden initial
+    state, implicit port, physical dynamics, or unverified algebra relation.
+    A new action/coupling requires recompilation. Zero rank is legitimate.
+    Optional retained_view is tested for exact present sufficiency and closure
+    on the reachable subspace; its independent coordinates are then retained.
+    With no view, use the minimum all-future observable quotient.
+    """
+    if type(preparation) is not View or type(observation) is not View:
+        raise ValueError("typed preparation and observation required")
+    state=preparation.target
+    if observation.source!=state or len(state.axes)>32:
+        raise ValueError("prepared state schema mismatch or dimension budget")
+    if not isinstance(actions,Mapping) or not actions or len(actions)>32 or any(type(k) is not str or not k or
+        type(a) is not View or a.source!=state or a.target!=state for k,a in actions.items()):
+        raise ValueError("typed square action catalogue required")
+    n=len(state.axes); p=len(preparation.source.axes); o=len(observation.target.axes)
+    A={k:a.matrix for k,a in sorted(actions.items())}; B=preparation.matrix; O=observation.matrix
+    # R is a row-list of basis vectors of the reachable state subspace.
+    # R^T maps reachable coordinates into the original state.
+    R=basis(_columns(B,p),n)
+    while True:
+        nxt=basis(R+tuple(mv(a,r) for a in A.values() for r in R),n)
+        if len(nxt)==len(R):break
+        R=nxt
+    d=len(R); E=_columns(R,n)
+    Br=_columns(decoder(R,_columns(B,p),n),d)
+    Ar={k:_columns(decoder(R,tuple(mv(a,r) for r in R),n),d) for k,a in A.items()}
+    Or=_product(O,E,d)
+    if _product(E,Br,p)!=B or any(_product(E,Ar[k],d)!=_product(a,E,d) for k,a in A.items()):
+        raise RuntimeError("prepared reachability factorization")
+    # Actual MR-05 one-node future closure; no second observation solver.
+    g=compile_graph({"prepared":d},{"prepared":Or},
+                    {k:("prepared","prepared",a) for k,a in Ar.items()})
+    q=g["basis"]["prepared"]; minimum=len(q)
+    if retained_view is not None:
+        if type(retained_view) is not View or retained_view.source!=state:
+            raise ValueError("retained prepared view schema mismatch")
+        q=basis(_product(retained_view.matrix,E,d),d)
+    m=len(q)
+    bq=_product(q,Br,p)
+    try:
+        oq=decoder(q,Or,d)
+        aq={k:decoder(q,_product(q,a,d),d) for k,a in Ar.items()}
+    except ValueError as exc:
+        if retained_view is None:raise RuntimeError("minimum prepared closure failure") from exc
+        raise ValueError("retained prepared view is blind or not future-closed") from exc
+    if _product(oq,q,d)!=Or or any(_product(aq[k],q,d)!=_product(q,a,d) for k,a in Ar.items()):
+        raise RuntimeError("prepared future factorization")
+    return Prepared(preparation.source,observation.target,d,m,minimum,
+                    Kernel.compile(bq,p),Kernel.compile(oq,m),
+                    MappingProxyType({k:Kernel.compile(tuple(a+b for a,b in zip(aq[k],bq,strict=True)),m+p)
+                                      for k in aq}),
+                    tuple(h["prepared"] for h in g["history"]))
