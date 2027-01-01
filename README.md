@@ -85,6 +85,10 @@ Start with the portable application examples:
 python3.12 -IB global_applications.py
 ```
 
+### IoT edge instrument: public demonstrator
+
+[See the device reference design, firmware, wiring and runnable instrument panel](applications/iot_demonstrator/README.md). The offline synthetic test runs the existing Recognition Kernel on ADC-style frames; the optional ESP32 USB acquisition route is a reference design, not a completed or measured hardware prototype. No private IoT implementation or evidence is released.
+
 **Author's experimental work and invitation.** Monty reports having completed individual experimental and laboratory validation of selected aspects of the framework. The full private laboratory records and underlying experimental procedures are not disclosed in this repository. This is an author-reported validation statement, not independent replication or validation of the entire framework. The linked public hardware, real-data and computational evidence remains available with its specific scope and limitations.
 
 Researchers, laboratories, engineers and independent reviewers are invited to reproduce the public tests, design their own controlled experiments, compare against established methods, and report confirming or negative results through [Issues](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/issues) or pull requests. Independent experimental replication, transparent protocols and matched baselines are welcome.
