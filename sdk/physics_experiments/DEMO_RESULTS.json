@@ -1,0 +1,2930 @@
+{
+  "evidence_type": "synthetic_model_controls",
+  "python": "3.12.16",
+  "central_checkout_base": "2b09fb4cf5a0817c79df886dc9b92303f122d8f8",
+  "description": "Local focused controls, not independent external or experimental validation",
+  "protocol_count": 40,
+  "categories": {
+    "Electrical": 9,
+    "Thermodynamics": 4,
+    "Materials": 2,
+    "Mechanics": 7,
+    "Electromagnetism": 1,
+    "Waves and signals": 3,
+    "Optics": 1,
+    "Quantum": 2,
+    "Special relativity": 6,
+    "General relativity interface": 2,
+    "Fluid dynamics": 2,
+    "Atomic physics": 1
+  },
+  "kinds": {
+    "invariance": 11,
+    "covariance": 14,
+    "reciprocity": 9,
+    "balance-companion": 6
+  },
+  "normal_test_methods_passed": 10,
+  "optimized_test_methods_passed": 10,
+  "positive_pass": 40,
+  "negative_fail": 40,
+  "checks_per_fixture_set": 92,
+  "results": [
+    {
+      "experiment": "voltage-offset",
+      "category": "Electrical",
+      "kind": "invariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "voltage-offset",
+        "record_id": "voltage-offset-positive",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "f8cb21d9bc5e5e0ee3423f3ff092842070d518c99b4832ba64f6f1061ded1ad6",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "difference",
+            "unit": "V",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "voltage-offset",
+        "record_id": "voltage-offset-negative",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "f5d3450c7b07fe34bec56d9288e9980e21128246470261ac651858c269d31eee",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "difference",
+            "unit": "V",
+            "residue": "1",
+            "lower": "1",
+            "upper": "1",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "voltage-polarity",
+      "category": "Electrical",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "voltage-polarity",
+        "record_id": "voltage-polarity-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "ee3ccdc8a5ad2565c3e54978d7762d886419d7233838379c322b7c7a53d077f3",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "polarity",
+            "unit": "V",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "voltage-polarity",
+        "record_id": "voltage-polarity-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "d40af069b5a9471a580e07289db95b832a82edc0e928c77b3449da284080935c",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "polarity",
+            "unit": "V",
+            "residue": "1",
+            "lower": "1",
+            "upper": "1",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "current-reversal",
+      "category": "Electrical",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "current-reversal",
+        "record_id": "current-reversal-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "685e248f42fad5c22d948aa6a4f641f43177a3f04c92ee5db8dd8d808bd9afb0",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "voltage",
+            "unit": "V",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "current",
+            "unit": "A",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "cross_power",
+            "unit": "W",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "current-reversal",
+        "record_id": "current-reversal-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "7b3f0112a94f412074b81ef72789b9eefe5ed9c70a2b842b5523928d4ffd65a3",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "voltage",
+            "unit": "V",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "current",
+            "unit": "A",
+            "residue": "1/200",
+            "lower": "1/200",
+            "upper": "1/200",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "cross_power",
+            "unit": "W",
+            "residue": "1/100",
+            "lower": "1/100",
+            "upper": "1/100",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "power-reversal",
+      "category": "Electrical",
+      "kind": "invariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "power-reversal",
+        "record_id": "power-reversal-positive",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "a1acccf3d4a1ee301c8cc5debb47a6240d5efb81e90de7f7c0a066d955509466",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "voltage",
+            "unit": "V",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "current",
+            "unit": "A",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "power",
+            "unit": "W",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "power-reversal",
+        "record_id": "power-reversal-negative",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "f7eb70eb4d843613af1434e2e4c5c0405d60bbdf982c66626ef818387fe6a628",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "voltage",
+            "unit": "V",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "current",
+            "unit": "A",
+            "residue": "1/50",
+            "lower": "1/50",
+            "upper": "1/50",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "power",
+            "unit": "W",
+            "residue": "-3/50",
+            "lower": "-3/50",
+            "upper": "-3/50",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "circuit-reciprocity",
+      "category": "Electrical",
+      "kind": "reciprocity",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "circuit-reciprocity",
+        "record_id": "circuit-reciprocity-positive",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "f3a9097a1c473be9ac287ae2e3f0e8995e7fca522d0745caf7b177455f119dd0",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "reciprocity",
+            "unit": "ohm",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "circuit-reciprocity",
+        "record_id": "circuit-reciprocity-negative",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "3500d69e6c46807d537889485bf5567ea764c1e00d8b4f3c7b70ecad3c00f4c7",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "reciprocity",
+            "unit": "ohm",
+            "residue": "-15",
+            "lower": "-15",
+            "upper": "-15",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "current-balance",
+      "category": "Electrical",
+      "kind": "balance-companion",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "current-balance",
+        "record_id": "current-balance-positive",
+        "kind": "balance-companion",
+        "evidence_type": "synthetic",
+        "input_sha256": "9e10f2f6a24566082ea05d296115b1aef513b64fd4c02c2b4e34e32239890ded",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "balance",
+            "unit": "A",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "current-balance",
+        "record_id": "current-balance-negative",
+        "kind": "balance-companion",
+        "evidence_type": "synthetic",
+        "input_sha256": "937a485afa1ac7d632e9e585c2ce722bd28b7869d63e35f1615d1df7cf94d1ff",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "balance",
+            "unit": "A",
+            "residue": "1/200",
+            "lower": "1/200",
+            "upper": "1/200",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "charge-balance",
+      "category": "Electrical",
+      "kind": "balance-companion",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "charge-balance",
+        "record_id": "charge-balance-positive",
+        "kind": "balance-companion",
+        "evidence_type": "synthetic",
+        "input_sha256": "9a102d5868294855adc50aafeaefb3b68ff68121f7875cde5558c136f688f2a2",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "balance",
+            "unit": "C",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "charge-balance",
+        "record_id": "charge-balance-negative",
+        "kind": "balance-companion",
+        "evidence_type": "synthetic",
+        "input_sha256": "24a47527bd99c4cb00492f81e08cb82a7df9c1ca0e5ccecc9a53b928db9c088d",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "balance",
+            "unit": "C",
+            "residue": "1/10",
+            "lower": "1/10",
+            "upper": "1/10",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "lc-energy",
+      "category": "Electrical",
+      "kind": "balance-companion",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "lc-energy",
+        "record_id": "lc-energy-positive",
+        "kind": "balance-companion",
+        "evidence_type": "synthetic",
+        "input_sha256": "e5c8760a7e973ac4053998660e7f47e2f4e423968be7b0ba212866a06a6cb63f",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "energy",
+            "unit": "J",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "lc-energy",
+        "record_id": "lc-energy-negative",
+        "kind": "balance-companion",
+        "evidence_type": "synthetic",
+        "input_sha256": "609b3e5ff9dd9c85a16d74df52b197d1252a9b19cd8c1fe8040759ebd8972988",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "energy",
+            "unit": "J",
+            "residue": "3/2000000",
+            "lower": "3/2000000",
+            "upper": "3/2000000",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "thermal-reciprocity",
+      "category": "Thermodynamics",
+      "kind": "reciprocity",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "thermal-reciprocity",
+        "record_id": "thermal-reciprocity-positive",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "f80045690c33abe67c66422dfbff4fc71269ed80d75d6f61bec17f5c9a29b4ec",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "reciprocity",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "thermal-reciprocity",
+        "record_id": "thermal-reciprocity-negative",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "cec9c61e1058630b7b29a7f4659d557724d216bb1aacfca67914d71899010856",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "reciprocity",
+            "unit": "1",
+            "residue": "-1/12",
+            "lower": "-1/12",
+            "upper": "-1/12",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "thermal-cycle",
+      "category": "Thermodynamics",
+      "kind": "balance-companion",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "thermal-cycle",
+        "record_id": "thermal-cycle-positive",
+        "kind": "balance-companion",
+        "evidence_type": "synthetic",
+        "input_sha256": "0e221dd5979897fe0b1aa1ac40297bb1f019f0652c187a49e7a2cf16a8cda8ac",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "cycle_energy",
+            "unit": "J",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "thermal-cycle",
+        "record_id": "thermal-cycle-negative",
+        "kind": "balance-companion",
+        "evidence_type": "synthetic",
+        "input_sha256": "dd36b109cf40af3b23991b3763a493be8d5689f9e049524582b168e58db291b9",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "cycle_energy",
+            "unit": "J",
+            "residue": "1",
+            "lower": "1",
+            "upper": "1",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "elastic-reciprocity",
+      "category": "Materials",
+      "kind": "reciprocity",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "elastic-reciprocity",
+        "record_id": "elastic-reciprocity-positive",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "105fd9f766bcefc0ffaa16c380b3875758382b91847a28812123a246c3eef5ad",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "reciprocity",
+            "unit": "Pa",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "elastic-reciprocity",
+        "record_id": "elastic-reciprocity-negative",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "cafeb8ffa0f5162fabed11ec41c2960b27cb9f648823f2fbb1565b2ebd656b87",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "reciprocity",
+            "unit": "Pa",
+            "residue": "-10000",
+            "lower": "-10000",
+            "upper": "-10000",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "spatial-translation",
+      "category": "Mechanics",
+      "kind": "invariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "spatial-translation",
+        "record_id": "spatial-translation-positive",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "5b035b40788039b56ec952d5093e2b119acb8f75c347c02f108ba045e9fac220",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "separation",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "spatial-translation",
+        "record_id": "spatial-translation-negative",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "38fd406cd42c62efa14d490260aee273d5b07f31073247c37dd09600819b0c6b",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "separation",
+            "unit": "m",
+            "residue": "-1",
+            "lower": "-1",
+            "upper": "-1",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "planar-rotation",
+      "category": "Mechanics",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "planar-rotation",
+        "record_id": "planar-rotation-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "188275ee968c6c2be7e533a6dd87fa3bc220090ff95df6d4c4937580edbc9dff",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "rotation_setting",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "x",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "y",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "norm",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "planar-rotation",
+        "record_id": "planar-rotation-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "d3f1936971692c6a678d92bd73aba3c367ddfd26318c423ab4e80535627f7d18",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "rotation_setting",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "x",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "y",
+            "unit": "m",
+            "residue": "-8",
+            "lower": "-8",
+            "upper": "-8",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "norm",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "reflection",
+      "category": "Mechanics",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "reflection",
+        "record_id": "reflection-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "7a23b4b286d00784d2e702f88964c3263f51aa653cc7e1841f9dd8535b13d87b",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "x",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "y",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "norm",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "reflection",
+        "record_id": "reflection-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "ce1a0738c5ce5ddd612be7a7f55753a6c0a19114f602cb56c1763ba796861d6a",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "x",
+            "unit": "m",
+            "residue": "6",
+            "lower": "6",
+            "upper": "6",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "y",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "norm",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "momentum-balance",
+      "category": "Mechanics",
+      "kind": "balance-companion",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "momentum-balance",
+        "record_id": "momentum-balance-positive",
+        "kind": "balance-companion",
+        "evidence_type": "synthetic",
+        "input_sha256": "8375c9ee8d20bf143efed78d84442420abb90e01b7a9177aea4c99c1dc146cfd",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "momentum",
+            "unit": "kg*m/s",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "momentum-balance",
+        "record_id": "momentum-balance-negative",
+        "kind": "balance-companion",
+        "evidence_type": "synthetic",
+        "input_sha256": "5b44ac356e9a2f2651fd77dad4135ef1eeae4e04f608380662d180b16beb63e3",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "momentum",
+            "unit": "kg*m/s",
+            "residue": "-1",
+            "lower": "-1",
+            "upper": "-1",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "angular-momentum",
+      "category": "Mechanics",
+      "kind": "balance-companion",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "angular-momentum",
+        "record_id": "angular-momentum-positive",
+        "kind": "balance-companion",
+        "evidence_type": "synthetic",
+        "input_sha256": "edd8987b28ef7ebca34413d9c2396ffd3f228e32c729752e0181284e019dcdcf",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "balance",
+            "unit": "kg*m^2/s",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "angular-momentum",
+        "record_id": "angular-momentum-negative",
+        "kind": "balance-companion",
+        "evidence_type": "synthetic",
+        "input_sha256": "549dbb8c189b57efb89738176b2d2dcb26d17d15941b1032698c9264522535f0",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "balance",
+            "unit": "kg*m^2/s",
+            "residue": "1",
+            "lower": "1",
+            "upper": "1",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "em-duality",
+      "category": "Electromagnetism",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "em-duality",
+        "record_id": "em-duality-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "4eda84d032c067f2238f1883c6edabba3008fc54dc3271536eb7abfdba922a38",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "electric",
+            "unit": "V/m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "magnetic",
+            "unit": "V/m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "pair_norm",
+            "unit": "(V/m)^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "em-duality",
+        "record_id": "em-duality-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "b275e3c664fc6b23557163feb15d872998386d8bddd3c241f869dc35158c8c5b",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "electric",
+            "unit": "V/m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "magnetic",
+            "unit": "V/m",
+            "residue": "6",
+            "lower": "6",
+            "upper": "6",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "pair_norm",
+            "unit": "(V/m)^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "rf-reciprocity",
+      "category": "Waves and signals",
+      "kind": "reciprocity",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "rf-reciprocity",
+        "record_id": "rf-reciprocity-positive",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "ab23dc457ecbe096f09b1043b2e9455d150977fcb6b8c2f1ce35af4429c419c1",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "imag",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "rf-reciprocity",
+        "record_id": "rf-reciprocity-negative",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "8bbfa1f7d3649dbbd85d28264924e1bd5382c4face3510bf55842261d1d44501",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "imag",
+            "unit": "1",
+            "residue": "1/2",
+            "lower": "1/2",
+            "upper": "1/2",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "acoustic-reciprocity",
+      "category": "Waves and signals",
+      "kind": "reciprocity",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "acoustic-reciprocity",
+        "record_id": "acoustic-reciprocity-positive",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "b43a20af152b0255e20caac37530a34c724bee4e219b65a7b70d27fd873ae293",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "imag",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "acoustic-reciprocity",
+        "record_id": "acoustic-reciprocity-negative",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "f48c367a50526322ad0c2df91d659618ddeb76f4552ea42e17e356321223d214",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "imag",
+            "unit": "1",
+            "residue": "-1/2",
+            "lower": "-1/2",
+            "upper": "-1/2",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "optical-rotation",
+      "category": "Optics",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "optical-rotation",
+        "record_id": "optical-rotation-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "e3ea05ba0efea66ba54b18fe5237c3960ea528ea56bacc4c58590f3ab9bcc416",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "x",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "y",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "intensity",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "optical-rotation",
+        "record_id": "optical-rotation-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "167d29c791a48388c13bae0c47ef6dcf9cb821bae23473c14c74e9128c16b3be",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "x",
+            "unit": "1",
+            "residue": "8/5",
+            "lower": "8/5",
+            "upper": "8/5",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "y",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "intensity",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "quantum-phase-gate",
+      "category": "Quantum",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "quantum-phase-gate",
+        "record_id": "quantum-phase-gate-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "b65a812d853c3e1e46ce2dc7b774c5191fa3cf68d21cf54036945d8696d9ff39",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "initial_norm",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "final_norm",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "a_real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "a_imag",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "b_real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "b_imag",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "quantum-phase-gate",
+        "record_id": "quantum-phase-gate-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "60d5f9900092caceaf1409d1eb2e0563d0192fb49950cc5fd8e9426e21adbf90",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "initial_norm",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "final_norm",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "a_real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "a_imag",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "b_real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "b_imag",
+            "unit": "1",
+            "residue": "-8/5",
+            "lower": "-8/5",
+            "upper": "-8/5",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "quantum-global-phase",
+      "category": "Quantum",
+      "kind": "invariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "quantum-global-phase",
+        "record_id": "quantum-global-phase-positive",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "e0cbb6222d9d3d30d3d4736cafa7ff010b7bc6efecee70ab3da1d2b7a4c39e99",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "initial_norm",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "a_real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "a_imag",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "b_real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "b_imag",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "p_a",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "p_b",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "quantum-global-phase",
+        "record_id": "quantum-global-phase-negative",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "a7ec62fdd7b529c6aa4cf822232062d67a88e5fb469e25d3f93e937356baf5f8",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "initial_norm",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "a_real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "a_imag",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "b_real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "b_imag",
+            "unit": "1",
+            "residue": "-8/5",
+            "lower": "-8/5",
+            "upper": "-8/5",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "p_a",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "p_b",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "lorentz-boost",
+      "category": "Special relativity",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "lorentz-boost",
+        "record_id": "lorentz-boost-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "98f7b4e5091ff557595692af26950b84fda37eab74e50294af7a0d3a9b31b9da",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "lorentz_factor",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "ct_transform",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "x_transform",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "interval",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "lorentz-boost",
+        "record_id": "lorentz-boost-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "5e677d0861b767939fd65b7abfa3aa76330053ce45c48cafa45ff5cc2b389d2c",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "lorentz_factor",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "ct_transform",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "x_transform",
+            "unit": "m",
+            "residue": "15/2",
+            "lower": "15/2",
+            "upper": "15/2",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "interval",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "spacetime-translation",
+      "category": "Special relativity",
+      "kind": "invariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "spacetime-translation",
+        "record_id": "spacetime-translation-positive",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "000bca79d1e3145c9e3d31daebb884621f8de2b5f6bffadb4aaf93324975dbb9",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "ct_displacement",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "x_displacement",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "spacetime-translation",
+        "record_id": "spacetime-translation-negative",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "556491683a4e3aa7d555617f331903e36d0fceb1f403dd34543a46f8ebecac8a",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "ct_displacement",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "x_displacement",
+            "unit": "m",
+            "residue": "1",
+            "lower": "1",
+            "upper": "1",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "proper-time",
+      "category": "Special relativity",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "proper-time",
+        "record_id": "proper-time-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "280dcd24b5dcd5fb3847140feb2340d6f63631e4e746c390734cbba97a7a8516",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "lorentz_factor",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "dilation",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "worldline",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "proper_interval",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "proper-time",
+        "record_id": "proper-time-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "3a7e1906cd9fa7142b9e1307976f4e66afc8717c83b7f844110f71195db9be52",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "lorentz_factor",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "dilation",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "worldline",
+            "unit": "m",
+            "residue": "-6",
+            "lower": "-6",
+            "upper": "-6",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "proper_interval",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "relativistic-light-cone",
+      "category": "Special relativity",
+      "kind": "invariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "relativistic-light-cone",
+        "record_id": "relativistic-light-cone-positive",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "f95d2bc7278e365f8e9c6c9d6d27212de9da16206f8af16c00857f3f213c582c",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "lorentz_factor",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "ct_transform",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "x_transform",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "interval",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "null_before",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "null_after",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "relativistic-light-cone",
+        "record_id": "relativistic-light-cone-negative",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "64ff4bb8781dc27e8042b780cfba10a71deba9631de4acb8185292a9c71da350",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "lorentz_factor",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "ct_transform",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "x_transform",
+            "unit": "m",
+            "residue": "-4",
+            "lower": "-4",
+            "upper": "-4",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "interval",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "null_before",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "null_after",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "local-relativistic-frame",
+      "category": "General relativity interface",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "local-relativistic-frame",
+        "record_id": "local-relativistic-frame-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "f5d3fa3d7e00603d07583e1b2528378c6d493d9983fef5289c8b47a34d307acb",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "lorentz_factor",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "ct_transform",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "x_transform",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "interval",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "local-relativistic-frame",
+        "record_id": "local-relativistic-frame-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "3a207e7f0827f3edfa979bcb1896d6725c85bee6256f1f2b299a32abd8b85895",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "lorentz_factor",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "ct_transform",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "x_transform",
+            "unit": "m",
+            "residue": "15/2",
+            "lower": "15/2",
+            "upper": "15/2",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "interval",
+            "unit": "m^2",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "stationary-redshift",
+      "category": "General relativity interface",
+      "kind": "invariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "stationary-redshift",
+        "record_id": "stationary-redshift-positive",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "1ba7ec428a385ac73dc844ea5de19140be34ba69848d4653ee1344f0c9827959",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "killing_frequency",
+            "unit": "Hz",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "stationary-redshift",
+        "record_id": "stationary-redshift-negative",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "9f668ef6adc3de8a263385ca0090b7710345acea32ef625958b55b0d9ad8052d",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "killing_frequency",
+            "unit": "Hz",
+            "residue": "-50",
+            "lower": "-50",
+            "upper": "-50",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "tvsp-maxwell-reciprocity",
+      "category": "Thermodynamics",
+      "kind": "reciprocity",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "tvsp-maxwell-reciprocity",
+        "record_id": "tvsp-maxwell-reciprocity-positive",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "63a623efa01dd638857cb9fbd23d54e1cdfc57f9461d89cee14d6d1cd1cfeeaa",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "mixed_derivative",
+            "unit": "K/m^3",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "tvsp-maxwell-reciprocity",
+        "record_id": "tvsp-maxwell-reciprocity-negative",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "73cddc2a46a139812a7ea060cbf5eb018b41470fa24ae1e4efca918c6e20e86c",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "mixed_derivative",
+            "unit": "K/m^3",
+            "residue": "4",
+            "lower": "4",
+            "upper": "4",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "charge-flux-reciprocity",
+      "category": "Electrical",
+      "kind": "reciprocity",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "charge-flux-reciprocity",
+        "record_id": "charge-flux-reciprocity-positive",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "f4e2060aa268af7262f56fe9479874fef95e8cbf4cf70f8ccd94b0957bfb5095",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "mixed_derivative",
+            "unit": "1/s",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "charge-flux-reciprocity",
+        "record_id": "charge-flux-reciprocity-negative",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "a563ae5434012cc74344e4989ebd33456cafb37dcfcc50363778c1411af16773",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "mixed_derivative",
+            "unit": "1/s",
+            "residue": "-1/5",
+            "lower": "-1/5",
+            "upper": "-1/5",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "onsager-casimir",
+      "category": "Thermodynamics",
+      "kind": "reciprocity",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "onsager-casimir",
+        "record_id": "onsager-casimir-positive",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "203df6145376ae8832506671dd1611bb0d9c0623d07545875772ab1b31e0f3f2",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "bias",
+            "unit": "T",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "parity",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "cross_response",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "onsager-casimir",
+        "record_id": "onsager-casimir-negative",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "cc63dfdbd8c04b224a28535409d70bd034eaedc123830b00adaeb2942d42d318",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "bias",
+            "unit": "T",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "parity",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "cross_response",
+            "unit": "1",
+            "residue": "1/2",
+            "lower": "1/2",
+            "upper": "1/2",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "pressure-offset",
+      "category": "Fluid dynamics",
+      "kind": "invariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "pressure-offset",
+        "record_id": "pressure-offset-positive",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "f8e99bccc0f5902d42eb56f66936867f397139569cc75e66d1fb54b36e226704",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "pressure_difference",
+            "unit": "Pa",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "pressure-offset",
+        "record_id": "pressure-offset-negative",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "5430973a99bd2345fc2c44d4ebd9a3807c5acb6f1908170f975021b2c3c91080",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "pressure_difference",
+            "unit": "Pa",
+            "residue": "1000",
+            "lower": "1000",
+            "upper": "1000",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "stokes-reciprocity",
+      "category": "Fluid dynamics",
+      "kind": "reciprocity",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "stokes-reciprocity",
+        "record_id": "stokes-reciprocity-positive",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "99033a3f74201bfd10a6b00a2e5fa507b102f70d9db81e58ad3c05e9cc217f12",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "reciprocity",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "stokes-reciprocity",
+        "record_id": "stokes-reciprocity-negative",
+        "kind": "reciprocity",
+        "evidence_type": "synthetic",
+        "input_sha256": "cd06d675403c6ea4abb2fbd792ab5cf362f430ae94940f64521102724599b744",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "reciprocity",
+            "unit": "1",
+            "residue": "-1/20",
+            "lower": "-1/20",
+            "upper": "-1/20",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "galilean-boost",
+      "category": "Mechanics",
+      "kind": "invariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "galilean-boost",
+        "record_id": "galilean-boost-positive",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "fdbc04d625769c3fd6dfd2a7905940d3a422b20d55a3f8e9b80632e1f2144a39",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "a_transform",
+            "unit": "m/s",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "b_transform",
+            "unit": "m/s",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "relative_velocity",
+            "unit": "m/s",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "galilean-boost",
+        "record_id": "galilean-boost-negative",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "2f74c52eae56a2332f948fe99918dedbb52ffa217c02d8618f8a3ec3d3744c46",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "a_transform",
+            "unit": "m/s",
+            "residue": "1",
+            "lower": "1",
+            "upper": "1",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "b_transform",
+            "unit": "m/s",
+            "residue": "1",
+            "lower": "1",
+            "upper": "1",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "relative_velocity",
+            "unit": "m/s",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "mechanical-time-reversal",
+      "category": "Mechanics",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "mechanical-time-reversal",
+        "record_id": "mechanical-time-reversal-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "2385c59530a661259a6fdc3e18957713902ebdfcc0fd805ae83703d579d1c94b",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "position",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "momentum",
+            "unit": "kg*m/s",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "mechanical-time-reversal",
+        "record_id": "mechanical-time-reversal-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "6fa6fddab16c180b0e04dbec4284831af6970a7db757578e9de06841b277be7d",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "position",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "momentum",
+            "unit": "kg*m/s",
+            "residue": "6",
+            "lower": "6",
+            "upper": "6",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "fourier-time-shift",
+      "category": "Waves and signals",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "fourier-time-shift",
+        "record_id": "fourier-time-shift-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "1d100f6df832c5211b1c8ebc11b2382f739f85496e0ed2ff04c02305d89c6b12",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "phase_setting",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "imag",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "magnitude",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "fourier-time-shift",
+        "record_id": "fourier-time-shift-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "dcc4b4e00182ec6685bbd1ca7bc4104136729aed038e0feb920c71f6bbd93880",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "phase_setting",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "real",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "imag",
+            "unit": "1",
+            "residue": "14/25",
+            "lower": "14/25",
+            "upper": "14/25",
+            "tolerance": "0",
+            "status": "FAIL"
+          },
+          {
+            "check": "magnitude",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "cubic-material-axis",
+      "category": "Materials",
+      "kind": "invariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "cubic-material-axis",
+        "record_id": "cubic-material-axis-positive",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "e4daa6771257c27cdbce10f8b027afb3199792fa78ecf679bdc639a868d3a153",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "xy",
+            "unit": "Pa",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "xz",
+            "unit": "Pa",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "cubic-material-axis",
+        "record_id": "cubic-material-axis-negative",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "e3cf09cf027e4a2d5f653a26129ca87ea6ec09a4cf83fd5fd8c0206895b252dd",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "xy",
+            "unit": "Pa",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "xz",
+            "unit": "Pa",
+            "residue": "10000",
+            "lower": "10000",
+            "upper": "10000",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "atomic-rotational-degeneracy",
+      "category": "Atomic physics",
+      "kind": "invariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "atomic-rotational-degeneracy",
+        "record_id": "atomic-rotational-degeneracy-positive",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "244fc77c5af83dd6d1f9d6867380394f5bb3c866adf18a904b3debeb9a2b972e",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "degeneracy",
+            "unit": "Hz",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "atomic-rotational-degeneracy",
+        "record_id": "atomic-rotational-degeneracy-negative",
+        "kind": "invariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "9ce1baabc9dec4bb0fecaeccacbab844e6cadd517b0c3025400e278d3e332ff8",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "degeneracy",
+            "unit": "Hz",
+            "residue": "-1000000",
+            "lower": "-1000000",
+            "upper": "-1000000",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "length-contraction",
+      "category": "Special relativity",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "length-contraction",
+        "record_id": "length-contraction-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "8c36bedecb3b282bad316f41951d6d985acfd0d6073f0b61f4ddc44d39fa9720",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "lorentz_factor",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "contraction",
+            "unit": "m",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "length-contraction",
+        "record_id": "length-contraction-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "84d9c84b403e0cc16519d05edabc3c55a076a32071b248c856a4afab4b1d40bd",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "lorentz_factor",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "contraction",
+            "unit": "m",
+            "residue": "-5/4",
+            "lower": "-5/4",
+            "upper": "-5/4",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    },
+    {
+      "experiment": "relativistic-doppler",
+      "category": "Special relativity",
+      "kind": "covariance",
+      "positive": {
+        "schema_version": 1,
+        "experiment": "relativistic-doppler",
+        "record_id": "relativistic-doppler-positive",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "78687f08ba1c1d77a3898682455eea1a50a9be35b5c46417829181fa3c848c8f",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "PASS",
+        "checks": [
+          {
+            "check": "lorentz_factor",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "doppler",
+            "unit": "Hz",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      },
+      "negative": {
+        "schema_version": 1,
+        "experiment": "relativistic-doppler",
+        "record_id": "relativistic-doppler-negative",
+        "kind": "covariance",
+        "evidence_type": "synthetic",
+        "input_sha256": "0842a7fd1c6b91fb97b09885162140c35bf85441b2cb6b9a6268ee06b2a1b34f",
+        "sdk_baseline": "cf0b368ff476c187e0c45db598b3f78c9ce4ad05",
+        "verdict": "FAIL",
+        "checks": [
+          {
+            "check": "lorentz_factor",
+            "unit": "1",
+            "residue": "0",
+            "lower": "0",
+            "upper": "0",
+            "tolerance": "0",
+            "status": "PASS"
+          },
+          {
+            "check": "doppler",
+            "unit": "Hz",
+            "residue": "1500",
+            "lower": "1500",
+            "upper": "1500",
+            "tolerance": "0",
+            "status": "FAIL"
+          }
+        ],
+        "claim_boundary": "Declared comparison only; input provenance/physical domain not independently verified."
+      }
+    }
+  ]
+}
