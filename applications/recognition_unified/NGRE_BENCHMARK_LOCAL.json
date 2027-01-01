@@ -1,0 +1,238 @@
+{
+  "fixture": "synthetic rank-two RC-1 + IDS with full exact final read",
+  "limitations": "No general graph, SAT, language or real-data comparison; peak traced Python allocations, not RSS or joules; strong conventional powering computes the same algebra.",
+  "matched_full_residue": [
+    {
+      "denominator_bits": 5,
+      "n": 1,
+      "timings": {
+        "conventional_integer_steps": {
+          "median_ms": 0.002678,
+          "min_ms": 0.002312,
+          "peak_python_bytes": 208
+        },
+        "ngre_jump": {
+          "median_ms": 0.007064,
+          "min_ms": 0.006467,
+          "peak_python_bytes": 472
+        },
+        "optimized_conventional_power": {
+          "median_ms": 0.002732,
+          "min_ms": 0.002549,
+          "peak_python_bytes": 368
+        },
+        "ure_v1_1": {
+          "median_ms": 0.016213,
+          "min_ms": 0.014787,
+          "peak_python_bytes": 1792
+        }
+      }
+    },
+    {
+      "denominator_bits": 149,
+      "n": 32,
+      "timings": {
+        "conventional_integer_steps": {
+          "median_ms": 0.008622,
+          "min_ms": 0.007608,
+          "peak_python_bytes": 544
+        },
+        "ngre_jump": {
+          "median_ms": 0.009663,
+          "min_ms": 0.009024,
+          "peak_python_bytes": 848
+        },
+        "optimized_conventional_power": {
+          "median_ms": 0.005779,
+          "min_ms": 0.00529,
+          "peak_python_bytes": 860
+        },
+        "ure_v1_1": {
+          "median_ms": 0.108669,
+          "min_ms": 0.101079,
+          "peak_python_bytes": 5544
+        }
+      }
+    },
+    {
+      "denominator_bits": 1189,
+      "n": 256,
+      "timings": {
+        "conventional_integer_steps": {
+          "median_ms": 0.072301,
+          "min_ms": 0.055838,
+          "peak_python_bytes": 1468
+        },
+        "ngre_jump": {
+          "median_ms": 0.023055,
+          "min_ms": 0.021725,
+          "peak_python_bytes": 1712
+        },
+        "optimized_conventional_power": {
+          "median_ms": 0.017927,
+          "min_ms": 0.017433,
+          "peak_python_bytes": 2048
+        },
+        "ure_v1_1": {
+          "median_ms": 2.029254,
+          "min_ms": 1.768804,
+          "peak_python_bytes": 2872
+        }
+      }
+    },
+    {
+      "denominator_bits": 4756,
+      "n": 1024,
+      "timings": {
+        "conventional_integer_steps": {
+          "median_ms": 0.589415,
+          "min_ms": 0.478507,
+          "peak_python_bytes": 4696
+        },
+        "ngre_jump": {
+          "median_ms": 0.104735,
+          "min_ms": 0.102832,
+          "peak_python_bytes": 5104
+        },
+        "optimized_conventional_power": {
+          "median_ms": 0.096123,
+          "min_ms": 0.094718,
+          "peak_python_bytes": 6200
+        },
+        "ure_v1_1": {
+          "median_ms": 27.299204,
+          "min_ms": 25.309177,
+          "peak_python_bytes": 7684
+        }
+      }
+    },
+    {
+      "denominator_bits": 19022,
+      "n": 4096,
+      "timings": {
+        "conventional_integer_steps": {
+          "median_ms": 6.550195,
+          "min_ms": 5.87111,
+          "peak_python_bytes": 21708
+        },
+        "ngre_jump": {
+          "median_ms": 1.125636,
+          "min_ms": 1.053047,
+          "peak_python_bytes": 23064
+        },
+        "optimized_conventional_power": {
+          "median_ms": 1.068792,
+          "min_ms": 0.997821,
+          "peak_python_bytes": 27020
+        },
+        "ure_v1_1": {
+          "median_ms": 787.480579,
+          "min_ms": 764.745177,
+          "peak_python_bytes": 24640
+        }
+      }
+    }
+  ],
+  "matched_gate_service": {
+    "conventional_sequential": {
+      "median_ms": 362.329216,
+      "min_ms": 353.670097,
+      "peak_python_bytes": 54157
+    },
+    "native": {
+      "median_ms": 2.906368,
+      "min_ms": 2.433059,
+      "peak_python_bytes": 44029
+    },
+    "optimized_conventional": {
+      "median_ms": 2.898402,
+      "min_ms": 2.576468,
+      "peak_python_bytes": 38765
+    },
+    "steps": 955
+  },
+  "matched_ugd_mark": [
+    {
+      "conventional_closed_count": {
+        "median_ms": 0.000338,
+        "min_ms": 0.000253,
+        "peak_python_bytes": 48
+      },
+      "n": 32,
+      "ngre_strict_mark": {
+        "median_ms": 0.000842,
+        "min_ms": 0.000657,
+        "peak_python_bytes": 512
+      },
+      "strict_replay": {
+        "median_ms": 0.027967,
+        "min_ms": 0.027693,
+        "peak_python_bytes": 1312
+      }
+    },
+    {
+      "conventional_closed_count": {
+        "median_ms": 0.000283,
+        "min_ms": 0.000242,
+        "peak_python_bytes": 80
+      },
+      "n": 1024,
+      "ngre_strict_mark": {
+        "median_ms": 0.000721,
+        "min_ms": 0.000636,
+        "peak_python_bytes": 544
+      },
+      "strict_replay": {
+        "median_ms": 0.965391,
+        "min_ms": 0.909555,
+        "peak_python_bytes": 1408
+      }
+    },
+    {
+      "conventional_closed_count": {
+        "median_ms": 0.00028,
+        "min_ms": 0.000242,
+        "peak_python_bytes": 80
+      },
+      "n": 4096,
+      "ngre_strict_mark": {
+        "median_ms": 0.000863,
+        "min_ms": 0.000668,
+        "peak_python_bytes": 544
+      },
+      "strict_replay": {
+        "median_ms": 4.080385,
+        "min_ms": 3.8821,
+        "peak_python_bytes": 1408
+      }
+    }
+  ],
+  "ngre_compile": {
+    "median_ms": 0.001527,
+    "min_ms": 0.001236,
+    "peak_python_bytes": 384
+  },
+  "python": "3.12.16",
+  "repeats": 7,
+  "timing": "local sequential medians; no CI threshold",
+  "tvsp_source_fixture": {
+    "n": 256,
+    "ngre_jump": {
+      "median_ms": 0.074827,
+      "min_ms": 0.07262,
+      "peak_python_bytes": 3996
+    },
+    "optimized_conventional": {
+      "median_ms": 0.068995,
+      "min_ms": 0.06643,
+      "peak_python_bytes": 4828
+    },
+    "ratio_squared": "11664/11689",
+    "slope": "-5/108"
+  },
+  "ure_compile": {
+    "median_ms": 0.552288,
+    "min_ms": 0.480646,
+    "peak_python_bytes": 9632
+  }
+}

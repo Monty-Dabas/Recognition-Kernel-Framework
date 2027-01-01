@@ -1,0 +1,28 @@
+name: Native geometric restoration (experimental)
+on:
+  push:
+    branches:
+      - 'research/ngre-curvature-restoration-2027-01-01'
+    paths:
+      - 'applications/recognition_unified/ngre*'
+      - 'applications/recognition_unified/ngre_sources/**'
+      - 'applications/recognition_unified/NGRE*'
+      - '.github/workflows/native-geometric-restoration.yml'
+  pull_request:
+    paths:
+      - 'applications/recognition_unified/ngre*'
+      - 'applications/recognition_unified/ngre_sources/**'
+      - 'applications/recognition_unified/NGRE*'
+      - '.github/workflows/native-geometric-restoration.yml'
+permissions:
+  contents: read
+jobs:
+  exact:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B -m applications.recognition_unified.ngre_replay --check
+      - run: python -OB -m applications.recognition_unified.ngre_replay --check

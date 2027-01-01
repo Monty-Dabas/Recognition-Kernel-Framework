@@ -1,0 +1,18 @@
+{
+  "checks": 20204,
+  "claim_boundary": "declared rational rank-two pooled return; not physical decay or universal speed",
+  "counts": {
+    "controls": 18,
+    "earliest": 448,
+    "gate": 192,
+    "geometry": 165,
+    "norm": 5795,
+    "sequential": 5775,
+    "source_pins": 2,
+    "ugd": 2002,
+    "ure": 5807
+  },
+  "source": "RC-1 + IDS-1 + EG-v5 + UGD-A0",
+  "status": "PASS_SCOPED",
+  "version": "NGRE-v0.1"
+}
