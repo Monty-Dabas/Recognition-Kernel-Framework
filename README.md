@@ -14,6 +14,16 @@ Our research perspective is that even the reality we observe is encountered thro
 
 **Archive and citation:** [1 January 2027 version DOI](https://doi.org/10.5281/zenodo.25860763) · [all archived versions (concept DOI)](https://doi.org/10.5281/zenodo.21760118) · [exact source and provenance](RESEARCH_PROVENANCE.md) · [citation metadata](CITATION.cff). The DOI identifies main commit `57bed2e7fdeded885a25fb003c061d949593c1f2` and separately archived exact changed files from draft PRs #54 and #61, not a merged release of those branches or later work. The [mathematical research collection](https://doi.org/10.5281/zenodo.25860692) is separately versioned. The previous [30 December archive](https://doi.org/10.5281/zenodo.25800773) remains independently citable.
 
+## Public assurance — continuity of ownership and cryptography
+
+**A new mathematical reference is not a reset of the existing world.** The Recognition Kernel Framework proposes a common foundational perspective, not a replacement of existing economic rights, currencies or security protocols. If the ground/reference changes uniformly for everyone, every pairwise height difference and relative ordering remain the same. A larger company remains larger and a smaller company remains smaller in that shared-reference model; no actual balance or asset ownership is altered.
+
+Publishing this research does not move funds, invalidate cryptocurrency, disclose keys, execute transactions, or modify blockchain consensus. No emergency migration or asset transfer is proposed. A purely descriptive reference change leaves a cryptographic security experiment unchanged when the implementation, encoded inputs, keys, randomness, adversary capabilities and rules are unchanged. This is conditional non-interference, not an unconditional security guarantee or a proof that new implementations cannot introduce vulnerabilities.
+
+Read the [exact common-reference identity, conditional cryptographic non-interference argument and scope of the continuity commitment](https://github.com/Monty-Dabas/Publications/blob/main/README.md#public-assurance--a-shared-foundation-not-a-disruption) in Publications. New operational integrations require separate security evaluation and authorization.
+
+**The reference may change; the relations, ownership and security obligations must be preserved.**
+
 ## Download, run and independently verify
 
 **[Download pinned public source (ZIP)](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/archive/dfcad07a65ca6045b7a597bc0ed83cd7b76f12c7.zip)** · [Browse the exact SDK release-candidate revision](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/dfcad07a65ca6045b7a597bc0ed83cd7b76f12c7) · [Fresh-clone reproduction: commands, tested commits and results](sdk/README.md#fresh-clone-reproduction--1-january-2027).
