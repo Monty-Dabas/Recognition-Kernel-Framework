@@ -1,0 +1,2 @@
+-r learning_requirements.txt
+sympy==1.14.0

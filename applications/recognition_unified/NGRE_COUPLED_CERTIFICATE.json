@@ -1,0 +1,14 @@
+{
+  "checks": 54720,
+  "counts": {
+    "controls": 42,
+    "moments": 3080,
+    "pool": 243,
+    "primal": 21870,
+    "rate": 10935,
+    "target": 7615,
+    "ure": 10935
+  },
+  "schema": "NGRE-0.2",
+  "status": "PASS_SCOPED"
+}

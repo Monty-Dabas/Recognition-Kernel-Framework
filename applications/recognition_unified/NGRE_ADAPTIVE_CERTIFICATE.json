@@ -1,0 +1,17 @@
+{
+  "counts": {
+    "candidate_witnesses": 3931,
+    "cases": 186,
+    "chosen": 610,
+    "column_witnesses": 33133,
+    "dense_path": 186,
+    "merge": 186,
+    "moments": 186,
+    "normal_solution": 610
+  },
+  "invalid_input_controls": 5,
+  "schema": "NGRE-0.3-EXACT",
+  "snapshot_control": true,
+  "trace_sha256": "e893ebde15c90173480af1ad9bc87b435858621f9433fafb9369b29c1ed36a75",
+  "xor_control": true
+}

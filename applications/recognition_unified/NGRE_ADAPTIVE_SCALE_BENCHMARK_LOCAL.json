@@ -1,0 +1,22 @@
+{
+  "notes": "same exact path, cached input ledger; median three; bit complexity not unit cost",
+  "python": "3.12.16",
+  "timings_ms": {
+    "12": {
+      "dense_ms": 20.911341,
+      "lazy_ms": 6.454606
+    },
+    "16": {
+      "dense_ms": 71.013711,
+      "lazy_ms": 13.577356
+    },
+    "24": {
+      "dense_ms": 381.751915,
+      "lazy_ms": 32.843562
+    },
+    "8": {
+      "dense_ms": 4.287321,
+      "lazy_ms": 2.981306
+    }
+  }
+}

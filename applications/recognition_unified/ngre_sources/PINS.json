@@ -1,0 +1,14 @@
+{
+  "entropy_gates_v5.py": {
+    "repo": "Monty-Dabas/Publications",
+    "ref": "1aacf3c4ad54dba79ca6676dc6df02095e906ad7",
+    "path": "papers/entropy-gates/entropy_gates.py",
+    "git_blob": "7050daf675c00e7bc10b9e28c36db4f861b41297"
+  },
+  "ugd1_numerals.py": {
+    "repo": "Monty-Dabas/Publications",
+    "ref": "1aacf3c4ad54dba79ca6676dc6df02095e906ad7",
+    "path": "papers/emk-ugd-algebra/certificates/ugd1_numerals.py",
+    "git_blob": "c833e6d1f85772dea171906ac11135976ac06b09"
+  }
+}
