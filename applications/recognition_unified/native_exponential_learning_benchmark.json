@@ -1,0 +1,39 @@
+{
+  "datasets": {
+    "breast_cancer": {
+      "block_ns": 14006756,
+      "exact_gradient_ns": 33394285,
+      "float_gradient_ns": 2885485,
+      "forward_integer_ns": 7410037,
+      "max_float_difference": 1.1102230246251565e-16,
+      "repeats": 3
+    },
+    "digits": {
+      "block_ns": 170147907,
+      "exact_gradient_ns": 397631264,
+      "float_gradient_ns": 28733424,
+      "forward_integer_ns": 378847286,
+      "max_float_difference": 1.1102230246251565e-16,
+      "repeats": 3
+    },
+    "iris": {
+      "block_ns": 7173772,
+      "exact_gradient_ns": 8787171,
+      "float_gradient_ns": 581400,
+      "forward_integer_ns": 2472474,
+      "max_float_difference": 1.1102230246251565e-16,
+      "repeats": 3
+    },
+    "wine": {
+      "block_ns": 8561050,
+      "exact_gradient_ns": 15139206,
+      "float_gradient_ns": 1815982,
+      "forward_integer_ns": 6009337,
+      "max_float_difference": 1.1102230246251565e-16,
+      "repeats": 3
+    }
+  },
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "scope": "update only, includes grouping, same frozen routes, medians of 3; no timing gate"
+}
