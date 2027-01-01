@@ -1,0 +1,401 @@
+{
+  "algebra_checks": 5650,
+  "datasets": {
+    "climate": {
+      "cadence": "month",
+      "cross_view_roundtrips": 533,
+      "domain": {
+        "matches": 529,
+        "output_sha256": "320ba00b9b006a7af5b8dd64a9fe04cb551fb924e38e36af9eef99ef68ca7fb7",
+        "task": "12-month mean of monthly anomalies (equal-month weights)"
+      },
+      "first": "1980-01-01 00:00:00",
+      "forecast": {
+        "development": 372,
+        "exact_prediction_matches": 160,
+        "first_holdout": "2011-09-01 00:00:00",
+        "holdout": 160,
+        "last_holdout": "2024-12-01 00:00:00",
+        "mae": {
+          "linear_drift": "1437/14000",
+          "persistence": "757/8000",
+          "ridge_direct": "25679977421343657841460640664689035986243891670131560568616035614881976460892690927/266433739126469760745237344567862630320985586659285508801342174485704508655210461600",
+          "ridge_spectral": "25679977421343657841460640664689035986243891670131560568616035614881976460892690927/266433739126469760745237344567862630320985586659285508801342174485704508655210461600",
+          "rolling_mean8": "13559/128000"
+        },
+        "prediction_sha256": "d96da8b2b1f900fc5604b033ff1c87f87aa53389754e3390fd7ade8456c415a0",
+        "ridge_coefficients_sha256": "458fc4b543739a2ce5dc6eec842506ed35ad02a905fa08bb2de195ae7036700e",
+        "status": "retrospective chronological one-observation-ahead; past holdout observations available for subsequent forecasts"
+      },
+      "last": "2024-12-01 00:00:00",
+      "readout_sha256": "9294c3b522a08424f9578bf132be66fb4e0672e36587cc5896bb56fa02735350",
+      "representations": {
+        "geometric": {
+          "coordinates": 8,
+          "decoder_sha256": "38ce747c7d896f608297985c52d69d59ac562bf40413d0820098fee83180996a",
+          "exact_matches": 533,
+          "rank": 8
+        },
+        "network": {
+          "coordinates": 9,
+          "decoder_sha256": "466ac6a5799dc5771e6011d0adb3751212978fdb9a22c40e84992ef1538afd1a",
+          "exact_matches": 533,
+          "rank": 8
+        },
+        "relational": {
+          "coordinates": 8,
+          "decoder_sha256": "c63eada5eed0fd792c3c4df19ba2b998ca37ad2180869b4935bffb39fef21dd6",
+          "exact_matches": 533,
+          "rank": 8
+        },
+        "spectral": {
+          "coordinates": 8,
+          "decoder_sha256": "db4a1368067d0d41dfe3d12b5c67caf79022c7f0505fe73b1ce09b28153f3008",
+          "exact_matches": 533,
+          "rank": 8
+        },
+        "task_minimal": {
+          "coordinates": 4,
+          "decoder_sha256": "a6ecb533b000c227b0ab4876d21b0b98c9a3fdf033bb7c8e45b158b54edaead6",
+          "exact_matches": 533,
+          "rank": 4
+        },
+        "temporal": {
+          "coordinates": 8,
+          "decoder_sha256": "cfe49162ad1b867d1dc957d0003686d9db286e63c5e883462e153705203a4f5d",
+          "exact_matches": 533,
+          "rank": 8
+        }
+      },
+      "source_csv_rows": 3885,
+      "source_rows_used": 540,
+      "task_rank": 4,
+      "uncertainty": {
+        "extrema_sha256": "cf5ce1d041088e995d987ce998c076a5b0438fb26499e2b1885339a6f8fac33f",
+        "gates": {
+          "FAIL": 63,
+          "HOLD": 381,
+          "PASS": 89
+        },
+        "radius_each_endpoint": "1/10"
+      },
+      "unit": "degC anomaly",
+      "windows": 533
+    },
+    "energy": {
+      "cadence": "1 day, 0:00:00",
+      "cross_view_roundtrips": 1090,
+      "domain": {
+        "matches": 1097,
+        "output_sha256": "a839e8a9be25db63e331d7a7717772f7a672b5db5348ccdf8d68487048d483a0",
+        "task": "reported consumption minus reported wind and solar; not physical energy balance"
+      },
+      "first": "2014-12-31 00:00:00",
+      "forecast": {
+        "development": 762,
+        "exact_prediction_matches": 327,
+        "first_holdout": "2017-02-08 00:00:00",
+        "holdout": 327,
+        "last_holdout": "2017-12-31 00:00:00",
+        "mae": {
+          "linear_drift": "2384520962400000013/22890000000000000",
+          "persistence": "111125890066666673/1090000000000000",
+          "ridge_direct": "11707863174638406101681939710278358630652025957032865969235445608529074534834607586079977033094072909919384726183101130888068408224268406987812224427554284341913453296232588497084916677891988169656882639368926184242044958257150876515048263446690812823290148674858458134498918795086840927416345919728421762103946510889501/278401016831724956791234471846451432153550950564578825824767338119777427689870907077907887402317286936131701447568019055113061759084165844495671744286033201001406232953836742762481675551587626003629757249190770981207495120643010203033138583609932212764742726461366473995969736853142984964538645203334913733750000000000",
+          "ridge_spectral": "11707863174638406101681939710278358630652025957032865969235445608529074534834607586079977033094072909919384726183101130888068408224268406987812224427554284341913453296232588497084916677891988169656882639368926184242044958257150876515048263446690812823290148674858458134498918795086840927416345919728421762103946510889501/278401016831724956791234471846451432153550950564578825824767338119777427689870907077907887402317286936131701447568019055113061759084165844495671744286033201001406232953836742762481675551587626003629757249190770981207495120643010203033138583609932212764742726461366473995969736853142984964538645203334913733750000000000",
+          "rolling_mean8": "386678338474999999/3270000000000000"
+        },
+        "prediction_sha256": "74a77dedd7c7a9498a14a19e51900118d964557dadb82cd76bdedcd91bb0f34f",
+        "ridge_coefficients_sha256": "b8ca28c1b06d22f4cc954d9447fc4f184f78e944c74d0f5a735f572647b5aa34",
+        "status": "retrospective chronological one-observation-ahead; past holdout observations available for subsequent forecasts"
+      },
+      "last": "2017-12-31 00:00:00",
+      "readout_sha256": "5c87635c9b667774bf002c7dba6f70356bfac7b16293464a5ce67c2463477f67",
+      "representations": {
+        "geometric": {
+          "coordinates": 8,
+          "decoder_sha256": "38ce747c7d896f608297985c52d69d59ac562bf40413d0820098fee83180996a",
+          "exact_matches": 1090,
+          "rank": 8
+        },
+        "network": {
+          "coordinates": 9,
+          "decoder_sha256": "466ac6a5799dc5771e6011d0adb3751212978fdb9a22c40e84992ef1538afd1a",
+          "exact_matches": 1090,
+          "rank": 8
+        },
+        "relational": {
+          "coordinates": 8,
+          "decoder_sha256": "c63eada5eed0fd792c3c4df19ba2b998ca37ad2180869b4935bffb39fef21dd6",
+          "exact_matches": 1090,
+          "rank": 8
+        },
+        "spectral": {
+          "coordinates": 8,
+          "decoder_sha256": "db4a1368067d0d41dfe3d12b5c67caf79022c7f0505fe73b1ce09b28153f3008",
+          "exact_matches": 1090,
+          "rank": 8
+        },
+        "task_minimal": {
+          "coordinates": 4,
+          "decoder_sha256": "a6ecb533b000c227b0ab4876d21b0b98c9a3fdf033bb7c8e45b158b54edaead6",
+          "exact_matches": 1090,
+          "rank": 4
+        },
+        "temporal": {
+          "coordinates": 8,
+          "decoder_sha256": "cfe49162ad1b867d1dc957d0003686d9db286e63c5e883462e153705203a4f5d",
+          "exact_matches": 1090,
+          "rank": 8
+        }
+      },
+      "source_csv_rows": 1097,
+      "source_rows_used": 1097,
+      "task_rank": 4,
+      "uncertainty": {
+        "extrema_sha256": "7757118884771ec7ae3cbcd1ac0b9b62478069dc3b50f606102d975bbce54c91",
+        "gates": {
+          "FAIL": 531,
+          "HOLD": 67,
+          "PASS": 492
+        },
+        "radius_each_endpoint": "1"
+      },
+      "unit": "GWh/day",
+      "windows": 1090
+    },
+    "environment": {
+      "cadence": "1:00:00",
+      "cross_view_roundtrips": 1917,
+      "domain": {
+        "matches": 1801,
+        "output_sha256": "8193a99c138b3bff1bca0b2c0edd75a5f4818c533e1c163da53ca587a023cf1c",
+        "task": "24-hour observed sample mean"
+      },
+      "first": "2013-12-29 06:00:00",
+      "forecast": {
+        "development": 1336,
+        "exact_prediction_matches": 573,
+        "first_holdout": "2014-02-26 09:00:00",
+        "holdout": 573,
+        "last_holdout": "2014-03-22 14:00:00",
+        "mae": {
+          "linear_drift": "17310/1337",
+          "persistence": "6526/573",
+          "ridge_direct": "4676523819780720800458260077694969679972544532011545286869388992133821617063281/394855928745053091304596320463613290846981907269958988458251331051230516560748",
+          "ridge_spectral": "4676523819780720800458260077694969679972544532011545286869388992133821617063281/394855928745053091304596320463613290846981907269958988458251331051230516560748",
+          "rolling_mean8": "33109/1146"
+        },
+        "prediction_sha256": "be83fa3ece8f5004b872f9cbc4e21879d79a2ef38d5dc70a30b59d98bfa99f61",
+        "ridge_coefficients_sha256": "2062a659d81a5038c19ddcce5746912f1c59d3892583e55e41cf202d493c4c93",
+        "status": "retrospective chronological one-observation-ahead; past holdout observations available for subsequent forecasts"
+      },
+      "last": "2014-03-22 14:00:00",
+      "readout_sha256": "0260054c7188409404ce7407c9c16b660c5f5a605dc04a39cc74e89382d8d602",
+      "representations": {
+        "geometric": {
+          "coordinates": 8,
+          "decoder_sha256": "38ce747c7d896f608297985c52d69d59ac562bf40413d0820098fee83180996a",
+          "exact_matches": 1917,
+          "rank": 8
+        },
+        "network": {
+          "coordinates": 9,
+          "decoder_sha256": "466ac6a5799dc5771e6011d0adb3751212978fdb9a22c40e84992ef1538afd1a",
+          "exact_matches": 1917,
+          "rank": 8
+        },
+        "relational": {
+          "coordinates": 8,
+          "decoder_sha256": "c63eada5eed0fd792c3c4df19ba2b998ca37ad2180869b4935bffb39fef21dd6",
+          "exact_matches": 1917,
+          "rank": 8
+        },
+        "spectral": {
+          "coordinates": 8,
+          "decoder_sha256": "db4a1368067d0d41dfe3d12b5c67caf79022c7f0505fe73b1ce09b28153f3008",
+          "exact_matches": 1917,
+          "rank": 8
+        },
+        "task_minimal": {
+          "coordinates": 4,
+          "decoder_sha256": "a6ecb533b000c227b0ab4876d21b0b98c9a3fdf033bb7c8e45b158b54edaead6",
+          "exact_matches": 1917,
+          "rank": 4
+        },
+        "temporal": {
+          "coordinates": 8,
+          "decoder_sha256": "cfe49162ad1b867d1dc957d0003686d9db286e63c5e883462e153705203a4f5d",
+          "exact_matches": 1917,
+          "rank": 8
+        }
+      },
+      "source_csv_rows": 2001,
+      "source_rows_used": 1973,
+      "task_rank": 4,
+      "uncertainty": {
+        "extrema_sha256": "ef46972f94e595eaf2b136cec317eabffdb5be620ee6d518f3485201dd8cc2ee",
+        "gates": {
+          "FAIL": 768,
+          "HOLD": 119,
+          "PASS": 1030
+        },
+        "radius_each_endpoint": "1"
+      },
+      "unit": "ug/m3",
+      "windows": 1917
+    },
+    "financial_market": {
+      "cadence": "None",
+      "cross_view_roundtrips": 1444,
+      "domain": {
+        "level_blindness_rejected": true,
+        "matches": 1451,
+        "output_sha256": "60e73c997bf9f61babc4d4b2e2cc7c9736f27df4ca3213a0135d7aa6a64bebcb",
+        "task": "VIX intraday high-low range and close-open movement; not a signal"
+      },
+      "first": "2018-12-21 00:00:00",
+      "forecast": {
+        "development": 1010,
+        "exact_prediction_matches": 433,
+        "first_holdout": "2022-12-30 00:00:00",
+        "holdout": 433,
+        "last_holdout": "2024-09-03 00:00:00",
+        "mae": {
+          "linear_drift": "259089/303100",
+          "persistence": "16569/21650",
+          "ridge_direct": "34528782875880951252678270812093574877088317123793602086088366231021072423440646789520789386450287031838785367/40462030111907399854991404382544243701964210248871038486396833304596875127996932680009376842059929716416997325",
+          "ridge_spectral": "34528782875880951252678270812093574877088317123793602086088366231021072423440646789520789386450287031838785367/40462030111907399854991404382544243701964210248871038486396833304596875127996932680009376842059929716416997325",
+          "rolling_mean8": "412469/346400"
+        },
+        "prediction_sha256": "f221607e6c157d53dcdc68dfc9288989a220a986701c900978555a775b301d3d",
+        "ridge_coefficients_sha256": "1f05a425967a29f397fe14652a518fbf3b9fc0ec94ff2ae22443bb5ed3d91a65",
+        "status": "retrospective chronological one-observation-ahead; past holdout observations available for subsequent forecasts"
+      },
+      "last": "2024-09-03 00:00:00",
+      "readout_sha256": "49b0f66796f10af318a8b9d44f2c5feb207f2e9234c4323af92daa9fd921b9b3",
+      "representations": {
+        "geometric": {
+          "coordinates": 8,
+          "decoder_sha256": "38ce747c7d896f608297985c52d69d59ac562bf40413d0820098fee83180996a",
+          "exact_matches": 1444,
+          "rank": 8
+        },
+        "network": {
+          "coordinates": 9,
+          "decoder_sha256": "466ac6a5799dc5771e6011d0adb3751212978fdb9a22c40e84992ef1538afd1a",
+          "exact_matches": 1444,
+          "rank": 8
+        },
+        "relational": {
+          "coordinates": 8,
+          "decoder_sha256": "c63eada5eed0fd792c3c4df19ba2b998ca37ad2180869b4935bffb39fef21dd6",
+          "exact_matches": 1444,
+          "rank": 8
+        },
+        "spectral": {
+          "coordinates": 8,
+          "decoder_sha256": "db4a1368067d0d41dfe3d12b5c67caf79022c7f0505fe73b1ce09b28153f3008",
+          "exact_matches": 1444,
+          "rank": 8
+        },
+        "task_minimal": {
+          "coordinates": 4,
+          "decoder_sha256": "a6ecb533b000c227b0ab4876d21b0b98c9a3fdf033bb7c8e45b158b54edaead6",
+          "exact_matches": 1444,
+          "rank": 4
+        },
+        "temporal": {
+          "coordinates": 8,
+          "decoder_sha256": "cfe49162ad1b867d1dc957d0003686d9db286e63c5e883462e153705203a4f5d",
+          "exact_matches": 1444,
+          "rank": 8
+        }
+      },
+      "source_csv_rows": 1451,
+      "source_rows_used": 1451,
+      "task_rank": 4,
+      "uncertainty": {
+        "extrema_sha256": "b009135f670645ad58ff30aa5e91d330c312e735db891d8f0fbfec0319218f2a",
+        "gates": {
+          "FAIL": 736,
+          "HOLD": 100,
+          "PASS": 608
+        },
+        "radius_each_endpoint": "1/10"
+      },
+      "unit": "VIX points",
+      "windows": 1444
+    },
+    "supply_chain": {
+      "cadence": "None",
+      "cross_view_roundtrips": 742,
+      "domain": {
+        "blocks": 47,
+        "line_items": 749,
+        "matches": 63,
+        "output_sha256": "9dc0447510308ced707405d5e8d1b30f80bd6619ab816b572b43ec4f3a983670",
+        "task": "signed vendor/country sums of declared line item value; not freight or inventory conservation"
+      },
+      "first": "(datetime.datetime(2006, 5, 2, 0, 0), 5233)",
+      "forecast": {
+        "status": "not evaluated: selected delivery-line items are not a complete regular time series"
+      },
+      "last": "(datetime.datetime(2009, 11, 13, 0, 0), 1095)",
+      "readout_sha256": "e3b831e9cfe6d4494d35aa5124ccaffd59c29fedcb40ceeca4212cd81f9d190d",
+      "representations": {
+        "geometric": {
+          "coordinates": 8,
+          "decoder_sha256": "38ce747c7d896f608297985c52d69d59ac562bf40413d0820098fee83180996a",
+          "exact_matches": 742,
+          "rank": 8
+        },
+        "network": {
+          "coordinates": 9,
+          "decoder_sha256": "466ac6a5799dc5771e6011d0adb3751212978fdb9a22c40e84992ef1538afd1a",
+          "exact_matches": 742,
+          "rank": 8
+        },
+        "relational": {
+          "coordinates": 8,
+          "decoder_sha256": "c63eada5eed0fd792c3c4df19ba2b998ca37ad2180869b4935bffb39fef21dd6",
+          "exact_matches": 742,
+          "rank": 8
+        },
+        "spectral": {
+          "coordinates": 8,
+          "decoder_sha256": "db4a1368067d0d41dfe3d12b5c67caf79022c7f0505fe73b1ce09b28153f3008",
+          "exact_matches": 742,
+          "rank": 8
+        },
+        "task_minimal": {
+          "coordinates": 4,
+          "decoder_sha256": "a6ecb533b000c227b0ab4876d21b0b98c9a3fdf033bb7c8e45b158b54edaead6",
+          "exact_matches": 742,
+          "rank": 4
+        },
+        "temporal": {
+          "coordinates": 8,
+          "decoder_sha256": "cfe49162ad1b867d1dc957d0003686d9db286e63c5e883462e153705203a4f5d",
+          "exact_matches": 742,
+          "rank": 8
+        }
+      },
+      "source_csv_rows": 749,
+      "source_rows_used": 749,
+      "task_rank": 4,
+      "uncertainty": {
+        "extrema_sha256": "a39e81ca409bc590823463fbbad7756d8e14f1571260247f4c21448399186f6f",
+        "gates": {
+          "FAIL": 338,
+          "HOLD": 4,
+          "PASS": 400
+        },
+        "radius_each_endpoint": "1"
+      },
+      "unit": "declared USD line item value",
+      "windows": 742
+    }
+  },
+  "schema": "RIP-0.1",
+  "sources_manifest_sha256": "3c74e33e2e82d0c23f0332c4bf1ac0816b6841a362d4592e215539e0a889a238"
+}

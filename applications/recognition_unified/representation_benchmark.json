@@ -1,0 +1,223 @@
+{
+  "datasets": {
+    "climate": {
+      "direct_specialized_integer_ns": 1347412,
+      "domain": {
+        "direct_ns": 3913175,
+        "representation_ns": 22408715
+      },
+      "exact_direct_compile_ns": 44120,
+      "exact_direct_ns": 2397561,
+      "numpy_direct_ns": 2916638,
+      "numpy_dtype": "int64",
+      "representation": {
+        "geometric": {
+          "compile_ns": 5279588,
+          "encode_ns": 3296706,
+          "readout_with_consistency_ns": 2695024
+        },
+        "network": {
+          "compile_ns": 6321604,
+          "encode_ns": 3478896,
+          "readout_with_consistency_ns": 7027304
+        },
+        "relational": {
+          "compile_ns": 6770064,
+          "encode_ns": 2807236,
+          "readout_with_consistency_ns": 2512465
+        },
+        "spectral": {
+          "compile_ns": 5123579,
+          "encode_ns": 5361170,
+          "readout_with_consistency_ns": 2892179
+        },
+        "task_minimal": {
+          "compile_ns": 1317532,
+          "encode_ns": 2507449,
+          "readout_with_consistency_ns": 2535176
+        },
+        "temporal": {
+          "compile_ns": 5163243,
+          "encode_ns": 4215018,
+          "readout_with_consistency_ns": 3024875
+        }
+      }
+    },
+    "energy": {
+      "direct_specialized_integer_ns": 3411552,
+      "domain": {
+        "direct_ns": 2167760,
+        "representation_ns": 23535031
+      },
+      "exact_direct_compile_ns": 32575,
+      "exact_direct_ns": 8409267,
+      "numpy_direct_ns": 5106236,
+      "numpy_dtype": "int64",
+      "representation": {
+        "geometric": {
+          "compile_ns": 5388936,
+          "encode_ns": 10051911,
+          "readout_with_consistency_ns": 7410028
+        },
+        "network": {
+          "compile_ns": 7628063,
+          "encode_ns": 8650764,
+          "readout_with_consistency_ns": 20346633
+        },
+        "relational": {
+          "compile_ns": 5632794,
+          "encode_ns": 9486943,
+          "readout_with_consistency_ns": 6228426
+        },
+        "spectral": {
+          "compile_ns": 5385057,
+          "encode_ns": 11826960,
+          "readout_with_consistency_ns": 7079306
+        },
+        "task_minimal": {
+          "compile_ns": 1208752,
+          "encode_ns": 6317311,
+          "readout_with_consistency_ns": 5609793
+        },
+        "temporal": {
+          "compile_ns": 5659222,
+          "encode_ns": 8112283,
+          "readout_with_consistency_ns": 7958633
+        }
+      }
+    },
+    "environment": {
+      "direct_specialized_integer_ns": 5134010,
+      "domain": {
+        "direct_ns": 21481410,
+        "representation_ns": 149978805
+      },
+      "exact_direct_compile_ns": 44278,
+      "exact_direct_ns": 12694449,
+      "numpy_direct_ns": 8933336,
+      "numpy_dtype": "int64",
+      "representation": {
+        "geometric": {
+          "compile_ns": 5252159,
+          "encode_ns": 16979495,
+          "readout_with_consistency_ns": 14118519
+        },
+        "network": {
+          "compile_ns": 5988717,
+          "encode_ns": 13284672,
+          "readout_with_consistency_ns": 26034731
+        },
+        "relational": {
+          "compile_ns": 4354610,
+          "encode_ns": 12856777,
+          "readout_with_consistency_ns": 10839910
+        },
+        "spectral": {
+          "compile_ns": 5430467,
+          "encode_ns": 17771043,
+          "readout_with_consistency_ns": 9570988
+        },
+        "task_minimal": {
+          "compile_ns": 1419340,
+          "encode_ns": 8786202,
+          "readout_with_consistency_ns": 8452288
+        },
+        "temporal": {
+          "compile_ns": 4887410,
+          "encode_ns": 13959347,
+          "readout_with_consistency_ns": 10940668
+        }
+      }
+    },
+    "financial_market": {
+      "direct_specialized_integer_ns": 4055755,
+      "domain": {
+        "direct_ns": 2284229,
+        "representation_ns": 17636821
+      },
+      "exact_direct_compile_ns": 32661,
+      "exact_direct_ns": 10881862,
+      "numpy_direct_ns": 6206835,
+      "numpy_dtype": "int64",
+      "representation": {
+        "geometric": {
+          "compile_ns": 5380557,
+          "encode_ns": 9369372,
+          "readout_with_consistency_ns": 7625128
+        },
+        "network": {
+          "compile_ns": 7879476,
+          "encode_ns": 10273635,
+          "readout_with_consistency_ns": 22080557
+        },
+        "relational": {
+          "compile_ns": 4772807,
+          "encode_ns": 10269811,
+          "readout_with_consistency_ns": 7837510
+        },
+        "spectral": {
+          "compile_ns": 5289614,
+          "encode_ns": 14141074,
+          "readout_with_consistency_ns": 7354498
+        },
+        "task_minimal": {
+          "compile_ns": 1294806,
+          "encode_ns": 7697240,
+          "readout_with_consistency_ns": 6387969
+        },
+        "temporal": {
+          "compile_ns": 8324495,
+          "encode_ns": 10331153,
+          "readout_with_consistency_ns": 9507041
+        }
+      }
+    },
+    "supply_chain": {
+      "direct_specialized_integer_ns": 2223761,
+      "domain": {
+        "direct_ns": 876940,
+        "representation_ns": 21040321
+      },
+      "exact_direct_compile_ns": 31706,
+      "exact_direct_ns": 3534397,
+      "numpy_direct_ns": 3629466,
+      "numpy_dtype": "int64",
+      "representation": {
+        "geometric": {
+          "compile_ns": 4640875,
+          "encode_ns": 6388298,
+          "readout_with_consistency_ns": 4421084
+        },
+        "network": {
+          "compile_ns": 5596598,
+          "encode_ns": 5581606,
+          "readout_with_consistency_ns": 11214725
+        },
+        "relational": {
+          "compile_ns": 4505948,
+          "encode_ns": 4033087,
+          "readout_with_consistency_ns": 3829535
+        },
+        "spectral": {
+          "compile_ns": 4444125,
+          "encode_ns": 6987441,
+          "readout_with_consistency_ns": 4215492
+        },
+        "task_minimal": {
+          "compile_ns": 1315071,
+          "encode_ns": 3468029,
+          "readout_with_consistency_ns": 3428134
+        },
+        "temporal": {
+          "compile_ns": 4790397,
+          "encode_ns": 5112017,
+          "readout_with_consistency_ns": 7893544
+        }
+      }
+    }
+  },
+  "numpy": "2.3.5",
+  "platform": "Linux-6.18.64-x86_64-with-glibc2.41",
+  "python": "3.12.16",
+  "scope": "local median of three runs when writing; same exact Encoded output; source read/parse excluded; measured compile, encode, and readout separately; no hardware or forecasting claim"
+}

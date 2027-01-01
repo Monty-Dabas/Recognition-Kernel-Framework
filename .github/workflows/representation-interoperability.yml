@@ -1,0 +1,21 @@
+name: Representation interoperability preservation
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  rip:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install numpy==2.3.5
+      - run: python -B -m applications.recognition_unified.representation_replay --cache "${{ runner.temp }}/rip-source"
+      - run: python -OB -m applications.recognition_unified.representation_replay --cache "${{ runner.temp }}/rip-source"
