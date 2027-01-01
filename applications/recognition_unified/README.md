@@ -12,3 +12,7 @@ Each full action A has Gram K=A^T A. RSE edge certifies lambda_max(K)<=t with re
 ## Matched baseline and cost
 243 exact contracts against independent explicit word-bank column rank, unrestricted/coordinate catalogue rank and full Gram PSD oracle; 3,000 output comparisons on certified cases. Full-matrix PSD can decide HOLD. Negative controls: blind acquisition, inconsistent redundant observations, unknown action, missing limit, hidden unstable direction. This implementation uses a dense complement and exponential catalogue search, not an asymptotic speedup.
 Track acquisition, compilation, encoding, update, read and verification costs separately. Measured wall time and peak Python allocation are not electrical energy; compare same input, word, output, arithmetic and certificate requirements. End-to-end deployment requires representative workload, calibrated sensor map and noise margin; no field savings claim.
+
+## Native recognition learning extension
+
+[NRLE v0.5 — Native exponential curvature learning](NATIVE_EXPONENTIAL_LEARNING.md) reuses the v0.4 finite curvature learner and executes exact supervised complementary restoration with chronological affine block memory. This is an additive specialized learner, not a replacement of the URE linear service above. See its proof, source pins, matched baseline results and scope.
