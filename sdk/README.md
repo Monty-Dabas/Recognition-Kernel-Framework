@@ -52,6 +52,7 @@ test; all other sources keep the existing general decoder/consistency gates.
 | `box_read, bound_gate` | Existing sharp rectangular bounds and PASS/HOLD/FAIL threshold contract |
 | `Sample, prepare_spectral, compile_spectral_bank` | Existing exact finite spectral preparation and independent bank |
 | `compile_word_readout` | Opt-in exact pullback for a fixed declared future action word, scoped below |
+| `ReferenceNeutralityResult, check_reference_neutrality` | Exact common affine shift check on a fixed set of participants |
 | `CryptoReferenceContract, compare_crypto_reference` | Offline exact comparison of declared public security boundary and protected bytes; not a security verdict |
 | `verify_engine_sources` | Compare the ten original public engine files to the bundled SHA-256 manifest |
 
@@ -64,6 +65,57 @@ compiled objects are not part of this compatibility promise. Core limits
 and compiled objects are trusted in-process Python objects, not safe
 deserialization formats for untrusted declarations. Resource limits beyond the
 core and SDK caps remain the caller's responsibility.
+
+## URNP-1 — Universal Reference Neutrality
+
+**A uniform change of reference is common to everyone, not a privileged
+advantage for any company, nation, currency or participant.** This statement
+concerns a declared common affine coordinate, not market performance.
+
+Let the same participants have exact scalar readings $x_i$ before and $y_i$
+after, in the same units. The following are equivalent:
+
+$$
+\exists c\;\forall i:\ y_i=x_i+c
+\quad\Longleftrightarrow\quad
+\forall i,j:\ y_i-y_j=x_i-x_j.
+$$
+
+**Proof.** A common shift cancels in every difference. Conversely, fix any
+participant $a$. If all pairwise differences agree, $y_i-y_a=x_i-x_a$,
+so $y_i-x_i=y_a-x_a=c$ for every $i$. Equality and ordering of the declared
+scalar readings are preserved, and the relative displacement of each
+participant is exactly zero. No participant needs to be privileged: any
+anchor gives the same conclusion. A single pass comparing shifts to the
+anchor proves the finite equality condition without enumerating all pairs.
+
+The SDK accepts matching participant-to-coordinate mappings of two or more
+named participants, with exact integers, rational strings or Fractions.
+It reports UNIFORM_SHIFT and the common shift, or NONUNIFORM_SHIFT with
+nonzero changes relative to the lexicographically first computational anchor.
+Missing/extra participants, invalid labels, binary floats and booleans refuse.
+
+```python
+from recognition_sdk import check_reference_neutrality
+
+before = {"small": 10, "large": 100}
+after = {"small": 60, "large": 150}
+result = check_reference_neutrality(before, after)
+assert result.status == "UNIFORM_SHIFT"
+assert result.common_shift == 50
+assert result.relative_offset_changes == ()
+assert check_reference_neutrality(before, {"small": 60, "large": 151}).status == "NONUNIFORM_SHIFT"
+```
+
+The result is scoped to actual supplied exact coordinates, common units and
+a fixed set of participants. A general topology change need not preserve
+distances; a non-unit scaling may preserve ordering but not differences.
+A common shift neither changes actual ownership nor proves equal access,
+technology adoption, commercial capabilities, market prices or investment
+returns. No financial action, migration or redistribution is recommended.
+The author's foundational research is presented in an individual capacity,
+not as a representative of any country, government or financial market.
+Mathematical neutrality is distinct from practical competitive outcomes.
 
 ## Cryptographic safety under a non-operative reference shift
 
