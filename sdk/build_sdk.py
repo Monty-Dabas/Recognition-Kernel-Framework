@@ -44,7 +44,7 @@ def build(destination):
         stage=Path(tmp)
         project_files=list(manifest["files"])+[
             "recognition_sdk/__init__.py","recognition_sdk/engine_sources.json",
-            "recognition_sdk/crypto_continuity.py",
+            "recognition_sdk/crypto_continuity.py","recognition_sdk/reference_neutrality.py",
             "NOTICE.md","PATENT_NOTICE.md","GOVERNANCE.md"]
         for relative in project_files:
             target=stage/relative
