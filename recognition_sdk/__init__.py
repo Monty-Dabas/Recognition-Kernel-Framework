@@ -19,6 +19,8 @@ from .crypto_continuity import (
     CryptoReferenceContract, CryptoContinuityResult, compare_crypto_reference,
 )
 
+from .reference_neutrality import ReferenceNeutralityResult, check_reference_neutrality
+
 __version__ = "1.0.0rc2"
 Axis = _rep.Axis
 Schema = _rep.Schema
@@ -47,7 +49,8 @@ __all__ = [
     "compile_encoder", "join", "compose", "compile_transfer", "box_read",
     "bound_gate", "Sample", "prepare_spectral", "compile_spectral_bank",
     "Readout", "compile_readout", "compile_word_readout", "verify_engine_sources",
-    "CryptoReferenceContract", "CryptoContinuityResult", "compare_crypto_reference"
+    "CryptoReferenceContract", "CryptoContinuityResult", "compare_crypto_reference",
+    "ReferenceNeutralityResult", "check_reference_neutrality"
 ]
 
 
