@@ -159,3 +159,25 @@ No raw mantra-to-physics or supernatural effect is inferred. The fuller
 adaptive observation-model learner requires repeatable raw evidence and
 scope/identifiability checks not supplied by these two contexts.
 
+
+
+## 1 January — shared purpose-query interface
+
+```sh
+python3.12 -B -m research.panini_grammar.recognition_upgrade.purpose_query --karmani 3
+```
+
+The existing T68 role evaluator obtains the finite candidate bank and
+keeps its supported/contradictory decisions authoritative. The shared
+PDRC engine uses one-hot case-indicator rows over the surviving licensed
+roles, with unit-cost, declared voice contexts. It selects the minimum
+context request needed to distinguish these role indicators; no observations
+are invented. For passive case 3, agent and instrument remain candidates,
+and the selected request is the active context `kartari`. Supply
+`--kartari 1` or `--kartari 3` to resolve against the existing table.
+With no observations, the seven active-case labels already distinguish
+the seven licensed roles, so the planner selects kartari. This is a
+finite declared-bank observation request, not a claim about obtaining
+or switching voice in real language, a general Sanskrit parser, or a
+new PG stage. No grammatical rule, source, inventory, certificate,
+or coverage credit has been changed.
