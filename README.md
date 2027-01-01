@@ -24,6 +24,39 @@ These are functional responsibilities within one engine, not three compulsory pr
 
 Different applications use different representations of information: geometry and observations for physical systems, time series for climate and financial data, network and flow structures for infrastructure and supply chains, and state and evidence records for AI and ledgers. The recognition contract remains common; the domain, measurement model, required outputs and validation determine the representation.
 
+### How different representations use the same engine
+
+```mermaid
+flowchart TB
+    A["Climate / energy<br/>Time series and sensor readings"]
+    B["Supply chain / networks<br/>Flows and relationships"]
+    C["Mathematics / physics<br/>Symbols, geometry and observations"]
+    D["AI / quantum systems<br/>Model states and measured responses"]
+    A --> R["Task-specific representation<br/>What must remain recognizable?"]
+    B --> R
+    C --> R
+    D --> R
+    R --> U["Unified Recognition Engine (URE)<br/>Foundation · Representation · Cognition"]
+    U --> O["Checked response / missing-evidence witness / HOLD"]
+    U -. "Request missing information" .-> R
+```
+
+A battery, a supply-chain record and a mathematical operator need different descriptions, but each can pose the same recognition question: **which information is sufficient for this required response, and which missing information would change it?** The diagram depicts a common typed interface; it does not assert that domain-specific laws or adapters are interchangeable.
+
+### Recognition is not an extra computing layer
+
+```mermaid
+flowchart TB
+    A["AI / application"]
+    A -->|"Direct native recognition interface"| U["Recognition Kernel Engine"]
+    U --> O["Verified output or HOLD"]
+    U -. "Same-task comparison" .-> C["Optimized conventional execution"]
+    U -. "Where a faithful encoding exists" .-> Q["Quantum representation / execution"]
+```
+
+The solid path is the intended direct recognition workflow. Dashed paths are optional comparison or execution routes, not mandatory steps. Scoped interfaces already exist; broad AI integration and matched quantum execution remain development and verification tasks. These diagrams describe the software architecture, not a new physical processor.
+
+
 - [Engine implementation and current releases](applications/recognition_unified/README.md)
 - [Technological architecture and source map](TECHNOLOGICAL_ARCHITECTURE.md)
 - [Scalable URE v1.2](applications/recognition_unified/SCALABLE.md) and [incremental purpose-driven execution](applications/recognition_unified/PURPOSE_EXECUTION.md)
