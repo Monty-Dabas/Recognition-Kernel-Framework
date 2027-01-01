@@ -14,9 +14,77 @@ Our research perspective is that even the reality we observe is encountered thro
 
 **Archive and citation:** [1 January 2027 version DOI](https://doi.org/10.5281/zenodo.25860763) · [all archived versions (concept DOI)](https://doi.org/10.5281/zenodo.21760118) · [exact source and provenance](RESEARCH_PROVENANCE.md) · [citation metadata](CITATION.cff). The DOI identifies main commit `57bed2e7fdeded885a25fb003c061d949593c1f2` and separately archived exact changed files from draft PRs #54 and #61, not a merged release of those branches or later work. The [mathematical research collection](https://doi.org/10.5281/zenodo.25860692) is separately versioned. The previous [30 December archive](https://doi.org/10.5281/zenodo.25800773) remains independently citable.
 
+## Download, run and independently verify
+
+**[Download the CI-verified SDK source (ZIP)](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/archive/6a89e20c1f1ae92b03ac130eb2bf08151b14f953.zip)** · [Browse the exact merged revision](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/6a89e20c1f1ae92b03ac130eb2bf08151b14f953) · [Build the local review wheel](sdk/README.md#local-review-wheel-optional) · [Earlier fresh-clone reproduction record](sdk/README.md#fresh-clone-reproduction--1-january-2027).
+
+**Verified SDK status — 2 January 2027.** These are merged software revisions and their actual pull-request workflow results, not laboratory certificates.
+
+| Public interface | Verified result and exact source |
+| --- | --- |
+| Shared Recognition Kernel SDK 1.0.0rc1 | [PR #72](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/72): 32/32 workflows passed; [original release-candidate source](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/dfcad07a65ca6045b7a597bc0ed83cd7b76f12c7). |
+| Executable physics equations | [PR #78](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/78): 32/32 workflows passed; 13 exact examples with adverse controls; [merged source](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/076281fdecb34a927a1fe20961ae9951766a130b). |
+| CRM-1 common representation mapping | [PR #79](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/79): 32/32 workflows passed; 23 declared bridges across 17 application/evidence repositories, 36 synthetic requests including 13 held-out predictions; [merged source](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/6a89e20c1f1ae92b03ac130eb2bf08151b14f953). |
+| Quantum calculator (opt-in ideal Bell fixed-word batch) | [Quantum PR #37](https://github.com/Monty-Dabas/quantum-classical-provisional/pull/37): 2/2 workflows passed; 4/4 focused post-merge tests in each Python mode, [merged guide](https://github.com/Monty-Dabas/quantum-classical-provisional/blob/421e4541528872bd77d05126fb9c52db4f0e6220/native_relational_qc/SDK_BELL_BATCH.md). Not a QPU or general quantum advantage claim. |
+
+The pinned ZIP contains the merged physics and CRM-1 modules as well as the original SDK; the package version remains 1.0.0rc1. On the physics/CRM-1 source, the full SDK suite passes **27/27 tests in normal and optimized Python** (10 core, 6 physics, 11 mapping). The SDK workflow also installed the review wheel outside the checkout and exercised both modules. The ten pinned core engine sources remain unchanged. The [rc2 public assurance candidate (PR #77)](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/77) is not part of this merged SDK snapshot.
+
+```sh
+git clone https://github.com/Monty-Dabas/Recognition-Kernel-Framework.git
+cd Recognition-Kernel-Framework
+git checkout --detach 6a89e20c1f1ae92b03ac130eb2bf08151b14f953
+git rev-parse HEAD
+python3.12 -B -c 'import recognition_sdk as s; print(s.__version__, s.verify_engine_sources())'
+python3.12 -B -m unittest discover -s sdk -p 'test_*.py'
+python3.12 -OB -m unittest discover -s sdk -p 'test_*.py'
+python3.12 -B -m recognition_sdk.physics_examples
+python3.12 -B -m recognition_sdk.representation_mapping --demo
+```
+
+No runtime dependencies, private data, credentials or proprietary services are needed for the source checks. The download is not a prebuilt wheel or PyPI publication. Other existing direct interfaces (including AI, IEL, IoT, energy, atomic validation and C-IEL) and their exact reproduction results are listed in the [public repository map](PUBLIC_REPOSITORY_MAP.md) and [application migration audit](sdk/APPLICATION_MIGRATION_AUDIT.md); they are not all SDK migrations. The [matched raw performance samples](sdk/performance_benchmark.json) and [earlier fresh-clone measurements](sdk/fresh_clone_quick_benchmark_20270101.json) remain available, including adverse cases.
+
+## Physics — executable equations and independent experiments
+
+Physicists, laboratories and independent researchers are invited to **run the mathematics themselves, design controlled experiments using their own apparatus or data, and challenge the predictions**. Start with the [13 executable physics examples](sdk/PHYSICS_EXAMPLES.md) and the [Recognition Physics Derivations source repository](https://github.com/Monty-Dabas/Recognition-Physics-Derivations). The detailed guide gives the actual equations, assumptions, immutable source links and negative controls.
+
+| Executable example | Declared equation, model or comparator |
+| --- | --- |
+| `special-relativity` | Lorentz norm and rest-energy/momentum invariant; rational boost. |
+| `general-relativity` | Einstein vacuum field equation with cosmological constant; Schwarzschild–de Sitter tensor residual. |
+| `einstein-maxwell` | Einstein field equation with electromagnetic stress and radial electric flux; selected electrovac fixture. |
+| `observer-curvature` | R8 compressed commutator and complementary excursion. |
+| `paired-field-dynamics` | R29 native paired induction updates and norm balance. |
+| `causal-dispersion` | R35/R38 selected lattice dispersion and leading cone coefficient. |
+| `native-phase` | R42 finite Cayley phase evolution and norm preservation. |
+| `wheeler-dewitt` | H57 selected vacuum constraint and positive-frequency phase evolution. |
+| `maxwell-wave` | Standard vacuum Maxwell divergence/curl equations and plane-wave comparator. |
+| `thermodynamics` | Maxwell reciprocity from a declared Helmholtz potential; exact differential comparator. |
+| `first-law` | Standard closed-system energy balance. |
+| `yang-mills-rates` | YM52 selected free compact finite-sector rates, not interacting 4D continuum mass gap. |
+| `resistor-ladder` | R46 return-port admittance, independent Kirchhoff nodal solution and power balance. |
+
+```sh
+python3.12 -B -m recognition_sdk.physics_examples --list
+python3.12 -B -m recognition_sdk.physics_examples --example general-relativity --example einstein-maxwell --json
+python3.12 -OB -m recognition_sdk.physics_examples --json
+python3.12 -OB -m unittest discover -s sdk -p test_physics_examples.py
+```
+
+**An accessible experimental starting point:** [R46 resistor-ladder protocol](sdk/REPRESENTATION_MAPPING.md#a-concrete-independent-experiment-design). With ideal series resistances 1 kΩ, 2 kΩ, 1 kΩ, successive shunts 2 kΩ, 1 kΩ, 500 Ω and terminal resistance 3 kΩ, the 2 V DC input predicts source current 78/83 mA (approximately 0.93976 mA). Measure actual resistances and input voltage, set tolerances before reading the current, then compare with an independent meter and conventional nodal analysis. This is a proposed test of an ideal circuit model, not a reported laboratory reading. Relativity and other models may instead require suitable observatory data, specialized apparatus or a declared physical correspondence.
+
+**How to contribute an independent experiment:** choose an equation and record its source revision, hypotheses and physical calibration; specify independently measured inputs, units, noise, uncertainty and a held-out observable; preregister the prediction, comparator and possible falsifier; compare independently acquired data and publish the protocol, actual results and failures. Use [GitHub Issues](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/issues) or a pull request to share reproducible findings. Review and verification are welcome under the existing [public review notice](NOTICE.md) and [patent notice](PATENT_NOTICE.md); existing licences and permissions remain unchanged.
+
+### Common representation mapping — CRM-1
+
+[Mathematical guide and experimental protocol](sdk/REPRESENTATION_MAPPING.md) · [Source audit of 19 public repositories](sdk/REPRESENTATION_SOURCE_AUDIT.json) · [Example catalogue](recognition_sdk/mapping_catalogue.json).
+
+CRM-1 connects explicitly declared finite affine theorem predicates (or declared lifted features) to calibrated representation maps, observable sufficiency, minimum-cost probe planning, conditional held-out predictions and evidence comparison. A scientist may supply their own catalogue and requests as described in the guide. Symmetry and commutation are checked for declared finite actions; they do not establish universal geometric flatness. The interface refuses missing or insufficient bridges rather than fabricating a physical prediction.
+
+**Evidence boundary:** CI verifies exact mathematical/software fixtures and their negative controls. Standard equations supplied as comparators are not new derivations from the framework; the native model hypotheses and physical identifications remain explicit. Neither the SDK nor CRM-1 automatically proves arbitrary theorems or validates every law in nature. Independent laboratory or observational validation requires separately calibrated and measured data.
+
 ## Public assurance — continuity of ownership and cryptography
 
-**Independent verification — all three assurance proofs now have an offline SDK replay.** [Download the exact public replay certificate](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/d9496a6e169e8a098d3051c0fda7ca2f9cae62ce/sdk/public_assurance_certificate.json) · [Third-party verification commands and theorem assumptions](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/d9496a6e169e8a098d3051c0fda7ca2f9cae62ce/sdk/README.md#independently-verify-the-three-public-assurance-proofs) · [SDK candidate PR #77](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/77). A reviewer can reproduce 20 exact synthetic checks, including adverse controls, and independently verify the canonical certificate against the pinned source bytes. All 18 SDK tests passed locally in both normal and optimized Python; the offline wheel was installed and replayed. This is an independently reproducible certificate, not an already-completed independent audit, signature, or certification of production financial systems.
+**Separate SDK rc2 candidate — all three assurance proofs have an offline replay on the candidate branch (PR #77, open; not merged).** [Download the exact public replay certificate](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/d9496a6e169e8a098d3051c0fda7ca2f9cae62ce/sdk/public_assurance_certificate.json) · [Third-party verification commands and theorem assumptions](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/d9496a6e169e8a098d3051c0fda7ca2f9cae62ce/sdk/README.md#independently-verify-the-three-public-assurance-proofs) · [SDK candidate PR #77](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/77). A reviewer can reproduce 20 exact synthetic checks, including adverse controls, and independently verify the canonical certificate against the pinned source bytes. All 18 SDK tests passed locally in both normal and optimized Python; the offline wheel was installed and replayed. This is an independently reproducible certificate, not an already-completed independent audit, signature, or certification of production financial systems.
 
 **Mathematically proved and independently verifiable (within the declared models):** URNP-1 proves zero relative displacement under a uniform reference shift; CRNI-1 proves zero change in adversarial success probability when the cryptographic experiment is unchanged; LNI-1 proves that a reference-only update cannot alter recorded balances or ownership. Writing the state as \((L,r)\), with ledger \(L\) and reference \(r\), the update \(F_c(L,r)=(L,r+c)\) satisfies \(\pi_L F_c=\pi_L\). Consequently all functions of the unchanged ledger, including recorded balances and ownership, retain their values. Read the [written mathematical proofs and assumptions](https://github.com/Monty-Dabas/Publications/blob/main/README.md#public-assurance--a-shared-foundation-not-a-disruption) and [SDK reference-neutrality and cryptographic continuity verification](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/77). These are scoped exact results, not claims about market reactions, all cryptographic algorithms, or future independent transactions.
 
@@ -28,7 +96,7 @@ Read the [exact common-reference identity, conditional cryptographic non-interfe
 
 **The reference may change; the relations, ownership and security obligations must be preserved.**
 
-**Cryptography remains as safe as before under a purely descriptive reference shift.** CRNI-1 proves that when the cryptographic experiment, including the adversary's capabilities and observable interface, is unchanged, the adversary's winning probability is exactly unchanged: $\Delta_{\mathrm{security}}=0$. See the [mathematical proof in Publications](https://github.com/Monty-Dabas/Publications/blob/main/README.md#2-cryptography-and-digital-assets--non-interference-by-design) and the [SDK 1.0.0rc2 candidate, exact proof and executable check](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/4383f8ea5251c2551c82e285dc90b8a4ceff8af5/sdk/README.md#cryptographic-safety-under-a-non-operative-reference-shift) ([PR #77](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/77)). The candidate passed all 13 SDK tests locally in both normal and optimized Python, with the ten original engine sources unchanged. This preserves existing security bounds; it does not certify all cryptography or authorize transactions. The pinned download below remains the historical rc1 source.
+**Cryptography remains as safe as before under a purely descriptive reference shift.** CRNI-1 proves that when the cryptographic experiment, including the adversary's capabilities and observable interface, is unchanged, the adversary's winning probability is exactly unchanged: $\Delta_{\mathrm{security}}=0$. See the [mathematical proof in Publications](https://github.com/Monty-Dabas/Publications/blob/main/README.md#2-cryptography-and-digital-assets--non-interference-by-design) and the [SDK 1.0.0rc2 candidate, exact proof and executable check](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/4383f8ea5251c2551c82e285dc90b8a4ceff8af5/sdk/README.md#cryptographic-safety-under-a-non-operative-reference-shift) ([PR #77](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/77)). The candidate passed all 13 SDK tests locally in both normal and optimized Python, with the ten original engine sources unchanged. This preserves existing security bounds; it does not certify all cryptography or authorize transactions. The verified rc1 download above excludes this unmerged rc2 candidate.
 
 ### Universal Reference Neutrality (URNP-1)
 
@@ -36,26 +104,16 @@ Read the [exact common-reference identity, conditional cryptographic non-interfe
 
 The foundational research is presented by Monty in an individual capacity, not as a representative of any nation, government or financial market. No asset transfer, investment change or emergency migration is proposed.
 
-[URNP-1 proof and executable SDK candidate](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/77921991b0734693791643a313713d8fe511d8d8/sdk/README.md#urnp-1--universal-reference-neutrality) · [PR #77](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/77). The exact SDK check accepts only a common shift on the same participants and rejects differential shifts; 16/16 local SDK tests passed in normal and optimized Python, including CRNI-1. Candidate review is pending.
+[URNP-1 proof and executable SDK candidate](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/77921991b0734693791643a313713d8fe511d8d8/sdk/README.md#urnp-1--universal-reference-neutrality) · [PR #77](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/77). The exact SDK check accepts only a common shift on the same participants and rejects differential shifts; 16/16 local SDK tests passed in normal and optimized Python, including CRNI-1. Candidate review is pending; the verified merged rc1 source does not include this candidate.
 
 ### Responsible operation — recognition is not authorization
 
 1. **Prefer explicit action guards for operational integrations.** Recognizing a valid relation or verifying a certificate does not itself authorize a consequential action. The existing [RNKE-GATE](https://github.com/Monty-Dabas/RNKE-GATE) is one documented implementation route for agent tools: default-deny policy and replayable signed decision receipts. If evidence, permission or applicable guard checks are missing, withhold the proposed action (HOLD/DENY). Use its [documented benchmark and known gaps](https://github.com/Monty-Dabas/RNKE-GATE/blob/main/benchmark/README.md); it is not an independently audited universal safety solution.
 2. **Separate research from deployment.** Public proofs, SDKs and demonstration certificates are supplied for inspection and reproducibility. Integrators and operators must assess the intended use, configure appropriate permissions and safeguards, and obtain domain-specific validation before consequential deployment. Publication does not itself confer operational authority or shift existing legal obligations or permissions.
 
-**Common representation mapping — theorem to testable prediction:** [CRM-1 guide and audited representation map](sdk/REPRESENTATION_MAPPING.md). Run `python3.12 -B -m recognition_sdk.representation_mapping --demo`. It reuses the existing exact typed SDK for explicit theorem pullback, observation sufficiency, minimum-cost probe planning, conditional held-out prediction and evidence comparison; 23 declared example bridges across 17 application/evidence repositories. Mapping and calibration hypotheses remain explicit; no automatic proof, unrestricted law discovery, new laboratory data or production authority is asserted.
-
-**Physics — runnable equation examples:** [13 exact SDK demonstrations and source/assumption map](sdk/PHYSICS_EXAMPLES.md). Run `python3.12 -B -m recognition_sdk.physics_examples` from the checkout, or the locally built review wheel. Includes Lorentz invariants, vacuum Einstein and Einstein–Maxwell tensors, native observer/field/phase models, Wheeler–DeWitt, Maxwell and thermodynamic comparators, free compact gauge rates, and resistor circuits, each with a negative control. These are scoped model/identity checks, not a full native selection of physical laws or a laboratory validation.
-
-## Download, run and independently verify
-
-**[Download pinned public source (ZIP)](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/archive/dfcad07a65ca6045b7a597bc0ed83cd7b76f12c7.zip)** · [Browse the exact SDK release-candidate revision](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/dfcad07a65ca6045b7a597bc0ed83cd7b76f12c7) · [Fresh-clone reproduction: commands, tested commits and results](sdk/README.md#fresh-clone-reproduction--1-january-2027).
-
-The ZIP is the public repository source at the merged SDK revision, not a prebuilt wheel or a PyPI publication. For the documented Python 3.12 tests, benchmark and optional offline wheel build, follow the [SDK guide](sdk/README.md). No private data, credentials or proprietary runtime service is required for these local checks. Inspect the [original matched raw timing samples](sdk/performance_benchmark.json) and [fresh-clone raw measurements](sdk/fresh_clone_quick_benchmark_20270101.json); report confirming and adverse results via [GitHub Issues](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/issues). Existing notices and rights remain unchanged.
-
 ## The Recognition Kernel Engine
 
-**Developer quickstart:** [Recognition Kernel SDK 1.0.0rc1](sdk/README.md) is the documented, buildable release-candidate interface to the pinned existing engine. See the [matched exact performance audit](sdk/PERFORMANCE_AUDIT.md) and its raw timing record, including retained negative cases. No new mathematical layer or application representation is introduced. [All 19 public repositories and runnable representations](PUBLIC_REPOSITORY_MAP.md) · [application-by-application SDK migration audit](sdk/APPLICATION_MIGRATION_AUDIT.md).
+**Developer quickstart:** [Recognition Kernel SDK 1.0.0rc1](sdk/README.md) is the documented, buildable release-candidate interface to the pinned existing engine. See the [matched exact performance audit](sdk/PERFORMANCE_AUDIT.md) and its raw timing record, including retained negative cases. The SDK exposes rather than replaces the existing engine; additive physics examples and CRM-1 use it through declared models and mappings. [All 19 public repositories and runnable representations](PUBLIC_REPOSITORY_MAP.md) · [application-by-application SDK migration audit](sdk/APPLICATION_MIGRATION_AUDIT.md).
 
 **Fresh public-clone reproduction — 1 January 2027:** the assistant followed AI's AGENTS.md into five new public checkouts. All ten pinned SDK source files verified; SDK 10/10 tests in normal and optimized Python, offline wheel install outside the checkout, AI→IEL→kernel 4/4 tests in each mode, exact ideal quantum example and IoT 7/7 local tests passed. The 32-action exact synthetic word benchmark measured 2.737 ms forward versus 0.498 ms SDK (5.50×), with slower controls retained. [Run it yourself: exact tested revisions, commands and raw timings](sdk/README.md#fresh-clone-reproduction--1-january-2027). Assistant-run public-source reproduction only; not third-party or laboratory validation.
 
