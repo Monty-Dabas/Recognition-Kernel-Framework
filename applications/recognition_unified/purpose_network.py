@@ -1,8 +1,10 @@
-"""PDRC v0.1: finite typed, proof-carrying operator-network selection.
+"""PDRC v0.2: finite typed, proof-carrying operator-network selection.
 A static record, declared read/compute catalogue, positive additive costs.
 No inferred physical source, arbitrary code execution or autonomous goals.
 """
 from dataclasses import dataclass
+from collections import OrderedDict
+from fractions import Fraction as Q
 from heapq import heappush, heappop
 from types import MappingProxyType
 from .representation import View, Encoded
@@ -13,6 +15,7 @@ from .typed import compile_graph
 MAX_STATES=200_000
 MAX_FACTS=64
 MAX_RECIPES=128
+MAX_IMAGE_GATES=128
 
 @dataclass(frozen=True)
 class Recipe:
@@ -68,6 +71,51 @@ def _stack(facts,labels):
 def _vec(records,labels):
     return Vector.from_values(x for label in labels for x in records[label].value.fractions())
 
+@dataclass(frozen=True)
+class _ImageGate:
+    """Source-row structure only; no observations or record identifiers."""
+    pivots: tuple
+    dependent: tuple
+    kernel: Kernel|None
+
+    def check(self,records):
+        if self.kernel is None:return
+        def coord(k,i):
+            v=records[k].value
+            return Q(v.numerators[i],v.denominator)
+        z=self.kernel.apply(Vector.from_values(coord(k,i) for k,i in self.pivots))
+        for v,(k,i) in zip(z.numerators,self.dependent,strict=True):
+            actual=records[k].value
+            if v*actual.denominator!=actual.numerators[i]*z.denominator:
+                raise ValueError("inconsistent source record")
+
+
+def _compile_image_gate(facts,n,old,new):
+    """Old rows first. Check only new dependent rows, conditional on old consistency."""
+    labelled=tuple((k,i,r) for k in old+new for i,r in enumerate(facts[k].matrix))
+    old_width=sum(len(facts[k].matrix) for k in old)
+    echelon={};indices=[];dependent=[]
+    for i,(_,_,r0) in enumerate(labelled):
+        r=list(r0)
+        for j,b in sorted(echelon.items()):
+            c=r[j]
+            if c:r=[v-c*w for v,w in zip(r,b,strict=True)]
+        j=next((j for j,v in enumerate(r) if v),None)
+        if j is None:
+            if i>=old_width:dependent.append(i)
+        else:
+            c=r[j];echelon[j]=tuple(v/c for v in r);indices.append(i)
+    pivots=tuple(labelled[i][:2] for i in indices)
+    deps=tuple(labelled[i][:2] for i in dependent)
+    if not deps:return _ImageGate(pivots,(),None)
+    S=tuple(labelled[i][2] for i in indices);T=tuple(labelled[i][2] for i in dependent)
+    d=decoder(S,T,n)
+    if tuple(tuple(sum((c*r[j] for c,r in zip(a,S,strict=True)),Q(0))
+                   for j in range(n)) for a in d)!=T:
+        raise RuntimeError("image gate factorization")
+    return _ImageGate(pivots,deps,Kernel.compile(d,len(S)))
+
+
 class Network:
     """Compile declarations once. Facts are named, materialized typed views.
 
@@ -102,6 +150,7 @@ class Network:
                     raise RuntimeError("operator factorization")
                 kernels[r.name]=Kernel.compile(d,len(a))
         self.masks=MappingProxyType(masks);self.kernels=MappingProxyType(kernels)
+        self._image_gates=OrderedDict();self._gate_facts=self.facts
 
     def mask(self,labels):
         b=0
@@ -183,22 +232,32 @@ class Network:
             raise RuntimeError("purpose factorization")
         return Kernel.compile(d,len(a)).apply(_vec(records,labels))
 
-    def validate(self,records,record):
-        """Joint exact image consistency (not authentication)."""
+    def _gate(self,old,new):
+        if self.facts is not self._gate_facts:
+            raise ValueError("network declarations changed; recompile")
+        key=(tuple(sorted(old)),tuple(sorted(new)))
+        g=self._image_gates.get(key)
+        if g is None:
+            g=_compile_image_gate(self.facts,self.n,*key)
+            self._image_gates[key]=g
+            if len(self._image_gates)>MAX_IMAGE_GATES:self._image_gates.popitem(last=False)
+        else:self._image_gates.move_to_end(key)
+        return g
+
+    def _typed_records(self,records,record):
         if type(record) is not str or not record:raise ValueError("record id required")
         for k,x in records.items():
             if k not in self.facts or type(x) is not Encoded or x.view!=self.facts[k] or x.record!=record:
                 raise ValueError("typed record mismatch")
-        labels=tuple(sorted(records));a=_stack(self.facts,labels)
-        y=_vec(records,labels)
-        d=decoder(a,a,self.n)
-        if Kernel.compile(d,len(a)).apply(y).fractions()!=y.fractions():
-            raise ValueError("inconsistent source record")
 
-    def apply(self,name,records,record,read):
-        """Atomic one-recipe execution; external read returns actual Encoded data."""
+    def validate(self,records,record):
+        """Joint exact image consistency (not authentication); cached equations only."""
+        self._typed_records(records,record)
+        self._gate((),records).check(records)
+
+    def _apply_checked(self,name,records,record,read):
+        """Private continuation of a checked, owned record snapshot."""
         r=self.recipes[name]
-        self.validate(records,record)
         if any(k not in records for k in r.needs):raise ValueError("missing materialized prerequisites")
         if r.kind=="compute":
             flat=self.kernels[name].apply(_vec(records,r.needs)).fractions()
@@ -210,12 +269,32 @@ class Network:
             supplied=read(name,r.gives,record)
             if supplied is None:raise Unavailable(name)
             if not isinstance(supplied,dict) or set(supplied)!=set(r.gives):raise ValueError("incomplete actual read")
+            supplied=dict(supplied)
+            self._typed_records(supplied,record)
         for k,x in supplied.items():
             if k in records and (type(x) is not Encoded or x.view!=records[k].view or x.record!=record or
                                  x.value.fractions()!=records[k].value.fractions()):
                 raise ValueError("changed retained fact")
-        result=dict(records);result.update(supplied);self.validate(result,record)
+        result=dict(records);result.update(supplied)
+        if r.kind=="read":
+            self._gate(records,set(supplied)-records.keys()).check(result)
+        # Compute recipes were exactly factored at construction. A common
+        # source of the old record is also a source of every computed output.
         return result
+
+    def apply(self,name,records,record,read):
+        """Atomic public one-recipe call; validate any supplied initial snapshot."""
+        records=dict(records);self.validate(records,record)
+        return self._apply_checked(name,records,record,read)
+
+    def execute_order(self,order,records,record,read):
+        """Execute a declared plan once, validating initial and new actual data.
+        No cost-optimality assertion: order is supplied by caller (normally plan()).
+        On exception, no partial result is returned; resolve() supports fallback.
+        """
+        records=dict(records);self.validate(records,record)
+        for name in order:records=self._apply_checked(name,records,record,read)
+        return records
 
     def resolve(self,goals,records,record,read,*,disabled=(),max_states=MAX_STATES):
         """Optimal conditional suffix after explicit unavailable recipe; no invented data.
@@ -229,7 +308,7 @@ class Network:
             explored+=p.explored
             if p.status!="PASS":return p.status,records,tuple(executed),tuple(failed),cost,explored
             for k in p.order:
-                try:records=self.apply(k,records,record,read)
+                try:records=self._apply_checked(k,records,record,read)
                 except Unavailable:
                     block.add(k);failed.append(k);break
                 executed.append(k);cost+=self.recipes[k].cost

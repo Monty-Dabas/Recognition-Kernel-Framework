@@ -1,0 +1,116 @@
+{
+  "datasets": {
+    "climate": {
+      "newest_change": {
+        "direct_raw_batch_ns": 42070,
+        "full_cache_batch_ns": 6555571,
+        "full_cache_cold_one_ns": 480346,
+        "full_cache_over_native": 1.666741500358744,
+        "legacy_batch_ns": 40735826,
+        "legacy_over_native": 10.357006543837713,
+        "native_batch_ns": 3933166,
+        "native_cold_one_ns": 120945
+      },
+      "rolling_four": {
+        "direct_raw_batch_ns": 322609,
+        "full_cache_batch_ns": 31998680,
+        "full_cache_cold_one_ns": 30617589,
+        "full_cache_over_native": 3.03196045554053,
+        "legacy_batch_ns": 1434852487,
+        "legacy_over_native": 135.9561081931499,
+        "native_batch_ns": 10553792,
+        "native_cold_one_ns": 285928
+      }
+    },
+    "energy": {
+      "newest_change": {
+        "direct_raw_batch_ns": 53302,
+        "full_cache_batch_ns": 6864382,
+        "full_cache_cold_one_ns": 1149758,
+        "full_cache_over_native": 1.866546116541154,
+        "legacy_batch_ns": 39868929,
+        "legacy_over_native": 10.841062545121323,
+        "native_batch_ns": 3677585,
+        "native_cold_one_ns": 1277733
+      },
+      "rolling_four": {
+        "direct_raw_batch_ns": 414394,
+        "full_cache_batch_ns": 24146834,
+        "full_cache_cold_one_ns": 24349211,
+        "full_cache_over_native": 1.7189681649491817,
+        "legacy_batch_ns": 863663151,
+        "legacy_over_native": 61.48257207585466,
+        "native_batch_ns": 14047284,
+        "native_cold_one_ns": 1011168
+      }
+    },
+    "environment": {
+      "newest_change": {
+        "direct_raw_batch_ns": 34236,
+        "full_cache_batch_ns": 3233607,
+        "full_cache_cold_one_ns": 1097746,
+        "full_cache_over_native": 0.9101729679551467,
+        "legacy_batch_ns": 27607096,
+        "legacy_over_native": 7.7706513200097165,
+        "native_batch_ns": 3552739,
+        "native_cold_one_ns": 153557
+      },
+      "rolling_four": {
+        "direct_raw_batch_ns": 793014,
+        "full_cache_batch_ns": 34577382,
+        "full_cache_cold_one_ns": 21611386,
+        "full_cache_over_native": 2.9319076072228407,
+        "legacy_batch_ns": 1236839307,
+        "legacy_over_native": 104.87487378615091,
+        "native_batch_ns": 11793476,
+        "native_cold_one_ns": 269662
+      }
+    },
+    "financial_market": {
+      "newest_change": {
+        "direct_raw_batch_ns": 45694,
+        "full_cache_batch_ns": 3354761,
+        "full_cache_cold_one_ns": 467718,
+        "full_cache_over_native": 2.09802771344966,
+        "legacy_batch_ns": 21512687,
+        "legacy_over_native": 13.45377912667049,
+        "native_batch_ns": 1599007,
+        "native_cold_one_ns": 124576
+      },
+      "rolling_four": {
+        "direct_raw_batch_ns": 326876,
+        "full_cache_batch_ns": 18577390,
+        "full_cache_cold_one_ns": 16372957,
+        "full_cache_over_native": 3.2909267315177786,
+        "legacy_batch_ns": 867720194,
+        "legacy_over_native": 153.7139276245152,
+        "native_batch_ns": 5645033,
+        "native_cold_one_ns": 285743
+      }
+    },
+    "supply_chain": {
+      "newest_change": {
+        "direct_raw_batch_ns": 35568,
+        "full_cache_batch_ns": 3535042,
+        "full_cache_cold_one_ns": 683833,
+        "full_cache_over_native": 2.1191861702414645,
+        "legacy_batch_ns": 19333149,
+        "legacy_over_native": 11.589831744012546,
+        "native_batch_ns": 1668113,
+        "native_cold_one_ns": 119681
+      },
+      "rolling_four": {
+        "direct_raw_batch_ns": 285652,
+        "full_cache_batch_ns": 38338879,
+        "full_cache_cold_one_ns": 16173205,
+        "full_cache_over_native": 5.821205568356981,
+        "legacy_batch_ns": 975352952,
+        "legacy_over_native": 148.09327198366492,
+        "native_batch_ns": 6586072,
+        "native_cold_one_ns": 277753
+      }
+    }
+  },
+  "python": "3.12.16",
+  "scope": "local median 3 for warm batch; cold one record separately; plan and encoders excluded; full record+callback trace matched; raw direct targets only"
+}

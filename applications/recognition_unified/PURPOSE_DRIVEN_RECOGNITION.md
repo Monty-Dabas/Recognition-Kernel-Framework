@@ -1,5 +1,7 @@
 # PDRC v0.1 — Purpose-driven typed operator-network synthesis
 
+**Current runtime continuation:** [PDRC v0.2 incremental intrinsic execution](PURPOSE_EXECUTION.md) preserves this frozen v0.1 proof and task evidence while optimizing joint image validation on the existing Network. The timing records below remain historical.
+
 Monty · 1 January 2027 · proof and finite implementation
 
 Pinned parent [3b8e776](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/3b8e7766fb12964720481c4ed1be9ed0fa9a6775).

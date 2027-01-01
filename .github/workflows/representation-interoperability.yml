@@ -25,3 +25,5 @@ jobs:
       - run: python -OB -m applications.recognition_unified.purpose_network_replay --cache "${{ runner.temp }}/rip-source"
       - run: python -B -m applications.recognition_unified.threefold_replay --cache "${{ runner.temp }}/rkf-biological"
       - run: python -OB -m applications.recognition_unified.threefold_replay --cache "${{ runner.temp }}/rkf-biological"
+      - run: python -B -m applications.recognition_unified.purpose_execution_replay --cache "${{ runner.temp }}/rip-source"
+      - run: python -OB -m applications.recognition_unified.purpose_execution_replay --cache "${{ runner.temp }}/rip-source"

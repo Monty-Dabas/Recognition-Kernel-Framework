@@ -1,0 +1,127 @@
+{
+  "algebra": {
+    "cache_bound": 128,
+    "cache_eviction_patterns": 256,
+    "delta_rank_oracle_cases": 640,
+    "explicit_controls_and_record_reuse": 33,
+    "fallback_verified": true,
+    "full_image_rank_oracle_cases": 640,
+    "noncanonical_values_verified": true,
+    "perturbed_compatible_reads": 18,
+    "perturbed_refused_reads": 302,
+    "semantic_future_verified": true
+  },
+  "datasets": {
+    "climate": {
+      "eligible_windows": 533,
+      "selected_windows": 32,
+      "tasks": {
+        "newest_change": {
+          "actual_reads": 32,
+          "all_facts_and_trace_sha256": "ed06dccdf7fb1cd16b0143177301553998d83d58c095a17a7e3616af9285708a",
+          "declared_cost": 4,
+          "matched_records": 32,
+          "matched_scalar_facts": 128,
+          "target_sha256": "ea3f9811a1fc4b77032ff6eefdf785dd3cd9f889f6cd41f2a96d41809f65f342"
+        },
+        "rolling_four": {
+          "actual_reads": 32,
+          "all_facts_and_trace_sha256": "6293b2bf828646da64134451773fe2e79b9d8e70ae00cbfcacae72d3044f3cb8",
+          "declared_cost": 18,
+          "matched_records": 32,
+          "matched_scalar_facts": 416,
+          "target_sha256": "cee9179c331205ed4ca985e80491c57fa97ba7f30e8e383efa3d99c8a2db3c0e"
+        }
+      }
+    },
+    "energy": {
+      "eligible_windows": 1090,
+      "selected_windows": 32,
+      "tasks": {
+        "newest_change": {
+          "actual_reads": 32,
+          "all_facts_and_trace_sha256": "24b3e2d0e8f70eb63d6f448b436eb6a6f8214ef3de42f3c11fa6a8d02a3d5b34",
+          "declared_cost": 4,
+          "matched_records": 32,
+          "matched_scalar_facts": 128,
+          "target_sha256": "fcde84139a5845d58624e6a0eaefaa59821ff7f8cc36ecdbb0c0a2b6f14e7a88"
+        },
+        "rolling_four": {
+          "actual_reads": 32,
+          "all_facts_and_trace_sha256": "5bfb216a47ec1755224406d1c36eed763c1c6ef320bd8fd30d4045c6071f32e2",
+          "declared_cost": 18,
+          "matched_records": 32,
+          "matched_scalar_facts": 416,
+          "target_sha256": "4f0bcb9078b5ec683eb64a1b6403e5cfd94763c671f3b6a53248f15b462bdc32"
+        }
+      }
+    },
+    "environment": {
+      "eligible_windows": 1917,
+      "selected_windows": 32,
+      "tasks": {
+        "newest_change": {
+          "actual_reads": 32,
+          "all_facts_and_trace_sha256": "7bd8e3adf549068a1d68c1e973c899bae66b7e3c7db2795cebd24102a75ba8e2",
+          "declared_cost": 4,
+          "matched_records": 32,
+          "matched_scalar_facts": 128,
+          "target_sha256": "63f3dc238bcaab5d65423f33ce55244b757bef6bb78bd3ede2c09abc94f94c98"
+        },
+        "rolling_four": {
+          "actual_reads": 32,
+          "all_facts_and_trace_sha256": "20ec1495863571979c1ee70e46e3abf33ab4c8241625e0da9e7402678d95eff6",
+          "declared_cost": 18,
+          "matched_records": 32,
+          "matched_scalar_facts": 416,
+          "target_sha256": "468a8bc0184a8804320af0c4882ed78af3a19f0c854fe853cd433ee3c243fd94"
+        }
+      }
+    },
+    "financial_market": {
+      "eligible_windows": 1444,
+      "selected_windows": 32,
+      "tasks": {
+        "newest_change": {
+          "actual_reads": 32,
+          "all_facts_and_trace_sha256": "2b310705934320ac667f6167cbf32b22e7ba9f6d5b5285b8adc8916787a76d42",
+          "declared_cost": 4,
+          "matched_records": 32,
+          "matched_scalar_facts": 128,
+          "target_sha256": "c525d70f23332cc7be7758111c3f883245ad581ea381d7c3a34983f0a71dbca1"
+        },
+        "rolling_four": {
+          "actual_reads": 32,
+          "all_facts_and_trace_sha256": "dfefd0fb2e276db6c2462ea802c8a7b7d1c6048e8edf54ade4703c119bab4067",
+          "declared_cost": 18,
+          "matched_records": 32,
+          "matched_scalar_facts": 416,
+          "target_sha256": "173ef4812659d21f103bfcc5b402dbc72d281de61ab8d50e896196d555fd93f3"
+        }
+      }
+    },
+    "supply_chain": {
+      "eligible_windows": 742,
+      "selected_windows": 32,
+      "tasks": {
+        "newest_change": {
+          "actual_reads": 32,
+          "all_facts_and_trace_sha256": "b3b248bc916f84ca8e7e4f252847aef206d6083024e3b7961c406a3999b49dba",
+          "declared_cost": 4,
+          "matched_records": 32,
+          "matched_scalar_facts": 128,
+          "target_sha256": "41bc2a1490cae8588fb4463ea163dfa3683186021cdd66b92219af4d16169635"
+        },
+        "rolling_four": {
+          "actual_reads": 32,
+          "all_facts_and_trace_sha256": "f3922d8f63688f0a4891fa9485722a144973d6f2ebfacbb8952c3d61839f4241",
+          "declared_cost": 18,
+          "matched_records": 32,
+          "matched_scalar_facts": 416,
+          "target_sha256": "238c02525fe9e95ccb0543dec1875478b2aeaef7a30952d420def1a08276989e"
+        }
+      }
+    }
+  },
+  "schema": "PDRC-execution-0.2"
+}
