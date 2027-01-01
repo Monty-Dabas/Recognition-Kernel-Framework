@@ -1,0 +1,220 @@
+{
+  "algebra": {
+    "demand_plans": 6000,
+    "gain_cases": 999,
+    "generic_candidates": 1136,
+    "negative_controls": 8,
+    "read_traces": 48000,
+    "snapshot_controls": 1,
+    "tree_cases": 1056
+  },
+  "datasets": {
+    "breast_cancer": {
+      "archived_v06_full_outcome_match": true,
+      "cold_cache_stats": {
+        "0": {
+          "cached_columns": 0,
+          "cached_event_weights": 0,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 3575
+        },
+        "128": {
+          "cached_columns": 128,
+          "cached_event_weights": 2894,
+          "evictions": 718,
+          "hits": 2729,
+          "misses": 846
+        },
+        "512": {
+          "cached_columns": 398,
+          "cached_event_weights": 3456,
+          "evictions": 0,
+          "hits": 3177,
+          "misses": 398
+        },
+        "None": {
+          "cached_columns": 398,
+          "cached_event_weights": 3456,
+          "evictions": 0,
+          "hits": 3177,
+          "misses": 398
+        }
+      },
+      "dev": 142,
+      "exact_correct": 136,
+      "fit": 284,
+      "generic_root_candidate_checks": 165,
+      "leaf_count": 490,
+      "literal_demand_plans": 143,
+      "mask_payload_bytes_upper_bound": 6012,
+      "mass_order_reads": 625,
+      "matched_exact_scalar_probabilities": 286,
+      "menu_width": 165,
+      "probability_sha256": "fbed8f294f9d48c083b4bb638c159296a5cce87bf3b3e1cb7c06944b451b7830",
+      "read_trace_checks": 858,
+      "routing_sha256": "8d7896ffeb05fb16a11e40765bf536e0c6b12ac727629d34b9b27c843328fe9d",
+      "test": 143,
+      "tree_stats_checks": 75,
+      "trees": 25
+    },
+    "digits": {
+      "archived_v06_full_outcome_match": true,
+      "cold_cache_stats": {
+        "0": {
+          "cached_columns": 0,
+          "cached_event_weights": 0,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 11350
+        },
+        "128": {
+          "cached_columns": 128,
+          "cached_event_weights": 1491,
+          "evictions": 9604,
+          "hits": 1618,
+          "misses": 9732
+        },
+        "512": {
+          "cached_columns": 512,
+          "cached_event_weights": 5835,
+          "evictions": 5174,
+          "hits": 5664,
+          "misses": 5686
+        },
+        "None": {
+          "cached_columns": 2178,
+          "cached_event_weights": 10540,
+          "evictions": 0,
+          "hits": 9172,
+          "misses": 2178
+        }
+      },
+      "dev": 447,
+      "exact_correct": 426,
+      "fit": 896,
+      "generic_root_candidate_checks": 210,
+      "leaf_count": 2870,
+      "literal_demand_plans": 454,
+      "mask_payload_bytes_upper_bound": 24864,
+      "mass_order_reads": 3970,
+      "matched_exact_scalar_probabilities": 4540,
+      "menu_width": 212,
+      "probability_sha256": "c327f8dc154df677a353f3a2baeae6da7833d15c6f0568eef5dc232165009a76",
+      "read_trace_checks": 2724,
+      "routing_sha256": "88589e7bc7a97958098503c2b3d7418d980ff8f89be4bb4cc90eae3d3d1992a0",
+      "test": 454,
+      "tree_stats_checks": 75,
+      "trees": 25
+    },
+    "iris": {
+      "archived_v06_full_outcome_match": true,
+      "cold_cache_stats": {
+        "0": {
+          "cached_columns": 0,
+          "cached_event_weights": 0,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 975
+        },
+        "128": {
+          "cached_columns": 128,
+          "cached_event_weights": 803,
+          "evictions": 97,
+          "hits": 750,
+          "misses": 225
+        },
+        "512": {
+          "cached_columns": 200,
+          "cached_event_weights": 850,
+          "evictions": 0,
+          "hits": 775,
+          "misses": 200
+        },
+        "None": {
+          "cached_columns": 200,
+          "cached_event_weights": 850,
+          "evictions": 0,
+          "hits": 775,
+          "misses": 200
+        }
+      },
+      "dev": 36,
+      "exact_correct": 36,
+      "fit": 75,
+      "generic_root_candidate_checks": 22,
+      "leaf_count": 225,
+      "literal_demand_plans": 39,
+      "mask_payload_bytes_upper_bound": 250,
+      "mass_order_reads": 66,
+      "matched_exact_scalar_probabilities": 117,
+      "menu_width": 22,
+      "probability_sha256": "590dc03b82010f439b7a6c433a71579d4bb09b2838b9b29648af0f632def592c",
+      "read_trace_checks": 234,
+      "routing_sha256": "2d5b6d51f254fa1dc3f51fc34e24344ad7f8b99905b9ba81e40e0fb1696c0bac",
+      "test": 39,
+      "tree_stats_checks": 75,
+      "trees": 25
+    },
+    "wine": {
+      "archived_v06_full_outcome_match": true,
+      "cold_cache_stats": {
+        "0": {
+          "cached_columns": 0,
+          "cached_event_weights": 0,
+          "evictions": 0,
+          "hits": 0,
+          "misses": 1125
+        },
+        "128": {
+          "cached_columns": 128,
+          "cached_event_weights": 868,
+          "evictions": 156,
+          "hits": 841,
+          "misses": 284
+        },
+        "512": {
+          "cached_columns": 199,
+          "cached_event_weights": 1077,
+          "evictions": 0,
+          "hits": 926,
+          "misses": 199
+        },
+        "None": {
+          "cached_columns": 199,
+          "cached_event_weights": 1077,
+          "evictions": 0,
+          "hits": 926,
+          "misses": 199
+        }
+      },
+      "dev": 45,
+      "exact_correct": 44,
+      "fit": 88,
+      "generic_root_candidate_checks": 97,
+      "leaf_count": 268,
+      "literal_demand_plans": 45,
+      "mask_payload_bytes_upper_bound": 1100,
+      "mass_order_reads": 198,
+      "matched_exact_scalar_probabilities": 135,
+      "menu_width": 97,
+      "probability_sha256": "88d055dfc5cb3c37d318eb1a20166ad2a94e0af32965a119f2086e4621ee5a30",
+      "read_trace_checks": 270,
+      "routing_sha256": "dbe42e2b1f23b9c61998d9ea1b50d5f245f507fe5990bfab56d8c70bf4427e7b",
+      "test": 45,
+      "tree_stats_checks": 75,
+      "trees": 25
+    }
+  },
+  "ngre_pin": "3ac5411ea0bc73a68993d86b41495d4447d98322",
+  "ngre_solver_blob": "38125862e060e391aa1ae212b6083c66dd57afd1",
+  "nrle_base": "0561b1391fc2c5a4eff57e927d478c589895c450",
+  "nrle_source_blobs": {
+    "intrinsic_exponential_memory.py": "5c89428ed5b0a1352bd6767e549d314fc515cc8e",
+    "intrinsic_exponential_memory_certificate.json": "d60eb3106291a9ebd4d1fed533868012583e3fe2",
+    "intrinsic_exponential_memory_replay.py": "56a3ff2d26b5e0d6a8df36ae904e50ffe1f16e58",
+    "native_curvature_learning.py": "974c094fa17caa16719883dcb3dc85eb4bae3d7e",
+    "native_exponential_learning_certificate.json": "59c0156b339904500749c9374bca0be555d92208"
+  },
+  "schema": "NGRE-NRLE-v06-LAZY-BRIDGE"
+}

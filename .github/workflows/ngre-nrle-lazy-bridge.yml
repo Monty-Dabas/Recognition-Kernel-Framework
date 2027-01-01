@@ -1,0 +1,49 @@
+name: NGRE NRLE v0.6 lazy exact bridge (experimental)
+on:
+  push:
+    branches:
+      - 'research/ngre-nrle06-lazy-bridge-2027-01-01'
+    paths:
+      - 'applications/recognition_unified/ngre_nrle*'
+      - 'applications/recognition_unified/NGRE_NRLE*'
+      - '.github/workflows/ngre-nrle-lazy-bridge.yml'
+  pull_request:
+    paths:
+      - 'applications/recognition_unified/ngre_nrle*'
+      - 'applications/recognition_unified/NGRE_NRLE*'
+      - '.github/workflows/ngre-nrle-lazy-bridge.yml'
+permissions:
+  contents: read
+jobs:
+  algebra:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 3ac5411ea0bc73a68993d86b41495d4447d98322
+          path: ngre-control
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r applications/recognition_unified/learning_requirements.txt
+      - run: python -B applications/recognition_unified/ngre_nrle_bridge_replay.py --ngre-source ngre-control/applications/recognition_unified --algebra-only
+      - run: python -OB applications/recognition_unified/ngre_nrle_bridge_replay.py --ngre-source ngre-control/applications/recognition_unified --algebra-only
+  archived-v06-exact:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          ref: 3ac5411ea0bc73a68993d86b41495d4447d98322
+          path: ngre-control
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r applications/recognition_unified/learning_requirements.txt
+      - run: python -B applications/recognition_unified/ngre_nrle_bridge_replay.py --ngre-source ngre-control/applications/recognition_unified --check

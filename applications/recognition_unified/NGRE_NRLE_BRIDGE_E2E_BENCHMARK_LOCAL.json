@@ -1,0 +1,70 @@
+{
+  "datasets": {
+    "breast_cancer": {
+      "512": {
+        "cold_ms": 43.046947,
+        "warm_ms": 88.207617
+      },
+      "None": {
+        "cold_ms": 57.221802,
+        "warm_ms": 40.6663
+      },
+      "ordinary_full_exact_bank": {
+        "compile_ms": 4.796843,
+        "different_service": "full endpoint probability bank already retained; no demand source-read trace",
+        "warm_query_ms": 0.968261
+      },
+      "v06_demand_end_to_end_ms": 114.600436
+    },
+    "digits": {
+      "512": {
+        "cold_ms": 363.92993,
+        "warm_ms": 317.537108
+      },
+      "None": {
+        "cold_ms": 169.737648,
+        "warm_ms": 80.265865
+      },
+      "ordinary_full_exact_bank": {
+        "compile_ms": 52.670205,
+        "different_service": "full endpoint probability bank already retained; no demand source-read trace",
+        "warm_query_ms": 8.3196
+      },
+      "v06_demand_end_to_end_ms": 1032.965579
+    },
+    "iris": {
+      "512": {
+        "cold_ms": 7.667627,
+        "warm_ms": 2.074775
+      },
+      "None": {
+        "cold_ms": 6.67872,
+        "warm_ms": 1.652993
+      },
+      "ordinary_full_exact_bank": {
+        "compile_ms": 2.70343,
+        "different_service": "full endpoint probability bank already retained; no demand source-read trace",
+        "warm_query_ms": 0.248321
+      },
+      "v06_demand_end_to_end_ms": 23.046605
+    },
+    "wine": {
+      "512": {
+        "cold_ms": 10.294282,
+        "warm_ms": 5.82312
+      },
+      "None": {
+        "cold_ms": 9.137994,
+        "warm_ms": 5.911636
+      },
+      "ordinary_full_exact_bank": {
+        "compile_ms": 1.895987,
+        "different_service": "full endpoint probability bank already retained; no demand source-read trace",
+        "warm_query_ms": 0.304739
+      },
+      "v06_demand_end_to_end_ms": 25.467104
+    }
+  },
+  "notes": "same exact demand read service incl plan, label callback and gate; local in-memory callbacks; medians three; full endpoint argmax is a different service",
+  "python": "3.12.16"
+}
