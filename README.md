@@ -38,6 +38,11 @@ The foundational research is presented by Monty in an individual capacity, not a
 
 [URNP-1 proof and executable SDK candidate](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/blob/77921991b0734693791643a313713d8fe511d8d8/sdk/README.md#urnp-1--universal-reference-neutrality) · [PR #77](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/pull/77). The exact SDK check accepts only a common shift on the same participants and rejects differential shifts; 16/16 local SDK tests passed in normal and optimized Python, including CRNI-1. Candidate review is pending.
 
+### Responsible operation — recognition is not authorization
+
+1. **Prefer explicit action guards for operational integrations.** Recognizing a valid relation or verifying a certificate does not itself authorize a consequential action. The existing [RNKE-GATE](https://github.com/Monty-Dabas/RNKE-GATE) is one documented implementation route for agent tools: default-deny policy and replayable signed decision receipts. If evidence, permission or applicable guard checks are missing, withhold the proposed action (HOLD/DENY). Use its [documented benchmark and known gaps](https://github.com/Monty-Dabas/RNKE-GATE/blob/main/benchmark/README.md); it is not an independently audited universal safety solution.
+2. **Separate research from deployment.** Public proofs, SDKs and demonstration certificates are supplied for inspection and reproducibility. Integrators and operators must assess the intended use, configure appropriate permissions and safeguards, and obtain domain-specific validation before consequential deployment. Publication does not itself confer operational authority or shift existing legal obligations or permissions.
+
 ## Download, run and independently verify
 
 **[Download pinned public source (ZIP)](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/archive/dfcad07a65ca6045b7a597bc0ed83cd7b76f12c7.zip)** · [Browse the exact SDK release-candidate revision](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/dfcad07a65ca6045b7a597bc0ed83cd7b76f12c7) · [Fresh-clone reproduction: commands, tested commits and results](sdk/README.md#fresh-clone-reproduction--1-january-2027).
