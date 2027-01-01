@@ -123,6 +123,103 @@ are mandatory, wall-clock timings are machine/load dependent. No old evidence
 is overwritten. [Performance audit](PERFORMANCE_AUDIT.md) includes positive and
 adverse measurements, including the earlier three-prime pilot.
 
+## Fresh-clone reproduction — 1 January 2027
+
+**Result:** an assistant-run external-style reproduction started in a new
+temporary directory from the public AI repository's AGENTS.md and followed
+the documented links, with no previous local source tree, private files,
+credentials, device or service access used for execution. All five shallow
+public checkouts were clean after testing. This is a reproducible local
+review, not a claim of independent third-party or laboratory validation.
+
+| Public checkout | Actual tested HEAD |
+| --- | --- |
+| [Artificial-intelligence](https://github.com/Monty-Dabas/Artificial-intelligence/tree/be6a2cef3fac716bb4eda9f6605993afa6fb9567) | `be6a2cef3fac716bb4eda9f6605993afa6fb9567` |
+| [Recognition-Kernel-Framework](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/3fb745e1a9cef60464ff0702d054dc67a6c0610a) | `3fb745e1a9cef60464ff0702d054dc67a6c0610a` |
+| [Publications](https://github.com/Monty-Dabas/Publications/tree/0dba845cd57f72d4b8758bbdcb153f9aca7e140d) | `0dba845cd57f72d4b8758bbdcb153f9aca7e140d` |
+| [IEL-Information-Entropy-Ledger](https://github.com/Monty-Dabas/IEL-Information-Entropy-Ledger/tree/4593e2d4f1bea4917dc2f7e48eab090454c8a35d) | `4593e2d4f1bea4917dc2f7e48eab090454c8a35d` |
+| [quantum-classical-provisional](https://github.com/Monty-Dabas/quantum-classical-provisional/tree/e963c1ca2a1796e1f0179d5657be0697f0b8cd94) | `e963c1ca2a1796e1f0179d5657be0697f0b8cd94` |
+
+The SDK ran on CPython 3.12.16: **10/10 pinned core source files verified;
+10/10 SDK tests in each of normal and optimized modes.** A 32,869-byte local
+wheel was built offline with preinstalled build tools, installed with
+`--no-index --no-deps` into a fresh virtual environment, and imported outside
+the repository. The documented instrument example returned exactly
+`Fraction(23, 10)`, while mismatched units and binary float observations
+were refused. No package was uploaded or redistributed. The SDK manifest
+source revision is independently recorded as
+`cf0b368ff476c187e0c45db598b3f78c9ce4ad05`, not the checkout HEAD.
+
+| Public application check | Actual result |
+| --- | --- |
+| AI repository portable application replay | 15 challenges, 30 examples, 30 reversals, 30 missing inputs refused; 90 transitions |
+| AI → IEL → canonical engine | 4/4 tests per normal and optimized Python, including blind/authority/missing checkout controls |
+| Quantum calculator direct shared-engine example | ideal Bell `ZZ=1` after `hh`; 3 exact expectation requests; retained rank 3; no QPU |
+| IoT reference demonstrator | 7/7 local tests; 12 synthetic frames, 9 exact readouts, retained rank 2; local HTML generated, no hardware |
+| Publications | foundation/representation source links inspected; no claim that all proofs were independently replayed |
+
+The [unmodified quick-benchmark JSON](fresh_clone_quick_benchmark_20270101.json)
+records 3 samples per arm, matched exact outputs and adverse cases.
+For 8 records with a 32-action signed-permutation word, including compilation,
+median forward versus SDK fixed-word time was 2.737 ms versus 0.498 ms
+(5.50× faster). The mixed-rational 12-action case instead took 0.420 ms
+forward versus 0.757 ms fixed-word; precompiled transfer also outperformed
+SDK readout in this run (0.147 versus 0.369 ms). These local timings are not
+universal performance claims or substitutes for physical evaluation.
+
+### Repeat from public GitHub checkouts
+
+To test only the SDK, clone Recognition-Kernel-Framework and run the SDK
+commands above. To repeat the cross-repository route, clone all five below
+in a **new directory** (Python 3.12; no runtime SDK dependencies):
+
+```sh
+mkdir rkf-fresh-review && cd rkf-fresh-review
+for repo in Artificial-intelligence Recognition-Kernel-Framework Publications \
+  IEL-Information-Entropy-Ledger quantum-classical-provisional; do
+  git clone --depth=1 "https://github.com/Monty-Dabas/${repo}.git"
+  git -C "$repo" rev-parse HEAD
+done
+ROOT="$(pwd)"
+```
+
+For the historical run exactly, fetch each listed tested SHA from its own
+remote (`git -C <repo> fetch --depth=1 origin <SHA>` followed by
+`git -C <repo> checkout --detach FETCH_HEAD`), rather than assuming current
+HEAD is identical. Preserve the source-pin checks; do not weaken them for
+a later incompatible checkout.
+
+```sh
+cd "$ROOT/Recognition-Kernel-Framework"
+python3.12 -B -c 'import recognition_sdk as s; print(s.__version__, s.verify_engine_sources())'
+python3.12 -B -m unittest discover -s sdk -p test_sdk.py
+python3.12 -OB -m unittest discover -s sdk -p test_sdk.py
+python3.12 -B -m sdk.benchmark --quick --repeats 3
+
+cd "$ROOT/Artificial-intelligence"
+python3.12 -IB global_applications.py
+export AI_TRUST_ADAPTIVE_IEL_ROOT="$ROOT/IEL-Information-Entropy-Ledger"
+export AI_TRUST_RKF_ROOT="$ROOT/Recognition-Kernel-Framework"
+python3.12 -B -m unittest ai_trust_enablement.evidence_planning_suite -v
+python3.12 -OB -m unittest ai_trust_enablement.evidence_planning_suite -v
+
+cd "$ROOT/quantum-classical-provisional"
+python3.12 -B -m native_relational_qc.adaptive_bell_memory \
+  --rkf-checkout "$ROOT/Recognition-Kernel-Framework" --seed ZZ --prepared "" --future hh
+
+cd "$ROOT/Recognition-Kernel-Framework"
+python3.12 -B -m unittest applications.iot_demonstrator.test_readout
+python3.12 -B -m applications.iot_demonstrator.readout --demo --html "$ROOT/iot-panel.html"
+```
+
+Use the local review-wheel instructions above to reproduce packaging; output
+the wheel and venv outside the checkout if preserving a clean Git worktree.
+Execute offline in an isolated environment without secrets; no live model,
+sensor, financial transaction, service or physical actuation is required.
+Record actual checkout commits, outputs and refusal controls. A later source
+revision or different machine may give a different result; negative results
+are welcome.
+
 ## Rights and scope
 
 See the repository's [Patent Notice](../PATENT_NOTICE.md), [Public Review Notice](../NOTICE.md)

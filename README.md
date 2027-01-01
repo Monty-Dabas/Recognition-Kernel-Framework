@@ -18,6 +18,8 @@ Our research perspective is that even the reality we observe is encountered thro
 
 **Developer quickstart:** [Recognition Kernel SDK 1.0.0rc1](sdk/README.md) is the documented, buildable release-candidate interface to the pinned existing engine. See the [matched exact performance audit](sdk/PERFORMANCE_AUDIT.md) and its raw timing record, including retained negative cases. No new mathematical layer or application representation is introduced. [All 19 public repositories and runnable representations](PUBLIC_REPOSITORY_MAP.md) · [application-by-application SDK migration audit](sdk/APPLICATION_MIGRATION_AUDIT.md).
 
+**Fresh public-clone reproduction — 1 January 2027:** the assistant followed AI's AGENTS.md into five new public checkouts. All ten pinned SDK source files verified; SDK 10/10 tests in normal and optimized Python, offline wheel install outside the checkout, AI→IEL→kernel 4/4 tests in each mode, exact ideal quantum example and IoT 7/7 local tests passed. The 32-action exact synthetic word benchmark measured 2.737 ms forward versus 0.498 ms SDK (5.50×), with slower controls retained. [Run it yourself: exact tested revisions, commands and raw timings](sdk/README.md#fresh-clone-reproduction--1-january-2027). Assistant-run public-source reproduction only; not third-party or laboratory validation.
+
 The Unified Recognition Engine (URE) is the computational core of the framework. Its purpose is to recognize what information matters to a task, acquire it when needed, retain what future responses require, and produce a result with a checkable evidence boundary.
 
 | Responsibility | Engineering function |
