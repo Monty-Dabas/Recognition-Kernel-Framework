@@ -14,6 +14,12 @@ Our research perspective is that even the reality we observe is encountered thro
 
 **Archive and citation:** [1 January 2027 version DOI](https://doi.org/10.5281/zenodo.25860763) · [all archived versions (concept DOI)](https://doi.org/10.5281/zenodo.21760118) · [exact source and provenance](RESEARCH_PROVENANCE.md) · [citation metadata](CITATION.cff). The DOI identifies main commit `57bed2e7fdeded885a25fb003c061d949593c1f2` and separately archived exact changed files from draft PRs #54 and #61, not a merged release of those branches or later work. The [mathematical research collection](https://doi.org/10.5281/zenodo.25860692) is separately versioned. The previous [30 December archive](https://doi.org/10.5281/zenodo.25800773) remains independently citable.
 
+## Download, run and independently verify
+
+**[Download pinned public source (ZIP)](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/archive/dfcad07a65ca6045b7a597bc0ed83cd7b76f12c7.zip)** · [Browse the exact SDK release-candidate revision](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/dfcad07a65ca6045b7a597bc0ed83cd7b76f12c7) · [Fresh-clone reproduction: commands, tested commits and results](sdk/README.md#fresh-clone-reproduction--1-january-2027).
+
+The ZIP is the public repository source at the merged SDK revision, not a prebuilt wheel or a PyPI publication. For the documented Python 3.12 tests, benchmark and optional offline wheel build, follow the [SDK guide](sdk/README.md). No private data, credentials or proprietary runtime service is required for these local checks. Inspect the [original matched raw timing samples](sdk/performance_benchmark.json) and [fresh-clone raw measurements](sdk/fresh_clone_quick_benchmark_20270101.json); report confirming and adverse results via [GitHub Issues](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/issues). Existing notices and rights remain unchanged.
+
 ## The Recognition Kernel Engine
 
 **Developer quickstart:** [Recognition Kernel SDK 1.0.0rc1](sdk/README.md) is the documented, buildable release-candidate interface to the pinned existing engine. See the [matched exact performance audit](sdk/PERFORMANCE_AUDIT.md) and its raw timing record, including retained negative cases. No new mathematical layer or application representation is introduced. [All 19 public repositories and runnable representations](PUBLIC_REPOSITORY_MAP.md) · [application-by-application SDK migration audit](sdk/APPLICATION_MIGRATION_AUDIT.md).
