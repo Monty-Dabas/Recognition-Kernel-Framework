@@ -87,6 +87,8 @@ The technology stack connects twelve architectural capabilities: adaptive recogn
 
 ## Flagship applications — recognition before commitment
 
+**[Recognition Energy Economy (REE)](applications/recognition_energy_economy/README.md) — global energy application.** A cross-repository exact energy-cost programme joins adaptive acquisition, complementary memory, EMK, Recognition AI, C-IEL, Equilibria and Relational Internet: preserve the same useful service and security, count shared work once, then test whether added overhead is smaller than avoided work. Exact finite certificates, matched conventional baselines, offline paired interval tool and six hardware benchmark lanes; physical joules and global savings remain experimental targets.
+
 **[30 December — Global Application Upgrade II](applications/recognition_ops/PHASE2_ADAPTIVE_RECOGNITION.md).** An additive exact adaptive-evidence planner exercises the existing 30 operational contracts across 15 domains. The finite synthetic two-scenario fixtures match the exhaustive fixed-bank oracle; 30 vs 60 declared unit-cost acquisitions against an intentionally redundant acquire-all bank. An eight-scenario sum-contract fixture gives adaptive worst cost 2 vs fixed 3. No field saving, automatic release or matched-optimizer advantage is established.
 
 **Trust is computable.** The framework now connects evidence, decision, complementary memory and adaptive observation: what must be recognized, which missing information matters, how much must be retained, and when the available evidence is sufficient. This is the current application-led reading route.
