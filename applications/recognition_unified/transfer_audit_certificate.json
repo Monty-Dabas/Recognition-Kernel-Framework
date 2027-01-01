@@ -1,0 +1,33 @@
+{
+  "coordinate": {
+    "bell_banks": 511,
+    "bell_rank_sha256": "13ed19de7d4d64cecf1ccdd4cfc7cce7d0254c13f140edb6272fa7e66470aabc",
+    "bell_response_sha256": "c5c390ef1e7ba2ba314528c5e3d81afda68c0a3a5c9dfb35a8827e295e72909a",
+    "bell_word_scalar_checks": 1080,
+    "fallback_controls": 5,
+    "generic_exact_purpose_matches": 48,
+    "zero_rank": true
+  },
+  "schema": "RKF-transfer-audit-1",
+  "spectral": {
+    "hidden_return_squared": "1",
+    "retained_moment_collision": true,
+    "same_projection_verdicts": [
+      "FAIL",
+      "PASS"
+    ]
+  },
+  "three_prime": {
+    "certified_fail": 227,
+    "certified_pass": 261,
+    "collision_controls": 2,
+    "fallback": 12,
+    "independent_cases": 500,
+    "modulus": 281170132523303,
+    "primes": [
+      65521,
+      65519,
+      65497
+    ]
+  }
+}
