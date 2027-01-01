@@ -1,10 +1,10 @@
-# Recognition Kernel SDK — 1.0.0rc1
+# Recognition Kernel SDK — 1.0.0rc2
 
 **Monty · Celextrix** | Scoped stable-interface release candidate
 
 One documented Python interface to the existing exact finite Recognition
-Kernel. No replacement engine, new theorem, implicit numerical approximation,
-data ingestion service, or new certificate. The ten canonical engine files are
+Kernel. No replacement engine, new cryptographic primitive, implicit numerical approximation,
+data ingestion service, or cryptographic security certificate. The ten canonical engine files are
 byte-pinned in `recognition_sdk/engine_sources.json`; their prior evidence and
 application integrations are unchanged. The SDK is a source-review release
 candidate, not a published PyPI release or a commitment to support arbitrary
@@ -52,6 +52,7 @@ test; all other sources keep the existing general decoder/consistency gates.
 | `box_read, bound_gate` | Existing sharp rectangular bounds and PASS/HOLD/FAIL threshold contract |
 | `Sample, prepare_spectral, compile_spectral_bank` | Existing exact finite spectral preparation and independent bank |
 | `compile_word_readout` | Opt-in exact pullback for a fixed declared future action word, scoped below |
+| `CryptoReferenceContract, compare_crypto_reference` | Offline exact comparison of declared public security boundary and protected bytes; not a security verdict |
 | `verify_engine_sources` | Compare the ten original public engine files to the bundled SHA-256 manifest |
 
 The SDK exports the existing core objects, not renamed mathematical variants.
@@ -63,6 +64,90 @@ compiled objects are not part of this compatibility promise. Core limits
 and compiled objects are trusted in-process Python objects, not safe
 deserialization formats for untrusted declarations. Resource limits beyond the
 core and SDK caps remain the caller's responsibility.
+
+## Cryptographic safety under a non-operative reference shift
+
+**Existing cryptography remains as safe as before under a purely descriptive
+reference shift.** The Recognition Kernel reference is not a cryptocurrency
+transaction, a key change, an algorithm replacement or a consensus upgrade.
+
+### CRNI-1 — exact conditional non-interference theorem
+
+Fix a security experiment G, security parameter, initial state distribution,
+key generation, randomness law, transition/verification rules, implementation
+(including observable side channels), encoded public inputs, and an adversary
+class and resource budget. Let R_c be a common change of reference on the
+descriptive coordinates only. Assume R_c does not alter any of those fixed
+elements, including the adversary's accessible information. Define G_c by
+adding this descriptive reference, not by changing the cryptographic machine.
+
+**Claim:** for every admissible adversary A and measurable winning event W,
+
+$$
+\Pr[G_c^A \in W]=\Pr[G_0^A \in W],\qquad
+\Delta_{\mathrm{security}}(A,c)=0.
+$$
+
+**Proof.** Couple the two experiments with the same initial state, keys and
+random tapes for both the experiment and A. At round zero the cryptographic
+states and adversary observations agree by hypothesis. If they agree through
+round t, A receives identical observations and uses the same random tape,
+so it chooses the same next action; the unchanged transition and observation
+rules produce the same next state and observations. Induction gives equal
+complete transcripts and winning bits on every coupled execution, hence equal
+probabilities. The coupling also preserves adaptive queries, stopping decisions
+and any resource bounds included in the experiment. Applying the equality to
+each of the games in an indistinguishability definition preserves the
+difference of their winning probabilities. Thus every security bound already
+established in the fixed model carries over unchanged. QED.
+
+This is an exact preservation theorem, not a new proof of the hardness
+assumptions of existing cryptography, not proof that every cryptocurrency is
+safe, and not protection against a new attack or previously unmodeled leakage.
+If absolute coordinates are encoded into a signed message, a reference change
+may change those bytes. If it changes available algorithms or adversary
+capability, the theorem's premise also fails. Such transitions require separate
+security analysis and authorization. No funds or production systems are involved.
+
+### SDK executable boundary
+
+The offline SDK compares the **actual supplied public protected bytes** and
+seven caller-declared public descriptors. It reports DECLARED_MATCH only if all
+eight comparisons agree, otherwise MISMATCH and field names. A match is not
+an audit of descriptor truth or completeness, executable identity, hidden
+state, side channels, keys or randomness. It does not establish the universal
+premise of CRNI-1 by testing a finite transcript. Do not provide private keys,
+credentials or live transaction data; do not use this result to authorize
+a transaction, security decision or deployment.
+
+```python
+from recognition_sdk import CryptoReferenceContract, compare_crypto_reference
+
+# Public synthetic example: only the invariant difference is encoded.
+contract = CryptoReferenceContract(
+    implementation="demo-only HMAC-SHA256 fixture v1",
+    encoding="ASCII relative integer v1",
+    key_and_state_model="fixed public fixture only",
+    randomness_model="deterministic fixture",
+    adversary_model="offline public fixture",
+    verification_and_transition_rules="HMAC equality only",
+    observable_interface="public tag only",
+)
+before = str(107 - 100).encode("ascii")
+after = str(117 - 110).encode("ascii")
+result = compare_crypto_reference(
+    before, after, before_contract=contract, after_contract=contract,
+)
+assert result.status == "DECLARED_MATCH"
+assert result.differences == ()
+```
+
+The SDK test also uses the existing typed exact recognition readout and
+standard-library HMAC over a public synthetic key, tests six common shifts
+(including a rational shift), refuses changed relative or absolute encodings
+and each independently changed security descriptor, and rejects invalid inputs.
+Run the normal and optimized SDK test commands below. No cryptographic
+primitive or production protocol has been modified.
 
 ## Fixed future word — optional repeated-query fast path
 
@@ -96,7 +181,7 @@ for adverse cold/short cases.
 # Preinstall setuptools >=77 and wheel in an isolated build environment.
 python3.12 -B sdk/build_sdk.py --dist ./sdk-dist
 python3.12 -m venv /tmp/rkf-sdk-review
-/tmp/rkf-sdk-review/bin/pip install --no-index --no-deps sdk-dist/recognition_kernel_sdk-1.0.0rc1-py3-none-any.whl
+/tmp/rkf-sdk-review/bin/pip install --no-index --no-deps sdk-dist/recognition_kernel_sdk-1.0.0rc2-py3-none-any.whl
 ```
 
 The build stages the ten verified core files, SDK facade and existing notices.
