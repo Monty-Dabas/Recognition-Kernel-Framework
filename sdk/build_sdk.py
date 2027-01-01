@@ -14,7 +14,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "recognition-kernel-sdk"
-version = "1.0.0rc1"
+version = "1.0.0rc2"
 description = "Scoped exact finite Recognition Kernel public review SDK"
 readme = "README.md"
 requires-python = ">=3.12"
@@ -44,6 +44,7 @@ def build(destination):
         stage=Path(tmp)
         project_files=list(manifest["files"])+[
             "recognition_sdk/__init__.py","recognition_sdk/engine_sources.json",
+            "recognition_sdk/crypto_continuity.py",
             "NOTICE.md","PATENT_NOTICE.md","GOVERNANCE.md"]
         for relative in project_files:
             target=stage/relative
