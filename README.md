@@ -65,6 +65,7 @@ The solid path is the intended direct recognition workflow. Dashed paths are opt
 - [Technological architecture and source map](TECHNOLOGICAL_ARCHITECTURE.md)
 - [Scalable URE v1.2](applications/recognition_unified/SCALABLE.md) and [incremental purpose-driven execution](applications/recognition_unified/PURPOSE_EXECUTION.md)
 - [Intrinsic semantic planning (PDRC v0.3)](applications/recognition_unified/SEMANTIC_PLANNING.md) — exact residual admission and bounded structural reuse, with unchanged plans and readout.
+- [Cross-carrier transfer audit (PDRC v0.4)](applications/recognition_unified/CROSS_CARRIER_TRANSFER_AUDIT.md) — guarded exact signed-coordinate closure; preserved prime and spectral audit boundaries.
 - [Representation interoperability](applications/recognition_unified/REPRESENTATION_INTEROPERABILITY.md) and [prepared representation interface](applications/recognition_unified/PREPARED_REPRESENTATION.md)
 - [Learning and certified decision execution](applications/recognition_unified/ADAPTIVE_RECOGNITION_CAPACITY.md)
 
