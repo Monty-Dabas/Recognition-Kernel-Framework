@@ -187,3 +187,38 @@ class CryptoContinuityTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             replace(self.contract, encoding=" ")
 
+class ReferenceNeutralityTests(unittest.TestCase):
+    def test_uniform_exact_shifts_preserve_all_pairs_and_order(self):
+        before = {"A": Q(7, 3), "B": Q(-2, 5), "C": Q(7, 3), "D": 0}
+        for shift in (0, -1000, 1000, Q(13, 17), Q(-5, 19)):
+            after = {k: v + shift for k, v in reversed(tuple(before.items()))}
+            result = sdk.check_reference_neutrality(before, after)
+            self.assertEqual((result.status, result.common_shift, result.relative_offset_changes),
+                             ("UNIFORM_SHIFT", shift, ()))
+            for i in before:
+                for j in before:
+                    self.assertEqual(before[i]-before[j], after[i]-after[j])
+                    self.assertEqual(before[i] > before[j], after[i] > after[j])
+
+    def test_nonuniform_shift_and_scaling_refused_even_if_order_preserved(self):
+        before = {"A": 1, "B": 2, "C": 3}
+        for after in ({"A": 11, "B": 12, "C": 14}, {"A": 2, "B": 4, "C": 6}):
+            result = sdk.check_reference_neutrality(before, after)
+            self.assertEqual(result.status, "NONUNIFORM_SHIFT")
+            self.assertIsNone(result.common_shift)
+            self.assertTrue(result.relative_offset_changes)
+        self.assertEqual(sdk.check_reference_neutrality(before, {"A": 11, "B": 12, "C": 14})
+                         .relative_offset_changes, (("C", Q(1)),))
+
+    def test_identity_exactness_and_input_refusal(self):
+        result = sdk.check_reference_neutrality({"a": "1/3", "b": "2/3"}, {"b": "1", "a": "2/3"})
+        self.assertEqual(result.common_shift, Q(1, 3))
+        for before, after in (({"a": 1}, {"a": 2}),
+                              ({"a": 1, "b": 2}, {"a": 2, "c": 3}),
+                              ({"a": True, "b": 2}, {"a": 2, "b": 3}),
+                              ({"a": 1, "b": 2}, {"a": 2.0, "b": 3}),
+                              ({"a": 1, "b": 2}, {"a": "1/0", "b": 3}),
+                              ({"": 1, "b": 2}, {"": 2, "b": 3})):
+            with self.assertRaises(ValueError):
+                sdk.check_reference_neutrality(before, after)
+
