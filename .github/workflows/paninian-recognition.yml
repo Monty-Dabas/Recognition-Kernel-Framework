@@ -38,3 +38,7 @@ jobs:
           python -B -m research.panini_grammar.recognition_upgrade.verify > "$RUNNER_TEMP/pg-rc.json"
           cmp "$RUNNER_TEMP/pg-rc.json" research/panini_grammar/recognition_upgrade/CERTIFICATE.json
           sha256sum "$RUNNER_TEMP/pg-rc.json"
+      - name: Verify the shared purpose query on the unchanged role bank
+        run: |
+          python -B -m unittest research.panini_grammar.recognition_upgrade.test_purpose_query
+          python -OB -m unittest research.panini_grammar.recognition_upgrade.test_purpose_query
