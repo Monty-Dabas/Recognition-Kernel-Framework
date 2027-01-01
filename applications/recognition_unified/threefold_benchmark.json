@@ -1,0 +1,15 @@
+{
+  "eeg": {
+    "direct_python_ns": 19365789,
+    "native_ns": 200151846,
+    "optimized_numpy_ns": 2845961
+  },
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "scope": "local median 3 matched output executions; compile/train excluded; not a speed claim",
+  "yeast": {
+    "direct_fraction_ns": 2525539,
+    "native_ns": 2726253,
+    "optimized_numpy_ns": 21396
+  }
+}
