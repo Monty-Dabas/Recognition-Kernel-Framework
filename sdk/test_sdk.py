@@ -135,3 +135,55 @@ class GuardAudit(unittest.TestCase):
 class ManifestTest(unittest.TestCase):
     def test_pinned_sources(self):
         self.assertEqual(sdk.verify_engine_sources(),"cf0b368ff476c187e0c45db598b3f78c9ce4ad05")
+class CryptoContinuityTests(unittest.TestCase):
+    def setUp(self):
+        self.contract = sdk.CryptoReferenceContract(
+            "synthetic HMAC-SHA256 fixture v1", "ASCII relative integer v1",
+            "fixed public test key only", "deterministic fixture",
+            "offline public fixture", "HMAC equality only", "public tag only",
+        )
+
+    def compare(self, before, after, contract=None):
+        return sdk.compare_crypto_reference(
+            before, after, before_contract=self.contract,
+            after_contract=self.contract if contract is None else contract,
+        )
+
+    def test_reference_shift_preserves_protected_bytes_and_hmac(self):
+        import hmac
+        s = sdk.Schema("heights", (sdk.Axis("ground", "count"), sdk.Axis("height", "count")))
+        target = sdk.make_view(s, "relative", (sdk.Axis("difference", "count"),), ((-1, 1),))
+        read = sdk.compile_readout(sdk.identity_view(s), target)
+        def payload(a, b):
+            value, = read.read("public-fixture", (a, b), units=("count",)*2).value.fractions()
+            return str(value).encode("ascii")
+        before = payload(100, 107)
+        for c in (-1000, -1, 0, 1, 1000, Q(3, 7)):
+            after = payload(100+c, 107+c)
+            self.assertEqual(self.compare(before, after).status, "DECLARED_MATCH")
+            self.assertEqual(hmac.digest(b"public demo key", before, "sha256"),
+                             hmac.digest(b"public demo key", after, "sha256"))
+        self.assertEqual(self.compare(before, payload(100, 108)).differences, ("protected_bytes",))
+
+    def test_absolute_encoding_and_every_changed_contract_field_refuse(self):
+        from dataclasses import fields, replace
+        self.assertEqual(self.compare(b"100", b"110").status, "MISMATCH")
+        for field in fields(self.contract):
+            changed = replace(self.contract, **{field.name: "different public descriptor"})
+            result = self.compare(b"7", b"7", changed)
+            self.assertEqual(result.status, "MISMATCH")
+            self.assertEqual(result.differences, (field.name,))
+        changed = replace(self.contract, adversary_model="stronger adversary")
+        self.assertEqual(self.compare(b"7", b"8", changed).differences,
+                         ("protected_bytes", "adversary_model"))
+
+    def test_invalid_public_inputs_refuse(self):
+        from dataclasses import replace
+        for value in ("7", bytearray(b"7"), None):
+            with self.assertRaises(ValueError):
+                self.compare(b"7", value)
+        with self.assertRaises(ValueError):
+            self.compare(b"7", b"7", {})
+        with self.assertRaises(ValueError):
+            replace(self.contract, encoding=" ")
+
