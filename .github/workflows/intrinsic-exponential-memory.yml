@@ -1,0 +1,21 @@
+name: Intrinsic exponential memory compression
+on:
+  pull_request:
+  push:
+    branches: [main]
+permissions:
+  contents: read
+jobs:
+  iemc:
+    runs-on: ubuntu-latest
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r applications/recognition_unified/learning_requirements.txt
+      - run: python applications/recognition_unified/intrinsic_exponential_memory_replay.py
+      - run: python -O applications/recognition_unified/intrinsic_exponential_memory_replay.py
