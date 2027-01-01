@@ -1,0 +1,39 @@
+{
+  "models": {
+    "change": {
+      "hist_gradient_boosting": {
+        "correct": 1847,
+        "test": 5992
+      },
+      "standardized_logistic": {
+        "correct": 1235,
+        "test": 5992
+      }
+    },
+    "joint": {
+      "hist_gradient_boosting": {
+        "correct": 2163,
+        "test": 5992
+      },
+      "standardized_logistic": {
+        "correct": 1336,
+        "test": 5992
+      }
+    },
+    "level": {
+      "hist_gradient_boosting": {
+        "correct": 2134,
+        "test": 5992
+      },
+      "standardized_logistic": {
+        "correct": 1346,
+        "test": 5992
+      }
+    }
+  },
+  "numpy": "2.3.5",
+  "python": "3.12.16",
+  "sklearn": "1.8.0",
+  "test_indices": "8988..14979",
+  "train_indices": "level: 0..8987; change/joint: 1..8987"
+}
