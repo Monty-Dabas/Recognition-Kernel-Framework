@@ -1,0 +1,43 @@
+name: IoT edge demonstrator
+on:
+  pull_request:
+    paths:
+      - 'applications/iot_demonstrator/**'
+      - 'applications/recognition_unified/**'
+      - 'applications/recognition_spectral/**'
+      - '.github/workflows/iot-demonstrator.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'applications/iot_demonstrator/**'
+      - 'applications/recognition_unified/**'
+      - 'applications/recognition_spectral/**'
+      - '.github/workflows/iot-demonstrator.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  host:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B -m unittest applications.iot_demonstrator.test_readout
+      - run: python -OB -m unittest applications.iot_demonstrator.test_readout
+      - run: python -B -m applications.iot_demonstrator.readout --demo --html "${RUNNER_TEMP}/iot-panel.html"
+  firmware-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: arduino/setup-arduino-cli@v2
+        with:
+          version: '1.0.1'
+      - name: Install pinned ESP32 board support
+        run: |
+          arduino-cli core update-index --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+          arduino-cli core install esp32:esp32@3.3.6 --additional-urls https://espressif.github.io/arduino-esp32/package_esp32_index.json
+      - name: Compile original ESP32 sketch (no hardware connected)
+        run: arduino-cli compile --fqbn esp32:esp32:esp32 applications/iot_demonstrator/firmware/rkf_adc_demo
