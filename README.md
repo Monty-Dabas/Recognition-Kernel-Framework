@@ -30,20 +30,9 @@ Different applications use different representations of information: geometry an
 
 ### How different representations use the same engine
 
-```mermaid
-flowchart TB
-    A["Climate / energy<br/>Time series and sensor readings"]
-    B["Supply chain / networks<br/>Flows and relationships"]
-    C["Mathematics / physics<br/>Symbols, geometry and observations"]
-    D["AI / quantum systems<br/>Model states and measured responses"]
-    A --> R["Task-specific representation<br/>What must remain recognizable?"]
-    B --> R
-    C --> R
-    D --> R
-    R --> U["Unified Recognition Engine (URE)<br/>Foundation · Representation · Cognition"]
-    U --> O["Checked response / missing-evidence witness / HOLD"]
-    U -. "Request missing information" .-> R
-```
+![Recognition Kernel ecosystem: Publications supplies mathematical foundations to the central URE, surrounded by digital, formal, physical and operational routes. Solid lines are documented public research; dashed lines are prepared or prospective interfaces.](recognition-ecosystem.svg)
+
+*Shared research map: solid spokes denote documented public research routes; dashed spokes denote prepared or prospective interfaces, not deployed or completed integration.*
 
 A battery, a supply-chain record and a mathematical operator need different descriptions, but each can pose the same recognition question: **which information is sufficient for this required response, and which missing information would change it?** The diagram depicts a common typed interface; it does not assert that domain-specific laws or adapters are interchangeable.
 
