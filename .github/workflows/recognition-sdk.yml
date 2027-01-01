@@ -1,0 +1,59 @@
+name: Recognition Kernel SDK
+on:
+  pull_request:
+    paths:
+      - 'recognition_sdk/**'
+      - 'sdk/**'
+      - 'applications/recognition_unified/**'
+      - 'applications/recognition_spectral/**'
+      - 'applications/__init__.py'
+      - '.github/workflows/recognition-sdk.yml'
+  push:
+    branches: [main]
+    paths:
+      - 'recognition_sdk/**'
+      - 'sdk/**'
+      - 'applications/recognition_unified/**'
+      - 'applications/recognition_spectral/**'
+      - 'applications/__init__.py'
+      - '.github/workflows/recognition-sdk.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sdk:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -B -m unittest discover -s sdk -p test_sdk.py
+      - run: python -OB -m unittest discover -s sdk -p test_sdk.py
+      - run: python -B -m sdk.benchmark --quick --repeats 3 --out "${RUNNER_TEMP}/sdk-benchmark.json"
+      - run: python -m pip install "setuptools>=77" wheel
+      - run: python -B sdk/build_sdk.py --dist "${RUNNER_TEMP}/sdk-dist"
+      - name: Install and exercise review wheel outside checkout
+        run: |
+          python -m venv "${RUNNER_TEMP}/rkf-sdk-env"
+          "${RUNNER_TEMP}/rkf-sdk-env/bin/python" -m pip install --no-index --no-deps "${RUNNER_TEMP}"/sdk-dist/*.whl
+          cd "${RUNNER_TEMP}"
+          "${RUNNER_TEMP}/rkf-sdk-env/bin/python" - <<'PY'
+          import recognition_sdk as s
+          from fractions import Fraction
+          from importlib.metadata import distribution, version
+          if s.__version__ != version("recognition-kernel-sdk"):
+              raise SystemExit("SDK version mismatch")
+          print(s.verify_engine_sources())
+          schema = s.Schema("smoke", (s.Axis("a", "mV"), s.Axis("b", "mV")))
+          view = s.make_view(schema, "difference", (s.Axis("change", "mV"),), ((-1,1),))
+          result = s.compile_readout(s.identity_view(schema), view)
+          if result.read("smoke", ("100.2", "102.5"), units=("mV","mV")).value.fractions() != (Fraction(23,10),):
+              raise SystemExit("SDK installed readout mismatch")
+          names = tuple(str(p) for p in distribution("recognition-kernel-sdk").files)
+          if not all(any(p.endswith(name) for p in names)
+                     for name in ("NOTICE.md","PATENT_NOTICE.md","GOVERNANCE.md","engine_sources.json")):
+              raise SystemExit("missing source manifest or notices")
+          if any("test_sdk" in p or "iot_demonstrator" in p or "replay" in p for p in names):
+              raise SystemExit("unexpected unrelated wheel content")
+          PY
