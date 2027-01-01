@@ -1,45 +1,32 @@
 cff-version: 1.2.0
-message: "Please cite the specific release, commit and version DOI recorded in RESEARCH_PROVENANCE.md."
-title: "Recognition Kernel Framework: Mathematical Proof-Transport Certificate Cartridge"
+message: "Cite the exact commit and version DOI used; the December 30 archive does not include later main or draft branch work. See RESEARCH_PROVENANCE.md and PATENT_NOTICE.md."
+title: "Recognition Kernel Framework: Engine and Technology Applications"
 type: software
 authors:
   - family-names: "Dabas"
     given-names: "Monty"
     orcid: "https://orcid.org/0009-0005-6948-209X"
-repository-code: "https://github.com/Parveen117/Recognition-Kernel-Framework"
-repository-artifact: "https://doi.org/10.5281/zenodo.25281563"
-doi: "10.5281/zenodo.25281563"
-version: "v3.4"
-date-released: "2026-12-16"
+repository-code: "https://github.com/Monty-Dabas/Recognition-Kernel-Framework"
+repository-artifact: "https://doi.org/10.5281/zenodo.25800773"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25800773"
+    description: "December 30, 2026 archived main snapshot and separately identified development evidence; not the current live branch."
 abstract: >-
-  Recognition Kernel framework research software and source-pinned evidence.
-  Recognition Operations is a single-host application service covering 30
-  evidence and reconciliation contracts across 15 global domains. This version
-  adds immutable power-grid pilot cohorts, complete observation-window reports,
-  explicit coverage denominators, source-preserving CSV ingestion, an operator
-  workflow, verified-backup database migration and a read-only site checker.
-  Authentication, immutable policies, source references, retained evaluations
-  and reviews, integrity verification and deployment packaging are preserved.
-  Supplied forecasts and observations retain their provenance; the service
-  does not create upstream predictive models or establish field accuracy.
-  The 30 offline synthetic examples, application-first AI review protocol,
-  scoped public-release text audit, privacy and claim safeguards remain.
-  It preserves
-  the native mathematics, operator and Panini grammar research and the
-  hypotheses and evidence boundaries recorded in each packet. Synthetic
-  replay and finite checks establish reproducibility for their stated inputs;
-  field performance, site acceptance and universal claims require their
-  own evidence. The full Riemann Hypothesis remains open. Existing licences,
-  source credits and rights notices, including NOTICE.md and PATENT_NOTICE.md,
-  remain applicable.
+  Technology and application repository for the proposed Recognition Kernel
+  Framework. The Unified Recognition Engine provides a scoped computational
+  core, representation interfaces, evidence-aware execution, applications and
+  reproducibility checks. Mathematics and theoretical derivations are maintained
+  in Publications. Development branches and application evidence have separate
+  maturity and verification boundaries; synthetic checks do not establish field
+  performance or universal computational superiority. Existing licences,
+  source credits, NOTICE.md and PATENT_NOTICE.md remain applicable.
 keywords:
   - recognition kernel
-  - proof transport
+  - unified recognition engine
+  - representation interfaces
   - computational certificate
-  - exact arithmetic
   - reproducibility
-  - native zeta
   - global applications
-  - synthetic controls
   - evidence reconciliation
   - operational applications
