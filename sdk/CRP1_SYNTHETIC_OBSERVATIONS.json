@@ -1,0 +1,636 @@
+{
+  "evidence_kind": "synthetic",
+  "format": "CRP-1/observations/1",
+  "prediction_sha256": "a91a5be28363de397a2261fec224d43af9b7ec0d15e37c7bb20fe14fc573dd1a",
+  "records": [
+    {
+      "id": "iot",
+      "record_id": "synthetic-iot",
+      "runs": [
+        {
+          "contrast": [
+            "200",
+            "200"
+          ],
+          "repair_b": [
+            "1200",
+            "1200"
+          ],
+          "run": "A",
+          "sum": [
+            "2200",
+            "2200"
+          ]
+        },
+        {
+          "contrast": [
+            "-200",
+            "-200"
+          ],
+          "repair_b": [
+            "1000",
+            "1000"
+          ],
+          "run": "B",
+          "sum": [
+            "2200",
+            "2200"
+          ]
+        }
+      ],
+      "unit": "ADC count"
+    },
+    {
+      "id": "physics",
+      "record_id": "synthetic-physics",
+      "runs": [
+        {
+          "contrast": [
+            "2",
+            "2"
+          ],
+          "repair_b": [
+            "3",
+            "3"
+          ],
+          "run": "A",
+          "sum": [
+            "4",
+            "4"
+          ]
+        },
+        {
+          "contrast": [
+            "-2",
+            "-2"
+          ],
+          "repair_b": [
+            "1",
+            "1"
+          ],
+          "run": "B",
+          "sum": [
+            "4",
+            "4"
+          ]
+        }
+      ],
+      "unit": "mA"
+    },
+    {
+      "id": "quantum-calculator",
+      "record_id": "synthetic-quantum-calculator",
+      "runs": [
+        {
+          "contrast": [
+            "1",
+            "1"
+          ],
+          "repair_b": [
+            "1",
+            "1"
+          ],
+          "run": "A",
+          "sum": [
+            "1",
+            "1"
+          ]
+        },
+        {
+          "contrast": [
+            "-1",
+            "-1"
+          ],
+          "repair_b": [
+            "0",
+            "0"
+          ],
+          "run": "B",
+          "sum": [
+            "1",
+            "1"
+          ]
+        }
+      ],
+      "unit": "probability"
+    },
+    {
+      "id": "ai",
+      "record_id": "synthetic-ai",
+      "runs": [
+        {
+          "contrast": [
+            "1",
+            "1"
+          ],
+          "repair_b": [
+            "1",
+            "1"
+          ],
+          "run": "A",
+          "sum": [
+            "1",
+            "1"
+          ]
+        },
+        {
+          "contrast": [
+            "-1",
+            "-1"
+          ],
+          "repair_b": [
+            "0",
+            "0"
+          ],
+          "run": "B",
+          "sum": [
+            "1",
+            "1"
+          ]
+        }
+      ],
+      "unit": "evidence bit"
+    },
+    {
+      "id": "iel",
+      "record_id": "synthetic-iel",
+      "runs": [
+        {
+          "contrast": [
+            "4",
+            "4"
+          ],
+          "repair_b": [
+            "7",
+            "7"
+          ],
+          "run": "A",
+          "sum": [
+            "10",
+            "10"
+          ]
+        },
+        {
+          "contrast": [
+            "-4",
+            "-4"
+          ],
+          "repair_b": [
+            "3",
+            "3"
+          ],
+          "run": "B",
+          "sum": [
+            "10",
+            "10"
+          ]
+        }
+      ],
+      "unit": "test count"
+    },
+    {
+      "id": "thermodynamics",
+      "record_id": "synthetic-thermodynamics",
+      "runs": [
+        {
+          "contrast": [
+            "20",
+            "20"
+          ],
+          "repair_b": [
+            "30",
+            "30"
+          ],
+          "run": "A",
+          "sum": [
+            "40",
+            "40"
+          ]
+        },
+        {
+          "contrast": [
+            "-20",
+            "-20"
+          ],
+          "repair_b": [
+            "10",
+            "10"
+          ],
+          "run": "B",
+          "sum": [
+            "40",
+            "40"
+          ]
+        }
+      ],
+      "unit": "J"
+    },
+    {
+      "id": "quantum-archive",
+      "record_id": "synthetic-quantum-archive",
+      "runs": [
+        {
+          "contrast": [
+            "1/5",
+            "1/5"
+          ],
+          "repair_b": [
+            "3/10",
+            "3/10"
+          ],
+          "run": "A",
+          "sum": [
+            "2/5",
+            "2/5"
+          ]
+        },
+        {
+          "contrast": [
+            "-1/5",
+            "-1/5"
+          ],
+          "repair_b": [
+            "1/10",
+            "1/10"
+          ],
+          "run": "B",
+          "sum": [
+            "2/5",
+            "2/5"
+          ]
+        }
+      ],
+      "unit": "normalized loss"
+    },
+    {
+      "id": "energy",
+      "record_id": "synthetic-energy",
+      "runs": [
+        {
+          "contrast": [
+            "1/2",
+            "1/2"
+          ],
+          "repair_b": [
+            "3/4",
+            "3/4"
+          ],
+          "run": "A",
+          "sum": [
+            "1",
+            "1"
+          ]
+        },
+        {
+          "contrast": [
+            "-1/2",
+            "-1/2"
+          ],
+          "repair_b": [
+            "1/4",
+            "1/4"
+          ],
+          "run": "B",
+          "sum": [
+            "1",
+            "1"
+          ]
+        }
+      ],
+      "unit": "normalized share"
+    },
+    {
+      "id": "atomic",
+      "record_id": "synthetic-atomic",
+      "runs": [
+        {
+          "contrast": [
+            "3",
+            "3"
+          ],
+          "repair_b": [
+            "5",
+            "5"
+          ],
+          "run": "A",
+          "sum": [
+            "7",
+            "7"
+          ]
+        },
+        {
+          "contrast": [
+            "-3",
+            "-3"
+          ],
+          "repair_b": [
+            "2",
+            "2"
+          ],
+          "run": "B",
+          "sum": [
+            "7",
+            "7"
+          ]
+        }
+      ],
+      "unit": "normalized loss"
+    },
+    {
+      "id": "materials",
+      "record_id": "synthetic-materials",
+      "runs": [
+        {
+          "contrast": [
+            "3",
+            "3"
+          ],
+          "repair_b": [
+            "5",
+            "5"
+          ],
+          "run": "A",
+          "sum": [
+            "7",
+            "7"
+          ]
+        },
+        {
+          "contrast": [
+            "-3",
+            "-3"
+          ],
+          "repair_b": [
+            "2",
+            "2"
+          ],
+          "run": "B",
+          "sum": [
+            "7",
+            "7"
+          ]
+        }
+      ],
+      "unit": "normalized response"
+    },
+    {
+      "id": "biotech",
+      "record_id": "synthetic-biotech",
+      "runs": [
+        {
+          "contrast": [
+            "3",
+            "3"
+          ],
+          "repair_b": [
+            "5",
+            "5"
+          ],
+          "run": "A",
+          "sum": [
+            "7",
+            "7"
+          ]
+        },
+        {
+          "contrast": [
+            "-3",
+            "-3"
+          ],
+          "repair_b": [
+            "2",
+            "2"
+          ],
+          "run": "B",
+          "sum": [
+            "7",
+            "7"
+          ]
+        }
+      ],
+      "unit": "normalized chart feature"
+    },
+    {
+      "id": "crypto",
+      "record_id": "synthetic-crypto",
+      "runs": [
+        {
+          "contrast": [
+            "3",
+            "3"
+          ],
+          "repair_b": [
+            "5",
+            "5"
+          ],
+          "run": "A",
+          "sum": [
+            "7",
+            "7"
+          ]
+        },
+        {
+          "contrast": [
+            "-3",
+            "-3"
+          ],
+          "repair_b": [
+            "2",
+            "2"
+          ],
+          "run": "B",
+          "sum": [
+            "7",
+            "7"
+          ]
+        }
+      ],
+      "unit": "test count"
+    },
+    {
+      "id": "redteam",
+      "record_id": "synthetic-redteam",
+      "runs": [
+        {
+          "contrast": [
+            "3",
+            "3"
+          ],
+          "repair_b": [
+            "5",
+            "5"
+          ],
+          "run": "A",
+          "sum": [
+            "7",
+            "7"
+          ]
+        },
+        {
+          "contrast": [
+            "-3",
+            "-3"
+          ],
+          "repair_b": [
+            "2",
+            "2"
+          ],
+          "run": "B",
+          "sum": [
+            "7",
+            "7"
+          ]
+        }
+      ],
+      "unit": "test code"
+    },
+    {
+      "id": "seam",
+      "record_id": "synthetic-seam",
+      "runs": [
+        {
+          "contrast": [
+            "3",
+            "3"
+          ],
+          "repair_b": [
+            "5",
+            "5"
+          ],
+          "run": "A",
+          "sum": [
+            "7",
+            "7"
+          ]
+        },
+        {
+          "contrast": [
+            "-3",
+            "-3"
+          ],
+          "repair_b": [
+            "2",
+            "2"
+          ],
+          "run": "B",
+          "sum": [
+            "7",
+            "7"
+          ]
+        }
+      ],
+      "unit": "test count"
+    },
+    {
+      "id": "ecl",
+      "record_id": "synthetic-ecl",
+      "runs": [
+        {
+          "contrast": [
+            "3",
+            "3"
+          ],
+          "repair_b": [
+            "5",
+            "5"
+          ],
+          "run": "A",
+          "sum": [
+            "7",
+            "7"
+          ]
+        },
+        {
+          "contrast": [
+            "-3",
+            "-3"
+          ],
+          "repair_b": [
+            "2",
+            "2"
+          ],
+          "run": "B",
+          "sum": [
+            "7",
+            "7"
+          ]
+        }
+      ],
+      "unit": "event count"
+    },
+    {
+      "id": "rnke-gate",
+      "record_id": "synthetic-rnke-gate",
+      "runs": [
+        {
+          "contrast": [
+            "3",
+            "3"
+          ],
+          "repair_b": [
+            "5",
+            "5"
+          ],
+          "run": "A",
+          "sum": [
+            "7",
+            "7"
+          ]
+        },
+        {
+          "contrast": [
+            "-3",
+            "-3"
+          ],
+          "repair_b": [
+            "2",
+            "2"
+          ],
+          "run": "B",
+          "sum": [
+            "7",
+            "7"
+          ]
+        }
+      ],
+      "unit": "test count"
+    },
+    {
+      "id": "equilibria",
+      "record_id": "synthetic-equilibria",
+      "runs": [
+        {
+          "contrast": [
+            "3",
+            "3"
+          ],
+          "repair_b": [
+            "5",
+            "5"
+          ],
+          "run": "A",
+          "sum": [
+            "7",
+            "7"
+          ]
+        },
+        {
+          "contrast": [
+            "-3",
+            "-3"
+          ],
+          "repair_b": [
+            "2",
+            "2"
+          ],
+          "run": "B",
+          "sum": [
+            "7",
+            "7"
+          ]
+        }
+      ],
+      "unit": "test unit"
+    }
+  ]
+}

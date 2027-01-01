@@ -26,7 +26,7 @@ dependencies = []
 packages = ["recognition_sdk", "applications", "applications.recognition_unified", "applications.recognition_spectral"]
 
 [tool.setuptools.package-data]
-recognition_sdk = ["engine_sources.json", "mapping_catalogue.json", "mapping_demo_requests.json"]
+recognition_sdk = ["engine_sources.json", "mapping_catalogue.json", "mapping_demo_requests.json", "cross_representation_design.json"]
 """
 
 
@@ -46,6 +46,8 @@ def build(destination):
             "recognition_sdk/__init__.py","recognition_sdk/engine_sources.json",
             "recognition_sdk/physics_examples.py","recognition_sdk/_physics_geometry.py",
             "recognition_sdk/representation_mapping.py",
+            "recognition_sdk/cross_representation_prediction.py",
+            "recognition_sdk/cross_representation_design.json",
             "recognition_sdk/mapping_catalogue.json","recognition_sdk/mapping_demo_requests.json",
             "NOTICE.md","PATENT_NOTICE.md","GOVERNANCE.md"]
         for relative in project_files:

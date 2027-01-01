@@ -74,6 +74,12 @@ python3.12 -OB -m unittest discover -s sdk -p test_physics_examples.py
 
 **How to contribute an independent experiment:** choose an equation and record its source revision, hypotheses and physical calibration; specify independently measured inputs, units, noise, uncertainty and a held-out observable; preregister the prediction, comparator and possible falsifier; compare independently acquired data and publish the protocol, actual results and failures. Use [GitHub Issues](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/issues) or a pull request to share reproducible findings. Review and verification are welcome under the existing [public review notice](NOTICE.md) and [patent notice](PATENT_NOTICE.md); existing licences and permissions remain unchanged.
 
+### CRP-1 — one shared cross-representation prediction
+
+[Mathematical theorem, locked numerical predictions and independent experiment guide](sdk/CROSS_REPRESENTATION_PREDICTION.md) · [Prediction commitment](sdk/CRP1_PREDICTIONS.json).
+
+For a declared labeled pair, exchanging the labels preserves its sum and reverses its signed difference. A sum-only observer cannot distinguish the two states; one independent labeled reading repairs the missing contrast. This prediction is predeclared for 17 public domain routes (including IoT, physics, quantum, AI and IEL) with separate synthetic comparison records and adverse controls. Researchers can run `python3.12 -B -m recognition_sdk.cross_representation_prediction --predict` from this revision, then use the guide to compare independently acquired readings. The earlier pinned SDK download above is the historical verified CRM-1 revision; this new protocol lives in the source revision containing CRP-1. No new empirical measurements are claimed.
+
 ### Common representation mapping — CRM-1
 
 [Mathematical guide and experimental protocol](sdk/REPRESENTATION_MAPPING.md) · [Source audit of 19 public repositories](sdk/REPRESENTATION_SOURCE_AUDIT.json) · [Example catalogue](recognition_sdk/mapping_catalogue.json).

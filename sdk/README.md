@@ -135,6 +135,21 @@ matching separately specified synthetic comparison records. Actual new measureme
 must be supplied independently; general nonlinear feature identification and
 new semantic bridges remain research/engineering obligations.
 
+## CRP-1: shared prediction before cross-domain verification
+
+[Written theorem, locked predictions and experimental protocols](CROSS_REPRESENTATION_PREDICTION.md).
+The same exchange-collision and repair theorem applies to 17 declared
+labeled-pair protocols. Generate a prediction file before independently
+acquiring the held-out contrast; use the separate comparison command
+to test the result. Includes an explicit synthetic comparator and adverse
+controls; no new empirical data or universal physical exchange symmetry.
+
+```sh
+python3.12 -B -m recognition_sdk.cross_representation_prediction --predict > prediction.json
+python3.12 -B -m recognition_sdk.cross_representation_prediction --synthetic-observations prediction.json > synthetic.json
+python3.12 -B -m recognition_sdk.cross_representation_prediction --compare prediction.json synthetic.json
+```
+
 ## Executable physics examples
 
 The [physics example guide](PHYSICS_EXAMPLES.md) provides 13 exact,
