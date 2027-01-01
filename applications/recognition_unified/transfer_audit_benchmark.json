@@ -1,0 +1,170 @@
+{
+  "coordinate": {
+    "bell_XX_ZZ": {
+      "median_ns": {
+        "general_compiler": 33632599,
+        "guarded_coordinate": 2268463
+      },
+      "samples_ns": {
+        "general_compiler": [
+          41928228,
+          33632599,
+          20824124
+        ],
+        "guarded_coordinate": [
+          2268463,
+          188477,
+          3093030
+        ]
+      }
+    },
+    "bell_ZZ": {
+      "median_ns": {
+        "general_compiler": 5184580,
+        "guarded_coordinate": 97672
+      },
+      "samples_ns": {
+        "general_compiler": [
+          5184580,
+          3473967,
+          13726035
+        ],
+        "guarded_coordinate": [
+          97672,
+          79543,
+          101334
+        ]
+      }
+    },
+    "dense_target_fallback": {
+      "median_ns": {
+        "general_compiler": 539796,
+        "guarded_coordinate": 364113
+      },
+      "samples_ns": {
+        "general_compiler": [
+          1036011,
+          539796,
+          397509
+        ],
+        "guarded_coordinate": [
+          364113,
+          550515,
+          350468
+        ]
+      }
+    },
+    "signed_cycle_16": {
+      "median_ns": {
+        "general_compiler": 372322875,
+        "guarded_coordinate": 978891
+      },
+      "samples_ns": {
+        "general_compiler": [
+          372322875,
+          395494001,
+          364501574
+        ],
+        "guarded_coordinate": [
+          545630,
+          1287428,
+          978891
+        ]
+      }
+    },
+    "signed_cycle_32": {
+      "median_ns": {
+        "general_compiler": 5595837239,
+        "guarded_coordinate": 7314333
+      },
+      "samples_ns": {
+        "general_compiler": [
+          5595837239,
+          6632859752,
+          5041252788
+        ],
+        "guarded_coordinate": [
+          25333257,
+          7314333,
+          2338771
+        ]
+      }
+    }
+  },
+  "python": "3.12.16",
+  "scope": "local 3 interleaved cold calls, exact equal Purpose/Plan; source model construction excluded; prime prototype not production",
+  "three_prime": {
+    "0:newest_change": {
+      "median_ns": {
+        "existing_v03": 446468,
+        "three_prime_with_fallback": 949206
+      },
+      "samples_ns": {
+        "existing_v03": [
+          557591,
+          427905,
+          446468
+        ],
+        "three_prime_with_fallback": [
+          889516,
+          949206,
+          1242854
+        ]
+      }
+    },
+    "0:rolling_four": {
+      "median_ns": {
+        "existing_v03": 14437897,
+        "three_prime_with_fallback": 80796303
+      },
+      "samples_ns": {
+        "existing_v03": [
+          14437897,
+          14192817,
+          15575537
+        ],
+        "three_prime_with_fallback": [
+          80796303,
+          77740378,
+          84398446
+        ]
+      }
+    },
+    "3:newest_change": {
+      "median_ns": {
+        "existing_v03": 929855,
+        "three_prime_with_fallback": 1822337
+      },
+      "samples_ns": {
+        "existing_v03": [
+          929855,
+          954138,
+          886899
+        ],
+        "three_prime_with_fallback": [
+          1703236,
+          1822337,
+          2550012
+        ]
+      }
+    },
+    "3:rolling_four": {
+      "median_ns": {
+        "existing_v03": 50990155,
+        "three_prime_with_fallback": 114209461
+      },
+      "samples_ns": {
+        "existing_v03": [
+          50514385,
+          50990155,
+          54443773
+        ],
+        "three_prime_with_fallback": [
+          114209461,
+          110714077,
+          134406568
+        ]
+      }
+    }
+  }
+}
