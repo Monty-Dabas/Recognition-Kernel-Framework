@@ -1,0 +1,108 @@
+{
+  "algebra": {
+    "checks": 11862,
+    "signed_curvature_and_reversal": "pass",
+    "support_growth": "pass",
+    "support_schemas": 255
+  },
+  "datasets": {
+    "breast_cancer": {
+      "classes": 2,
+      "compiled_integer_denominator_bits": 167,
+      "correct": 135,
+      "decoder_nonzero_terms": 5496,
+      "echelon_nonzero_coefficients": 566,
+      "explicit_new_signature_update": {
+        "counts_match": true,
+        "old_rank": 161,
+        "rank_after": 162,
+        "record_index": 519
+      },
+      "independent_frozen_count_slots": 1306,
+      "joint_minimum_count_slots": 322,
+      "joint_rank": 161,
+      "leaf_queries": 653,
+      "matched_exact_vectors": 143,
+      "matched_leaf_count_coordinates": 1306,
+      "n": 143,
+      "new_signature_predictions": 78,
+      "observed_routing_signatures": 189,
+      "rank_witness_checks": 814,
+      "routing_contract_sha256": "861fec961a9a47dab181e16c817decdbca53518d436b0c122a2eee821b4632b8",
+      "signature_histogram_slots": 378
+    },
+    "digits": {
+      "classes": 10,
+      "compiled_integer_denominator_bits": 184,
+      "correct": 434,
+      "decoder_nonzero_terms": 54195,
+      "echelon_nonzero_coefficients": 3849,
+      "explicit_new_signature_update": {
+        "counts_match": true,
+        "old_rank": 1081,
+        "rank_after": 1082,
+        "record_index": 37
+      },
+      "independent_frozen_count_slots": 37120,
+      "joint_minimum_count_slots": 10810,
+      "joint_rank": 1081,
+      "leaf_queries": 3712,
+      "matched_exact_vectors": 454,
+      "matched_leaf_count_coordinates": 37120,
+      "n": 454,
+      "new_signature_predictions": 382,
+      "observed_routing_signatures": 1146,
+      "rank_witness_checks": 4793,
+      "routing_contract_sha256": "968074a295ecacb1412c790e2ee231960bbab53725005428ce9f54766d2ed9da",
+      "signature_histogram_slots": 11460
+    },
+    "iris": {
+      "classes": 3,
+      "compiled_integer_denominator_bits": 19,
+      "correct": 36,
+      "decoder_nonzero_terms": 275,
+      "echelon_nonzero_coefficients": 11,
+      "explicit_new_signature_update": null,
+      "independent_frozen_count_slots": 825,
+      "joint_minimum_count_slots": 33,
+      "joint_rank": 11,
+      "leaf_queries": 275,
+      "matched_exact_vectors": 39,
+      "matched_leaf_count_coordinates": 825,
+      "n": 39,
+      "new_signature_predictions": 0,
+      "observed_routing_signatures": 11,
+      "rank_witness_checks": 286,
+      "routing_contract_sha256": "545275f7ae984bbd4d2ed78e5f26c6a49c94daf7859224e4913088ccbcb5363e",
+      "signature_histogram_slots": 33
+    },
+    "wine": {
+      "classes": 3,
+      "compiled_integer_denominator_bits": 53,
+      "correct": 45,
+      "decoder_nonzero_terms": 1910,
+      "echelon_nonzero_coefficients": 187,
+      "explicit_new_signature_update": {
+        "counts_match": true,
+        "old_rank": 69,
+        "rank_after": 70,
+        "record_index": 74
+      },
+      "independent_frozen_count_slots": 1008,
+      "joint_minimum_count_slots": 207,
+      "joint_rank": 69,
+      "leaf_queries": 336,
+      "matched_exact_vectors": 45,
+      "matched_leaf_count_coordinates": 1008,
+      "n": 45,
+      "new_signature_predictions": 19,
+      "observed_routing_signatures": 71,
+      "rank_witness_checks": 405,
+      "routing_contract_sha256": "1470618f34a1e319be1b409c04482e4346d867d65cb59721d7d1749847221a0a",
+      "signature_histogram_slots": 213
+    }
+  },
+  "prior_certificate_sha256": "8b7eadb942b3043255fe3a62130286050632fb712973b5064a120c3030a9c1c2",
+  "schema": "NRLE-0.3",
+  "sklearn": "1.8.0"
+}
