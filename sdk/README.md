@@ -109,6 +109,29 @@ namespace. Outside the checkout:
 /tmp/rkf-sdk-review/bin/python -c 'import recognition_sdk as s; print(s.__version__, s.verify_engine_sources())'
 ```
 
+## Executable physics examples
+
+The [physics example guide](PHYSICS_EXAMPLES.md) provides 13 exact,
+offline demonstrations of the declared equations and their negative controls,
+including special relativity, vacuum Einstein and Einstein–Maxwell tensor
+equations, observer curvature, Maxwell comparators, native paired fields and
+phase evolution, Wheeler–DeWitt, thermodynamics, free compact gauge rates
+and resistor networks. The examples use the public SDK readout/word APIs for
+exact typed comparisons; nonlinear physical formulas and source hypotheses
+remain explicit. No new physical law or empirical validation is claimed.
+
+```sh
+python3.12 -B -m recognition_sdk.physics_examples --list
+python3.12 -B -m recognition_sdk.physics_examples
+python3.12 -B -m recognition_sdk.physics_examples --example general-relativity --json
+python3.12 -OB -m unittest discover -s sdk -p test_physics_examples.py
+```
+
+The optional local review wheel built from this revision includes the
+physics example module. A reviewer can run it outside the repository
+with no dependencies; its documented illustrative fixtures are distinct
+from the original source-specific proof replays and physical experiments.
+
 ## Reproduce exact checks and performance
 
 ```sh
