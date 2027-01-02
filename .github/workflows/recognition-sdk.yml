@@ -111,7 +111,9 @@ jobs:
           path: ${{ runner.temp }}/rkl-adaptive-benchmark.json
 
       - name: Shared execution controlled replay
-        run: python -B -m sdk.benchmark_rkl_shared | tee "${RUNNER_TEMP}/rkl-shared-benchmark.json"
+        run: |
+          set -o pipefail
+          python -B -m sdk.benchmark_rkl_shared | tee "${RUNNER_TEMP}/rkl-shared-benchmark.json"
       - uses: actions/upload-artifact@v4
         with:
           name: rkl-shared-benchmark
