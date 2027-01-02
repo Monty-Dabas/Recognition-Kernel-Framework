@@ -102,3 +102,10 @@ jobs:
         with:
           name: rkl-native-benchmark
           path: ${{ runner.temp }}/rkl-native-benchmark.json
+
+      - name: Adaptive execution end-to-end benchmark
+        run: python -B -m sdk.benchmark_rkl_adaptive > "${RUNNER_TEMP}/rkl-adaptive-benchmark.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rkl-adaptive-benchmark
+          path: ${{ runner.temp }}/rkl-adaptive-benchmark.json
