@@ -94,3 +94,10 @@ jobs:
           cmp "${RUNNER_TEMP}/crp-prediction.json" "${RUNNER_TEMP}/crp-optimized.json"
           "${RUNNER_TEMP}/rkf-sdk-env/bin/python" -B -m recognition_sdk.cross_representation_prediction --synthetic-observations "${RUNNER_TEMP}/crp-prediction.json" > "${RUNNER_TEMP}/crp-observations.json"
           "${RUNNER_TEMP}/rkf-sdk-env/bin/python" -OB -m recognition_sdk.cross_representation_prediction --compare "${RUNNER_TEMP}/crp-prediction.json" "${RUNNER_TEMP}/crp-observations.json"
+
+      - name: Native backend host benchmark
+        run: python -B -m sdk.benchmark_rkl_native > "${RUNNER_TEMP}/rkl-native-benchmark.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rkl-native-benchmark
+          path: ${{ runner.temp }}/rkl-native-benchmark.json
