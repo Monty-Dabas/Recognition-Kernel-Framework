@@ -16,6 +16,8 @@ class NativeExport:
     input_width: int
     output_width: int
     denominators: tuple
+    unique_rows: int
+    nonzero_terms: int
 
 def export_c99(source, *, residue=False, rational=False):
     program = compile_rkl(source)
@@ -38,10 +40,16 @@ def export_c99(source, *, residue=False, rational=False):
              "int rkl_eval(const int32_t *x, size_t nx, int64_t *y, size_t ny) {",
              f"  if (!x || !y || nx != {n} || ny != {m}) return 1;",
              f"  int64_t tmp[{m}];"]
+    seen = {}
     for i,row in enumerate(rows):
+        if row in seen:
+            lines.append(f'  tmp[{i}] = tmp[{seen[row]}];')
+            continue
+        seen[row] = i
         terms = [f"((int64_t)x[{j}] * ({int(c)}LL))" for j,c in enumerate(row) if c]
         lines.append(f"  tmp[{i}] = " + (" + ".join(terms) or "0") + ";")
     lines += [f"  for (size_t i=0; i<{m}; ++i) y[i]=tmp[i];",
               "  return 0;", "}"]
     return NativeExport("\n".join(lines)+"\n", program.units,
-                        tuple(a.unit for a in view.target.axes), n, m, denominators)
+                        tuple(a.unit for a in view.target.axes), n, m, denominators, len(seen),
+                        sum(sum(bool(c) for c in row) for row in seen))
