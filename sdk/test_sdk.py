@@ -135,3 +135,14 @@ class GuardAudit(unittest.TestCase):
 class ManifestTest(unittest.TestCase):
     def test_pinned_sources(self):
         self.assertEqual(sdk.verify_engine_sources(),"cf0b368ff476c187e0c45db598b3f78c9ce4ad05")
+
+class SovereignSafetyTests(unittest.TestCase):
+    def test_finite_reference_and_journal(self):
+        from recognition_sdk.sovereign_safety import verify_reference
+        result = verify_reference()
+        self.assertEqual(result["model"]["abstract_states"],350)
+        self.assertEqual(result["model"]["transitions"],28700)
+        self.assertEqual(result["model"]["native_crossings"],0)
+        self.assertEqual(result["journal_smoke"],"PASS")
+        self.assertFalse(result["crypto_hardness_assumed"])
+        self.assertFalse(result["hardware_or_production_certified"])
