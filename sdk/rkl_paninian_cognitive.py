@@ -15,6 +15,11 @@ class PaninianCognitive:
         semantic, relations = self.context.inspect(claim)
         return {"grammar": grammar, "semantic": semantic, "relations": relations}
 
+    def generate_frame(self, request):
+        """Reuse the historical bounded grammar runtime with its full event path."""
+        from research.panini_grammar.vertical_slice import generate
+        return generate(request)
+
     def admit_claim(self, record, claim):
         return self.context.admit(record, claim)
 
