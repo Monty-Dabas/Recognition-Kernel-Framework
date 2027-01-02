@@ -24,3 +24,20 @@ class EvidenceTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             a.accept(replace(e,event="4"),authorize=lambda _:False)
         self.assertEqual(len(a.export()),3)
+
+    def test_shared_cold_start(self):
+        from sdk.rkl_passport import passport
+        from sdk.rkl_execution_router import Device
+        from sdk.rkl_adaptive_execution import AdaptiveExecution
+        source = "axis a V\ntarget x V 2"
+        receipt, files = passport(source)
+        ledger = ExecutionLedger(receipt["sha256"],"host",["a","b"])
+        ledger.accept(ExecutionEvidence(receipt["sha256"],"host","peer","1","b",10),authorize=lambda _:True)
+        self.assertEqual(ledger.curvature_recommend(["a","b"]),"b")
+        devices = [Device(n,"native-c99",32,64,8,1) for n in ("a","b")]
+        a = AdaptiveExecution(source,receipt,files,devices,shared=ledger,environment="host")
+        self.assertEqual(a.choose(),"b")
+        self.assertEqual(a.execute("1",(3,),{"b":lambda x:(7,)})["status"],"HOLD")
+        self.assertEqual(a.choose(),"a")
+        with self.assertRaises(ValueError):
+            AdaptiveExecution(source,receipt,files,devices,shared=ledger,environment="other")
