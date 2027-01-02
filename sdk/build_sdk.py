@@ -45,6 +45,7 @@ def build(destination):
         project_files=list(manifest["files"])+[
             "recognition_sdk/__init__.py","recognition_sdk/engine_sources.json",
             "recognition_sdk/physics_examples.py","recognition_sdk/_physics_geometry.py",
+            "recognition_sdk/sovereign_safety.py",
             "recognition_sdk/representation_mapping.py",
             "recognition_sdk/cross_representation_prediction.py",
             "recognition_sdk/cross_representation_design.json",
