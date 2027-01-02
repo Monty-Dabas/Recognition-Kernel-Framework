@@ -28,3 +28,9 @@ Require all RKL tests in both interpreter modes, existing SDK and engine regress
 ## RKL-18–20 closure status
 
 The existing Lorentz and observer-curvature synthetic controls have a scoped adapter. AI and Panini adapters are not yet integrated. The matched residue benchmark is wired into SDK CI; no measured speed claim until the artifact is reviewed. RKL-20 remains a release gate: no stable version or merge until all regression and wheel checks pass, trust boundaries are reviewed, and remaining application integration is explicitly scoped.
+
+## Independent third-party validation candidate: RKL
+
+RKL is an experimental language and learning/interoperability layer over the canonical Recognition Kernel SDK, not a separate engine. Its proposed validation scope includes exact residue equivalence, typed RIP transfer and blindness refusal, recognition and curvature learning, replay-safe evidence exchange, composed routes, audit receipts and adaptive routing under declared costs.
+
+After CI and installed-wheel checks pass, independent reviewers can reproduce the tests from a fresh clone, build and install the review wheel outside the checkout, run negative controls, and compare matched benchmark workloads. Report failures and adverse performance cases as well as successes. Internal CI is a prerequisite, not independent validation. No claim of autonomous learning, authenticated distributed intelligence, arbitrary cross-domain semantics or universal acceleration is implied. AI and Panini adapters remain pending.
