@@ -57,7 +57,7 @@ def build(destination):
             "sdk/rkl_paninian_semantic.py",
             "sdk/rkl_paninian_context.py",
             "sdk/rkl_paninian_context_learning.py",
-            "sdk/rkl_paninian_cognitive.py", "sdk/paninian_sdk_example.py", "sdk/paninian_knowledge.py",
+            "sdk/rkl_paninian_cognitive.py", "sdk/paninian_sdk_example.py", "sdk/paninian_knowledge.py", "sdk/paninian_knowledge_receipt.py",
             "proof_lab/paninian_instruction_format.py",
             "proof_lab/paninian_seam_calculus.py",
             "proof_lab/seam_compensated_confluence_verdict.py",
