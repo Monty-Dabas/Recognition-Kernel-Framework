@@ -5,11 +5,11 @@ from sdk.rkl_execution_router import Device
 from sdk.rkl_passport import passport
 
 class AdaptiveTests(unittest.TestCase):
-    def make(self):
+    def make(self, **options):
         source = "axis a V\ntarget x V 2"
         receipt, files = passport(source)
         devices = [Device(n, "native-c99", 32, 64, 8, 1) for n in ("a", "b")]
-        return AdaptiveExecution(source, receipt, files, devices)
+        return AdaptiveExecution(source, receipt, files, devices, **options)
 
     def test_learning(self):
         a = self.make()
@@ -29,3 +29,27 @@ class AdaptiveTests(unittest.TestCase):
         self.assertEqual(a.execute("2",(3,),runners)["status"],"HOLD")
         self.assertEqual(a.execute("3",(3,),runners)["status"],"HOLD")
         self.assertEqual(a.stats,{"a":(0,0),"b":(0,0)})
+
+    def test_dynamic_recovery(self):
+        a = self.make(window=2, exploration_interval=2)
+        runners = {n: lambda x: (2*x[0],) for n in ("a","b")}
+        durations = [10,100,100,100,1,1,1,1]
+        ticks = [v for i,d in enumerate(durations) for v in (i*1000,i*1000+d)]
+        with patch("sdk.rkl_adaptive_execution.perf_counter_ns", side_effect=ticks):
+            routes = [a.execute(str(i),(3,),runners)["device"] for i in range(len(durations))]
+        self.assertEqual(routes[:3],["a","b","a"])
+        self.assertEqual(routes[-1],"b")
+        self.assertTrue(all(len(v)<=2 for v in a.recent.values()))
+
+    def test_curvature_order(self):
+        a = self.make(curvature=True)
+        runners = {n: lambda x: (2*x[0],) for n in ("a","b")}
+        with patch("sdk.rkl_adaptive_execution.perf_counter_ns", side_effect=[0,100,200,210,300,310]):
+            for i in range(2):
+                a.execute(str(i),(3,),runners)
+            self.assertEqual(a.execute("3",(3,),runners)["device"],"b")
+
+    def test_available(self):
+        a = self.make()
+        self.assertEqual(a.execute("1",(3,),{"b":lambda x:(6,)})["device"],"b")
+        self.assertEqual(a.execute("2",(3,),{})["status"],"HOLD")
