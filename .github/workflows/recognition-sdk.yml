@@ -40,6 +40,11 @@ jobs:
       - run: python -OB -m unittest discover -s sdk -p test_cross_representation_prediction.py
       - run: python -B -m sdk.benchmark --quick --repeats 3 --out "${RUNNER_TEMP}/sdk-benchmark.json"
       - run: python -m pip install "setuptools>=77" wheel
+      - run: python -B -m sdk.benchmark_rkl > "${RUNNER_TEMP}/rkl-benchmark.json"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rkl-benchmark
+          path: ${{ runner.temp }}/rkl-benchmark.json
       - run: python -B sdk/build_sdk.py --dist "${RUNNER_TEMP}/sdk-dist"
       - name: Install and exercise review wheel outside checkout
         run: |
