@@ -1,0 +1,17 @@
+name: Paninian knowledge IEL
+on: [push, pull_request]
+jobs:
+  replay:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Monty-Dabas/IEL-Information-Entropy-Ledger
+          ref: 6ed36d5135f0c48d54c8b926ec5c0b75b8b689f4
+          path: iel-checkout
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: PYTHONPATH="$PWD/iel-checkout:$PWD" python -m unittest sdk.test_paninian_knowledge_iel
+      - run: PYTHONPATH="$PWD/iel-checkout:$PWD" python -O -m unittest sdk.test_paninian_knowledge_iel
