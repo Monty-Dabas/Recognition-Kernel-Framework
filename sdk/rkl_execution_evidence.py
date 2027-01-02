@@ -64,3 +64,20 @@ class ExecutionLedger:
         means = self.means()
         candidates = [n for n in means if n in available]
         return min(candidates,key=lambda n:(means[n],n)) if candidates else None
+
+    def curvature_recommend(self, available):
+        """Canonical signed comparison of dimensionless shared latency scores."""
+        from applications.recognition_unified.native_curvature_learning import pair_operator
+        means = self.means()
+        candidates = sorted(n for n in means if n in available)
+        if not candidates:
+            return None
+        scale = max(means[n] for n in candidates) or 1
+        winner = candidates[0]
+        for n in candidates[1:]:
+            result = pair_operator(-means[winner]/scale,-means[n]/scale)
+            if result["status"] != "PASS":
+                return None
+            if result["decision"] == -1:
+                winner = n
+        return winner
