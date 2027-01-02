@@ -340,3 +340,7 @@ or the review wheel; run the same command with `-OB` and the source red-team
 script as documented in the proof. These are independently reproducible author
 checks, not completed independent certification. There are no live assets,
 network changes, keys or physical actuation in this module.
+
+## Pāṇinian cognitive SDK
+
+See the [cognitive SDK guide](PANINIAN_COGNITIVE_GUIDE.md) for installation, the standalone example, typed learning interfaces and existing mathematical foundations.
