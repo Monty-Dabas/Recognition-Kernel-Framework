@@ -2,6 +2,7 @@
 from dataclasses import dataclass
 from fractions import Fraction
 import shlex
+import re
 from . import Axis, Schema, View, identity_view, make_view, compile_readout, compile_word_readout
 
 @dataclass(frozen=True)
@@ -40,7 +41,7 @@ def compile_rkl(source):
                 raise ValueError("axis limit")
         elif kind == "target" and axes and signs is None and len(args) == len(axes) + 2:
             name, unit, *coefficients = args
-            if any(len(c) > 64 for c in coefficients):
+            if any(len(c) > 64 or not re.fullmatch(r'[+-]?(?:[0-9]+(?:/[0-9]+|\\.[0-9]*)?|\\.[0-9]+)', c) for c in coefficients):
                 raise ValueError("coefficient limit")
             try:
                 row = tuple(Fraction(c) for c in coefficients)
