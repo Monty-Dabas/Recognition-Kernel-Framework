@@ -26,7 +26,7 @@ dependencies = []
 rkl-curvature = ["numpy>=1.26"]
 
 [tool.setuptools]
-packages = ["proof_lab", "sdk", "recognition_sdk", "applications", "applications.recognition_unified", "applications.recognition_spectral"]
+packages = ["research", "research.panini_grammar", "proof_lab", "sdk", "recognition_sdk", "applications", "applications.recognition_unified", "applications.recognition_spectral"]
 
 [tool.setuptools.package-data]
 recognition_sdk = ["engine_sources.json", "mapping_catalogue.json", "mapping_demo_requests.json", "cross_representation_design.json"]
@@ -58,6 +58,12 @@ def build(destination):
             "sdk/rkl_paninian_context.py",
             "sdk/rkl_paninian_context_learning.py",
             "sdk/rkl_paninian_cognitive.py", "sdk/paninian_sdk_example.py",
+            "research/panini_grammar/vertical_slice.py",
+            "proof_lab/karaka_vibhakti_carrier.py",
+            "proof_lab/lat_atmanepada.py",
+            "proof_lab/pada_to_line_external_sandhi.py",
+            "proof_lab/sup_vibhakti_resolver_ladder.py",
+            "proof_lab/ting_lat_parasmaipada.py",
             "proof_lab/paninian_instruction_format.py",
             "proof_lab/paninian_seam_calculus.py",
             "proof_lab/seam_compensated_confluence_verdict.py",
