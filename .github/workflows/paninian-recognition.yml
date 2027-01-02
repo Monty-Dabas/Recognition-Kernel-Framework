@@ -42,3 +42,7 @@ jobs:
         run: |
           python -B -m unittest research.panini_grammar.recognition_upgrade.test_purpose_query
           python -OB -m unittest research.panini_grammar.recognition_upgrade.test_purpose_query
+      - name: Verify residue-driven recognition learning in both Python modes
+        run: |
+          python -B -m unittest research.panini_grammar.recognition_upgrade.test_learning
+          python -OB -m unittest research.panini_grammar.recognition_upgrade.test_learning
