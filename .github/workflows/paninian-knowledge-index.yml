@@ -8,6 +8,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -m unittest sdk.test_paninian_knowledge
-      - run: python -O -m unittest sdk.test_paninian_knowledge
+      - run: python -m unittest sdk.test_paninian_knowledge sdk.test_paninian_knowledge_receipt
+      - run: python -O -m unittest sdk.test_paninian_knowledge sdk.test_paninian_knowledge_receipt
       - run: python -m sdk.paninian_knowledge research/panini_grammar --output "$RUNNER_TEMP/pg-index.json"
