@@ -11,18 +11,22 @@ class AdaptiveExecution:
             raise ValueError("passport mismatch")
         self.program = compile_rkl(source)
         self.residue = residue
+        if not isinstance(devices, (tuple, list)) or len(devices) > 128:
+            raise ValueError('device list limit')
         self.devices = {}
+        seen = set()
         for d in devices:
-            if d.name in self.devices:
+            if d.name in seen:
                 raise ValueError("duplicate device")
+            seen.add(d.name)
             choice = select_device(source, receipt, files, [d], residue=residue, rational=rational)
             if choice["status"] == "READY":
                 self.devices[d.name] = d
         self.stats = {name: (0, 0) for name in self.devices}
         self.quarantine = set()
 
-    def choose(self):
-        eligible = [n for n in self.devices if n not in self.quarantine]
+    def choose(self, available=None):
+        eligible = [n for n in self.devices if n not in self.quarantine and (available is None or n in available)]
         if not eligible:
             return None
         # Explore each compatible device once, then minimize observed mean.
@@ -30,7 +34,7 @@ class AdaptiveExecution:
                    Fraction(self.stats[n][1], self.stats[n][0]) if self.stats[n][0] else self.devices[n].cost, n))
 
     def execute(self, record, values, runners):
-        name = self.choose()
+        name = self.choose(runners)
         if name is None:
             return {"status": "HOLD"}
         values = tuple(values)
