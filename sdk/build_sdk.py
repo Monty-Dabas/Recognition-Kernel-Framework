@@ -26,7 +26,7 @@ dependencies = []
 rkl-curvature = ["numpy>=1.26"]
 
 [tool.setuptools]
-packages = ["sdk", "recognition_sdk", "applications", "applications.recognition_unified", "applications.recognition_spectral"]
+packages = ["proof_lab", "sdk", "recognition_sdk", "applications", "applications.recognition_unified", "applications.recognition_spectral"]
 
 [tool.setuptools.package-data]
 recognition_sdk = ["engine_sources.json", "mapping_catalogue.json", "mapping_demo_requests.json", "cross_representation_design.json"]
@@ -52,6 +52,25 @@ def build(destination):
             "sdk/rkl_exchange.py", "sdk/rkl_semantic.py", "sdk/rkl_composition.py",
             "sdk/rkl_transfer.py", "sdk/rkl_audit.py", "sdk/rkl_network.py",
             "sdk/rkl_feedback.py", "sdk/rkl_physics_adapter.py",
+            "sdk/rkl_paninian.py",
+            "sdk/rkl_paninian_execution.py",
+            "sdk/rkl_paninian_semantic.py",
+            "sdk/rkl_paninian_context.py",
+            "sdk/rkl_paninian_context_learning.py",
+            "sdk/rkl_paninian_cognitive.py",
+            "proof_lab/paninian_instruction_format.py",
+            "proof_lab/paninian_seam_calculus.py",
+            "proof_lab/seam_compensated_confluence_verdict.py",
+            "proof_lab/shaiva_sources_nativized.py",
+            "proof_lab/shaiva_sources_varga_crystal.py",
+            "proof_lab/generalized_euler_emk_dock.py",
+            "proof_lab/loop_residue_first_visible_jet_binding.py",
+            "proof_lab/native_seam_gap_odd_covariance.py",
+            "proof_lab/native_seam_resolvent.py",
+            "proof_lab/odd_channel_exchange_law.py",
+            "proof_lab/first_visible_jet_seam_quotient.py",
+            "proof_lab/semantic_paninian_normalizer.py",
+            "proof_lab/semantic_paninian_types.py",
             "applications/recognition_unified/recognition_learning.py",
             "applications/recognition_unified/adaptive_recognition_learning.py",
             "applications/recognition_unified/native_curvature_learning.py",
