@@ -40,6 +40,36 @@ A fully typed identity source has no dependent consistency constraints. The SDK
 compiles the existing target encoder directly only after an exact identity-row
 test; all other sources keep the existing general decoder/consistency gates.
 
+## Experimental RKL language (RKL-0/1/2)
+
+RKL is an optional declarative front end to the existing SDK, not a second engine.
+It compiles bounded rational linear readouts and sign-flip invariants. No Python
+evaluation, implicit unit conversion, learning or network sharing is performed.
+
+```python
+from recognition_sdk.rkl import compile_rkl
+program = compile_rkl("""axis a V
+axis b V
+target observed V 0 1
+flip a
+invariant observed
+""")
+print(program.verify("record-1", (3, 7)))
+print(program.structural_invariant)  # (True,)
+```
+
+For a target row A and diagonal sign matrix S, the exact residue is
+A(S-I)x. RKL compiles this row once and evaluates it directly instead of
+subtracting two readouts. A zero defect row proves invariance for all rational
+inputs in the declared carrier; a zero observed residue alone does not.
+The observation values must still pass the SDK's exact input checks.
+This is a scoped algebraic optimization, not a measured latency claim.
+
+```sh
+python3.12 -B -m unittest discover -s sdk -p test_rkl.py
+python3.12 -OB -m unittest discover -s sdk -p test_rkl.py
+```
+
 ## Supported API contract
 
 | Entry point | Existing role |
