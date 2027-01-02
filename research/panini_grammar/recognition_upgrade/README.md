@@ -4,6 +4,10 @@
 No new grammatical positions, sūtra IDs or readings are credited. No source
 variant, predecessor code, corpus or frozen certificate is rewritten.
 
+## 2 January — finite Recognition Learning adapter
+
+The additive [RRCL-1 residue-driven learner](../RECOGNITION_LEARNING.md) is implemented in [`learning.py`](learning.py), with exact controls in [`test_learning.py`](test_learning.py). It reuses this package's seven-role bank and T68 case map; it does not change the frozen PG-RC certificate, corpus, or grammar scope. Its current partition-projector commutator is exactly zero, a retained negative control rather than evidence of nonzero curvature learning.
+
 ## Source contract and audit
 
 Grammar base: [dbf58ed0](https://github.com/Monty-Dabas/Recognition-Kernel-Framework/tree/dbf58ed0b798a1939c909122d320d4352d7b0172).
