@@ -28,6 +28,8 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
+      - run: python -B -m unittest discover -s sdk -p test_rkl.py
+      - run: python -OB -m unittest discover -s sdk -p test_rkl.py
       - run: python -B -m unittest discover -s sdk -p test_sdk.py
       - run: python -OB -m unittest discover -s sdk -p test_sdk.py
       - run: python -B -m unittest discover -s sdk -p test_physics_examples.py
@@ -56,6 +58,10 @@ jobs:
           result = s.compile_readout(s.identity_view(schema), view)
           if result.read("smoke", ("100.2", "102.5"), units=("mV","mV")).value.fractions() != (Fraction(23,10),):
               raise SystemExit("SDK installed readout mismatch")
+          from recognition_sdk.rkl import compile_rkl
+          rkl = compile_rkl("axis a V\naxis b V\ntarget b V 0 1\nflip a\ninvariant b")
+          if not rkl.verify("wheel", (3, 7))["pass"]:
+              raise SystemExit("RKL installed invariant mismatch")
           names = tuple(str(p) for p in distribution("recognition-kernel-sdk").files)
           if not all(any(p.endswith(name) for p in names)
                      for name in ("NOTICE.md","PATENT_NOTICE.md","GOVERNANCE.md","engine_sources.json")):
