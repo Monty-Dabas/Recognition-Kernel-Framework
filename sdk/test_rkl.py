@@ -50,3 +50,19 @@ class RKLTests(unittest.TestCase):
         self.assertEqual(good.structural_invariant, (True,))
         with self.assertRaises(ValueError):
             compile_rkl("axis a V\ntarget x V 1/0")
+
+    def test_recognition_memory_reuses_program_not_observations(self):
+        from recognition_sdk.rkl import RecognitionMemory
+        memory = RecognitionMemory(2)
+        p = memory.prepare(SOURCE)
+        self.assertIs(p, memory.prepare(SOURCE))
+        self.assertEqual(p.run("a", (1, 3)).value.fractions(), (2,))
+        self.assertEqual(p.run("b", (1, 8)).value.fractions(), (7,))
+        self.assertEqual((memory.hits, memory.misses), (1, 1))
+        memory.prepare(SOURCE + "# second")
+        memory.prepare(SOURCE + "# third")
+        self.assertIsNot(p, memory.prepare(SOURCE))
+        with self.assertRaises(ValueError):
+            memory.prepare("invalid")
+        memory.clear()
+        self.assertEqual((memory.hits, memory.misses), (0, 0))
