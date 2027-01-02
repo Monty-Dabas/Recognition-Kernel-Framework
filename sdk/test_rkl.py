@@ -22,3 +22,16 @@ class RKLTests(unittest.TestCase):
                 compile_rkl(source)
         with self.assertRaises(ValueError):
             compile_rkl(SOURCE).run("r", (1.0, 2))
+
+    def test_symmetry_residue(self):
+        source = "axis a V\naxis b V\ntarget observed V 0 1\n"
+        good = compile_rkl(source + "flip a\ninvariant observed")
+        bad = compile_rkl(source + "flip b\ninvariant observed")
+        self.assertEqual(good.verify("r", (3, 7))["residue"], (0,))
+        self.assertTrue(good.verify("r", (3, 7))["pass"])
+        self.assertEqual(bad.verify("r", (3, 7))["residue"], (-14,))
+        self.assertFalse(bad.verify("r", (3, 7))["pass"])
+        with self.assertRaises(ValueError):
+            compile_rkl(source + "flip unknown\ninvariant observed")
+        with self.assertRaises(ValueError):
+            compile_rkl(source + "flip a")
