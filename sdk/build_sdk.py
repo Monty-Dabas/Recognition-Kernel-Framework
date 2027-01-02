@@ -47,7 +47,7 @@ def build(destination):
         stage=Path(tmp)
         project_files=list(manifest["files"])+[
             "recognition_sdk/__init__.py","recognition_sdk/engine_sources.json",
-            "recognition_sdk/rkl.py", "recognition_sdk/rkl_native.py", "sdk/rkl_wasm.py", "sdk/rkl_embedded.py", "sdk/rkl_passport.py", "sdk/rkl_execution_router.py", "sdk/rkl_adaptive_execution.py", "sdk/rkl_execution_evidence.py", "sdk/rkl_native_runner.py",
+            "recognition_sdk/rkl.py", "recognition_sdk/rkl_native.py", "sdk/rkl_wasm.py", "sdk/rkl_embedded.py", "sdk/rkl_passport.py", "sdk/rkl_execution_router.py", "sdk/rkl_adaptive_execution.py", "sdk/rkl_execution_evidence.py", "sdk/rkl_iel_bridge.py", "sdk/rkl_native_runner.py",
             "sdk/rkl_learning_demo.py", "sdk/rkl_shared_demo.py",
             "sdk/rkl_exchange.py", "sdk/rkl_semantic.py", "sdk/rkl_composition.py",
             "sdk/rkl_transfer.py", "sdk/rkl_audit.py", "sdk/rkl_network.py",
