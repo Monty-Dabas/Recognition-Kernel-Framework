@@ -1,0 +1,20 @@
+name: RKL IEL bridge
+on: [push, pull_request]
+jobs:
+  bridge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/checkout@v4
+        with:
+          repository: Monty-Dabas/IEL-Information-Entropy-Ledger
+          ref: 738369c706e47fb377ad5ca9724649e5282747fb
+          path: iel-checkout
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          export PYTHONPATH="$PWD/iel-checkout:$PWD"
+          export RKL_IEL_TEST=1
+          python -m unittest sdk.test_rkl_iel_bridge
+          python -O -m unittest sdk.test_rkl_iel_bridge
