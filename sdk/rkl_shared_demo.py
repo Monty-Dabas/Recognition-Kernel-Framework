@@ -16,6 +16,7 @@ class SharedRecognition:
     def __init__(self, source, label_contract):
         if not isinstance(label_contract, str) or not label_contract:
             raise ValueError("explicit label semantics required")
+        self.label_contract = label_contract
         self.schema = sha256(json.dumps(
             ["rkl-residue-binary-v1", source, label_contract],
             ensure_ascii=True).encode()).hexdigest()
