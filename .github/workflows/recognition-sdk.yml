@@ -70,7 +70,7 @@ jobs:
           from sdk.rkl_shared_demo import SharedRecognition
           from sdk.rkl_exchange import encode, receive
           from sdk.rkl_network import RecognitionNetwork
-          source = "axis a V\\ntarget x V 1\\nflip a\\ninvariant x"
+          source = "axis a V\ntarget x V 1\nflip a\ninvariant x"
           learner = SharedRecognition(source, "wheel outcome")
           event = learner.evidence("wheel", "1", (2,), 1)
           if not receive(learner, encode(event), authorize=lambda e,p: e == event):
