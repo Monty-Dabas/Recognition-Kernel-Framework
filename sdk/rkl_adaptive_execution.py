@@ -7,7 +7,7 @@ from sdk.rkl_execution_router import select_device
 from sdk.rkl_passport import verify_passport
 
 class AdaptiveExecution:
-    def __init__(self, source, receipt, files, devices, *, residue=False, rational=False, window=16, exploration_interval=8, curvature=False, shared=None, environment=None):
+    def __init__(self, source, receipt, files, devices, *, residue=False, rational=False, window=16, exploration_interval=8, curvature=False, shared=None, environment=None, guided=False):
         if not verify_passport(source, receipt, files, residue=residue, rational=rational):
             raise ValueError("passport mismatch")
         if type(window) is not int or not 2 <= window <= 1024:
@@ -19,6 +19,9 @@ class AdaptiveExecution:
         from sdk.rkl_execution_evidence import ExecutionLedger
         if shared is not None and (type(shared) is not ExecutionLedger or shared.passport != receipt['sha256'] or shared.environment != environment):
             raise ValueError('incompatible shared ledger')
+        if type(guided) is not bool:
+            raise ValueError('invalid guided mode')
+        self.guided = guided
         self.shared = shared
         self.curvature = curvature
         self.window = window
@@ -47,6 +50,12 @@ class AdaptiveExecution:
         if not eligible:
             return None
         unseen = [n for n in eligible if not self.recent[n]]
+        if unseen and self.guided and self.shared is not None and self.completed % self.exploration_interval != 0:
+            # A locally verified route may defer, never permanently suppress, exploration.
+            known = [n for n in eligible if self.recent[n]]
+            hint = self.shared.recommend(eligible)
+            if hint in known:
+                return min(known, key=lambda n: (Fraction(sum(self.recent[n]), len(self.recent[n])), n))
         if unseen:
             if self.shared is not None:
                 hint = self.shared.curvature_recommend(unseen) if self.curvature else self.shared.recommend(unseen)
