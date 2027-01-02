@@ -2,12 +2,14 @@
 from sdk.rkl_paninian_execution import PaninianExecution
 from sdk.rkl_paninian_context_learning import ContextLearning
 from sdk.rkl_paninian_semantic import SemanticRecognition
+from sdk.rkl_paninian_frame_learning import FrameLearning
 
 class PaninianCognitive:
-    def __init__(self, presentation, devices, environment, *, semantic_label_contract, context_label_contract):
+    def __init__(self, presentation, devices, environment, *, semantic_label_contract, context_label_contract, frame_label_contract=None):
         self.execution = PaninianExecution(devices, environment)
         self.context_learning = ContextLearning(presentation, context_label_contract)
         self.context = self.context_learning.context
+        self.frame_learning = FrameLearning(frame_label_contract) if frame_label_contract is not None else None
         self.semantic_learning = SemanticRecognition(presentation, semantic_label_contract)
 
     def inspect(self, junction, claim):
@@ -40,7 +42,9 @@ class PaninianCognitive:
             return self.semantic_learning
         if domain == "context":
             return self.context_learning
-        raise ValueError("unknown learning domain")
+        if domain == "frame" and self.frame_learning is not None:
+            return self.frame_learning
+        raise ValueError("unknown or disabled learning domain")
 
     def observe(self, domain, observation, origin, record, label):
         return self._learner(domain).observe(observation, origin, record, label)
@@ -50,7 +54,7 @@ class PaninianCognitive:
 
     def predict(self, domain, observation, record, *, curvature=False):
         learner = self._learner(domain)
-        if domain == "context":
+        if domain in ("context", "frame"):
             return learner.predict(observation, record, curvature=curvature)
         if curvature:
             return learner.curvature_predict(observation, record)
