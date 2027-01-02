@@ -23,3 +23,5 @@ jobs:
       - run: python -OB -m unittest discover -s sdk -p test_rkl_learning.py
       - run: python -B -m unittest discover -s sdk -p test_rkl_shared.py
       - run: python -OB -m unittest discover -s sdk -p test_rkl_shared.py
+      - run: python -B -m unittest discover -s sdk -p test_rkl_exchange.py
+      - run: python -OB -m unittest discover -s sdk -p test_rkl_exchange.py
