@@ -53,3 +53,14 @@ class AdaptiveTests(unittest.TestCase):
         a = self.make()
         self.assertEqual(a.execute("1",(3,),{"b":lambda x:(6,)})["device"],"b")
         self.assertEqual(a.execute("2",(3,),{})["status"],"HOLD")
+
+    def test_native_routes(self):
+        from sdk.rkl_native_runner import native_runner
+        source = "axis a V\ntarget x V 2"
+        a = self.make()
+        with native_runner(source, optimization="-O0") as r0, native_runner(source) as r2:
+            for i in range(-10,11):
+                result = a.execute(str(i),(i,),{"a":r0,"b":r2})
+                self.assertEqual(result["status"],"PASS")
+                self.assertEqual(result["value"],(2*i,))
+        self.assertEqual(sum(v[0] for v in a.stats.values()),21)
