@@ -21,3 +21,5 @@ jobs:
       - run: python -O applications/recognition_unified/native_curvature_learning_replay.py
       - run: python -B -m unittest discover -s sdk -p test_rkl_learning.py
       - run: python -OB -m unittest discover -s sdk -p test_rkl_learning.py
+      - run: python -B -m unittest discover -s sdk -p test_rkl_shared.py
+      - run: python -OB -m unittest discover -s sdk -p test_rkl_shared.py
