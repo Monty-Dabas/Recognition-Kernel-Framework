@@ -7,13 +7,16 @@ from sdk.rkl_execution_router import select_device
 from sdk.rkl_passport import verify_passport
 
 class AdaptiveExecution:
-    def __init__(self, source, receipt, files, devices, *, residue=False, rational=False, window=16, exploration_interval=8):
+    def __init__(self, source, receipt, files, devices, *, residue=False, rational=False, window=16, exploration_interval=8, curvature=False):
         if not verify_passport(source, receipt, files, residue=residue, rational=rational):
             raise ValueError("passport mismatch")
         if type(window) is not int or not 2 <= window <= 1024:
             raise ValueError('invalid window')
         if type(exploration_interval) is not int or not 2 <= exploration_interval <= 1024:
             raise ValueError('invalid exploration interval')
+        if type(curvature) is not bool:
+            raise ValueError('invalid curvature mode')
+        self.curvature = curvature
         self.window = window
         self.exploration_interval = exploration_interval
         self.program = compile_rkl(source)
@@ -44,7 +47,22 @@ class AdaptiveExecution:
             return min(unseen, key=lambda n: (self.devices[n].cost, n))
         if self.completed % self.exploration_interval == 0:
             return min(eligible, key=lambda n: (self.last[n], n))
-        return min(eligible, key=lambda n: (Fraction(sum(self.recent[n]), len(self.recent[n])), n))
+        means = {n: Fraction(sum(self.recent[n]), len(self.recent[n])) for n in eligible}
+        if not self.curvature or len(eligible) == 1:
+            return min(eligible, key=lambda n: (means[n], n))
+        from applications.recognition_unified.native_curvature_learning import pair_operator
+        # Dimensionless inverse-latency contrast; preserve exact rational ordering.
+        scale = max(means.values()) or 1
+        winner = min(eligible)
+        for n in sorted(eligible):
+            if n == winner:
+                continue
+            result = pair_operator(-means[winner]/scale, -means[n]/scale)
+            if result["status"] != "PASS":
+                return None
+            if result["decision"] == -1:
+                winner = n
+        return winner
 
     def execute(self, record, values, runners):
         name = self.choose(runners)
