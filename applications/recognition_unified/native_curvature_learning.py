@@ -3,7 +3,10 @@ from fractions import Fraction as Q
 from math import factorial
 import random
 import numpy as np
-from adaptive_recognition_learning import Node, MAX_ROWS
+if __package__:
+    from .adaptive_recognition_learning import Node, MAX_ROWS
+else:
+    from adaptive_recognition_learning import Node, MAX_ROWS
 
 R = ((0,-1),(1,0))
 K = ((0,1),(1,0))
