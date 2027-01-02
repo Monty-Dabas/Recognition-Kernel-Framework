@@ -25,11 +25,13 @@ For curvature prediction install the optional rkl-curvature dependency (NumPy).
 |---|---|
 | Grammar and typed semantic comparison | PaninianCognitive.inspect |
 | Context memory | admit_claim |
+| Historical grammar frames | generate_frame |
+| Frame learning | observe / receive / predict with domain frame |
 | Grammar, semantic and context evidence | observe / receive / predict |
 | Adaptive numeric execution | execute |
 | IEL execution receipts | export_execution_memory / restore_execution_memory |
 
-The three learning domains use distinct evidence contracts. Labels and authorization are supplied by callers. Typed claims are not unrestricted natural-language parsing. The execution adapter operates on a scoped numeric grammar feature. IEL receipt functions are supplied by the caller.
+The four learning domains use distinct evidence contracts. Labels and authorization are supplied by callers. Typed claims are not unrestricted natural-language parsing. The execution adapter operates on a scoped numeric grammar feature. IEL receipt functions are supplied by the caller.
 
 ## Existing foundations
 
@@ -41,3 +43,40 @@ The three learning domains use distinct evidence contracts. Labels and authoriza
 - [Historical Paninic CCR work](https://github.com/Monty-Dabas/Publications/tree/main/papers/native-paninic-ccr-return)
 
 These are entry points, not a complete historical integration inventory. The installed wheel stages a scoped dependency closure; it does not package the entire research corpus. No separate HDK repository is assumed.
+
+## Historical knowledge and provenance
+
+From a fresh checkout with Python 3.12:
+
+```sh
+python -m sdk.paninian_knowledge research/panini_grammar --output /tmp/pg-index.json
+python -m unittest sdk.test_paninian_knowledge sdk.test_paninian_knowledge_receipt
+python -m sdk.benchmark_paninian_knowledge
+```
+
+The index covers the written stage register, not a complete executable grammar.
+The benchmark compares exact receipts for 128 observations and includes snapshot setup.
+For the installed wheel, supply the generated JSON index explicitly. Historical references are caller-selected.
+
+```python
+import json
+from sdk.paninian_knowledge import lookup
+from sdk.paninian_knowledge_receipt import PreparedKnowledge
+with open("/tmp/pg-index.json", encoding="utf-8") as f:
+    index = json.load(f)
+print(lookup(index, 1001))
+prepared = PreparedKnowledge(index)
+observation = {"status": "licensed", "record": "example"}
+receipt = prepared.bind(observation, [1001])
+if not prepared.verify(observation, receipt):
+    raise RuntimeError("provenance mismatch")
+```
+
+For native IEL replay, use the public IEL repository at merged commit
+`9d3ed14f6d7bff70a31747911603964d6e8d5031`.
+The SDK bridge accepts its evaluate/replay functions and caller authorization.
+Commitments protect integrity against a retained head; they do not establish semantic relevance or identity authentication.
+
+Release scope: 18 executable historical frames, four scoped learning domains,
+written-stage lookup, provenance and native IEL commitment. Full natural-language
+parsing, automatic historical reference selection and full grammar execution are outside this release.
