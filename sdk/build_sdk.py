@@ -22,8 +22,11 @@ authors = [{name = "Monty"}]
 license-files = ["NOTICE.md", "PATENT_NOTICE.md", "GOVERNANCE.md"]
 dependencies = []
 
+[project.optional-dependencies]
+rkl-curvature = ["numpy>=1.26"]
+
 [tool.setuptools]
-packages = ["recognition_sdk", "applications", "applications.recognition_unified", "applications.recognition_spectral"]
+packages = ["sdk", "recognition_sdk", "applications", "applications.recognition_unified", "applications.recognition_spectral"]
 
 [tool.setuptools.package-data]
 recognition_sdk = ["engine_sources.json", "mapping_catalogue.json", "mapping_demo_requests.json", "cross_representation_design.json"]
@@ -45,6 +48,13 @@ def build(destination):
         project_files=list(manifest["files"])+[
             "recognition_sdk/__init__.py","recognition_sdk/engine_sources.json",
             "recognition_sdk/rkl.py",
+            "sdk/rkl_learning_demo.py", "sdk/rkl_shared_demo.py",
+            "sdk/rkl_exchange.py", "sdk/rkl_semantic.py", "sdk/rkl_composition.py",
+            "sdk/rkl_transfer.py", "sdk/rkl_audit.py", "sdk/rkl_network.py",
+            "sdk/rkl_feedback.py",
+            "applications/recognition_unified/recognition_learning.py",
+            "applications/recognition_unified/adaptive_recognition_learning.py",
+            "applications/recognition_unified/native_curvature_learning.py",
             "recognition_sdk/physics_examples.py","recognition_sdk/_physics_geometry.py",
             "recognition_sdk/sovereign_safety.py",
             "recognition_sdk/representation_mapping.py",
