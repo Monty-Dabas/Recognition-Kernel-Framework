@@ -16,5 +16,5 @@ jobs:
       - run: |
           export PYTHONPATH="$PWD/iel-checkout:$PWD"
           export RKL_IEL_TEST=1
-          python -m unittest sdk.test_rkl_iel_bridge
-          python -O -m unittest sdk.test_rkl_iel_bridge
+          python -m unittest sdk.test_rkl_iel_bridge sdk.test_rkl_paninian_execution
+          python -O -m unittest sdk.test_rkl_iel_bridge sdk.test_rkl_paninian_execution
