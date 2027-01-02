@@ -40,4 +40,6 @@ class GuidedTests(unittest.TestCase):
         for i in range(9):
             self.step(e,i,{"a":100,"b":10})
         routes = [self.step(e,i,{"a":1,"b":1000}) for i in range(9,49)]
-        self.assertEqual(routes[-1],"a")
+        self.assertGreaterEqual(routes[-8:].count("a"),7)
+        # The last step is a scheduled exploration, not an exploitation decision.
+        self.assertEqual(routes[-1],"b")
