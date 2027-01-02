@@ -23,7 +23,20 @@ def main():
     result=c.execute(("i","i"),"local","three",{"host":lambda x:(-2*x[0],)},authorize=lambda e:True)
     if result["execution"]["status"]!="PASS":
         raise RuntimeError("execution mismatch")
-    print("PASS: Paninian cognitive SDK example")
+    from research.panini_grammar.vertical_slice import DEFAULT_REQUEST
+    for root,sense in (("gam","motion"),("bhU","being"),("labh","obtain")):
+        for number in ("singular","dual","plural"):
+            for boundary in ("samhita","avasana"):
+                request=dict(DEFAULT_REQUEST,root_lexeme=root,root_sense=sense,
+                             agent_number=number,verb_number=number,boundary=boundary)
+                frame=c.generate_frame(request)
+                if frame["status"]!="licensed" or not frame["events"]["verbal"]:
+                    raise RuntimeError("historical frame mismatch")
+    if c.generate_frame(dict(DEFAULT_REQUEST,verb_number="dual"))["status"]!="rejected":
+        raise RuntimeError("agreement control failed")
+    if c.generate_frame(dict(DEFAULT_REQUEST,root_lexeme="unknown"))["status"]!="unsupported":
+        raise RuntimeError("domain control failed")
+    print("PASS: Paninian cognitive SDK example and 18 historical frames")
 
 if __name__=="__main__":
     main()
