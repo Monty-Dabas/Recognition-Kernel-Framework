@@ -7,7 +7,7 @@ from sdk.rkl_execution_router import select_device
 from sdk.rkl_passport import verify_passport
 
 class AdaptiveExecution:
-    def __init__(self, source, receipt, files, devices, *, residue=False, rational=False, window=16, exploration_interval=8, curvature=False):
+    def __init__(self, source, receipt, files, devices, *, residue=False, rational=False, window=16, exploration_interval=8, curvature=False, shared=None, environment=None):
         if not verify_passport(source, receipt, files, residue=residue, rational=rational):
             raise ValueError("passport mismatch")
         if type(window) is not int or not 2 <= window <= 1024:
@@ -16,6 +16,10 @@ class AdaptiveExecution:
             raise ValueError('invalid exploration interval')
         if type(curvature) is not bool:
             raise ValueError('invalid curvature mode')
+        from sdk.rkl_execution_evidence import ExecutionLedger
+        if shared is not None and (type(shared) is not ExecutionLedger or shared.passport != receipt['sha256'] or shared.environment != environment):
+            raise ValueError('incompatible shared ledger')
+        self.shared = shared
         self.curvature = curvature
         self.window = window
         self.exploration_interval = exploration_interval
@@ -44,6 +48,10 @@ class AdaptiveExecution:
             return None
         unseen = [n for n in eligible if not self.recent[n]]
         if unseen:
+            if self.shared is not None:
+                hint = self.shared.curvature_recommend(unseen) if self.curvature else self.shared.recommend(unseen)
+                if hint is not None:
+                    return hint
             return min(unseen, key=lambda n: (self.devices[n].cost, n))
         if self.completed % self.exploration_interval == 0:
             return min(eligible, key=lambda n: (self.last[n], n))
