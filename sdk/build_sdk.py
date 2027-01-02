@@ -51,7 +51,7 @@ def build(destination):
             "sdk/rkl_learning_demo.py", "sdk/rkl_shared_demo.py",
             "sdk/rkl_exchange.py", "sdk/rkl_semantic.py", "sdk/rkl_composition.py",
             "sdk/rkl_transfer.py", "sdk/rkl_audit.py", "sdk/rkl_network.py",
-            "sdk/rkl_feedback.py",
+            "sdk/rkl_feedback.py", "sdk/rkl_physics_adapter.py",
             "applications/recognition_unified/recognition_learning.py",
             "applications/recognition_unified/adaptive_recognition_learning.py",
             "applications/recognition_unified/native_curvature_learning.py",
