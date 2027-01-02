@@ -35,3 +35,18 @@ class RKLTests(unittest.TestCase):
             compile_rkl(source + "flip unknown\ninvariant observed")
         with self.assertRaises(ValueError):
             compile_rkl(source + "flip a")
+
+    def test_structural_vs_accidental_and_direct_residue(self):
+        source = "axis a V\naxis b V\ntarget observed V 2 -3\nflip a\ninvariant observed"
+        p = compile_rkl(source)
+        self.assertEqual(p.structural_invariant, (False,))
+        self.assertTrue(p.verify("zero", (0, 7))["pass"])
+        for i in range(-20, 21):
+            values = (i, 7)
+            before = p.run("r", values).value.fractions()[0]
+            after = p.transformed.read("r", values, units=p.units).value.fractions()[0]
+            self.assertEqual(p.verify("r", values)["residue"], (after-before,))
+        good = compile_rkl("axis a V\naxis b V\ntarget observed V 0 1\nflip a\ninvariant observed")
+        self.assertEqual(good.structural_invariant, (True,))
+        with self.assertRaises(ValueError):
+            compile_rkl("axis a V\ntarget x V 1/0")
