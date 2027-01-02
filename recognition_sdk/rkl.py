@@ -82,3 +82,36 @@ def compile_rkl(source):
         defect_view = make_view(schema, "rkl-residue", tuple(targets[i] for i in invariant), defects)
         residue_readout = compile_readout(src, defect_view)
     return Program(compile_readout(src, target), tuple(a.unit for a in axes), transformed, tuple(invariant), residue_readout, structural)
+
+
+class RecognitionMemory:
+    """Bounded process-local reuse of compiled programs, never observation results.
+
+    Exact source identity is required. No cross-process trust or learning claim.
+    """
+    def __init__(self, capacity=32):
+        from collections import OrderedDict
+        if type(capacity) is not int or not 1 <= capacity <= 128:
+            raise ValueError("invalid memory capacity")
+        self._capacity = capacity
+        self._programs = OrderedDict()
+        self.hits = 0
+        self.misses = 0
+
+    def prepare(self, source):
+        if not isinstance(source, str) or len(source) > 16384:
+            raise ValueError("invalid source size")
+        if source in self._programs:
+            self.hits += 1
+            self._programs.move_to_end(source)
+            return self._programs[source]
+        program = compile_rkl(source)
+        self.misses += 1
+        self._programs[source] = program
+        if len(self._programs) > self._capacity:
+            self._programs.popitem(last=False)
+        return program
+
+    def clear(self):
+        self._programs.clear()
+        self.hits = self.misses = 0
