@@ -14,3 +14,13 @@ class LearningTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             learner.observe("bad", (2,), True)
         self.assertEqual(learner.predict("new", (7,)), after)
+
+    def test_curvature_prediction(self):
+        learner = ResidueLearning("axis a V\ntarget x V 1\nflip a\ninvariant x")
+        learner.observe("first", (2,), 1)
+        result = learner.curvature_predict("future", (7,))
+        self.assertEqual(result["status"], "PASS")
+        self.assertEqual(result["winner"], 1)
+        self.assertEqual(result["probabilities"], (Fraction(1,3), Fraction(2,3)))
+        other = learner.curvature_predict("zero", (0,))
+        self.assertEqual(other["ties"], 1)
