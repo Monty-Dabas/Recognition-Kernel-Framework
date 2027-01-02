@@ -27,3 +27,5 @@ jobs:
       - run: python -OB -m unittest discover -s sdk -p test_rkl_exchange.py
       - run: python -B -m unittest discover -s sdk -p test_rkl_semantic.py
       - run: python -OB -m unittest discover -s sdk -p test_rkl_semantic.py
+      - run: python -B -m unittest discover -s sdk -p test_rkl_composition.py
+      - run: python -OB -m unittest discover -s sdk -p test_rkl_composition.py
