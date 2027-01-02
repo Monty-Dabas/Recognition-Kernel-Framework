@@ -5,6 +5,7 @@ Input ABI: signed int32 coordinates; output ABI: signed int64 coordinates.
 Caller retains record identity and declared units. Unsupported cases refuse.
 """
 from dataclasses import dataclass
+from math import lcm
 from .rkl import compile_rkl
 
 @dataclass(frozen=True)
@@ -14,14 +15,19 @@ class NativeExport:
     output_units: tuple
     input_width: int
     output_width: int
+    denominators: tuple
 
-def export_c99(source, *, residue=False):
+def export_c99(source, *, residue=False, rational=False):
     program = compile_rkl(source)
     readout = program.residue_readout if residue else program.readout
     if readout is None:
         raise ValueError("no declared residue")
     view = readout.target
     rows = view.matrix
+    denominators = tuple(lcm(*(c.denominator for c in row)) for row in rows) if rational else (1,) * len(rows)
+    if any(d > 1000000 for d in denominators):
+        raise ValueError('native denominator limit')
+    rows = tuple(tuple(c*d for c in row) for row,d in zip(rows,denominators))
     n, m = len(program.units), len(rows)
     if not 1 <= n <= 32 or not 1 <= m <= 32:
         raise ValueError("native width limit")
@@ -38,4 +44,4 @@ def export_c99(source, *, residue=False):
     lines += [f"  for (size_t i=0; i<{m}; ++i) y[i]=tmp[i];",
               "  return 0;", "}"]
     return NativeExport("\n".join(lines)+"\n", program.units,
-                        tuple(a.unit for a in view.target.axes), n, m)
+                        tuple(a.unit for a in view.target.axes), n, m, denominators)
