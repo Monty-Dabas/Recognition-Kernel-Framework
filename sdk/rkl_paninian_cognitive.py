@@ -1,12 +1,13 @@
 """Unified source-tree facade; semantic inputs remain explicitly typed."""
 from sdk.rkl_paninian_execution import PaninianExecution
-from sdk.rkl_paninian_context import PaninianContext
+from sdk.rkl_paninian_context_learning import ContextLearning
 from sdk.rkl_paninian_semantic import SemanticRecognition
 
 class PaninianCognitive:
-    def __init__(self, presentation, devices, environment, *, semantic_label_contract):
+    def __init__(self, presentation, devices, environment, *, semantic_label_contract, context_label_contract):
         self.execution = PaninianExecution(devices, environment)
-        self.context = PaninianContext(presentation)
+        self.context_learning = ContextLearning(presentation, context_label_contract)
+        self.context = self.context_learning.context
         self.semantic_learning = SemanticRecognition(presentation, semantic_label_contract)
 
     def inspect(self, junction, claim):
@@ -32,6 +33,8 @@ class PaninianCognitive:
             return self.execution.grammar
         if domain == "semantic":
             return self.semantic_learning
+        if domain == "context":
+            return self.context_learning
         raise ValueError("unknown learning domain")
 
     def observe(self, domain, observation, origin, record, label):
@@ -42,6 +45,8 @@ class PaninianCognitive:
 
     def predict(self, domain, observation, record, *, curvature=False):
         learner = self._learner(domain)
+        if domain == "context":
+            return learner.predict(observation, record, curvature=curvature)
         if curvature:
             return learner.curvature_predict(observation, record)
         return learner.predict(observation, record)
