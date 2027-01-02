@@ -24,3 +24,14 @@ class ResidueLearning:
         prior = self.ledger.probabilities(bits, self.cut)
         self.ledger.learn(bits, label)
         return prior, self.ledger.probabilities(bits, self.cut)
+
+    def curvature_predict(self, record, values, *, order=1):
+        """Delegate to the canonical T48 exponential recognizer.
+
+        The native module currently uses a script-style sibling import.
+        No global path mutation: use its existing module if importable.
+        """
+        from applications.recognition_unified.native_curvature_learning import exponential_recognize
+        probabilities = self.predict(record, values)
+        return {"probabilities": probabilities,
+                **exponential_recognize(probabilities, order=order)}
