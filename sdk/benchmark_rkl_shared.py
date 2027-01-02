@@ -12,13 +12,13 @@ def benchmark():
     devices = [Device(n,"native-c99",32,64,8,1) for n in ("a","b")]
     costs = {"a":100,"b":10}
     result = {}
-    for mode in ("cold","matched","adverse"):
+    for mode in ("cold","matched","adverse","guided_matched","guided_adverse"):
         ledger = ExecutionLedger(receipt["sha256"],"synthetic",["a","b"])
         if mode != "cold":
             for n in costs:
-                latency = costs[n] if mode == "matched" else 110-costs[n]
+                latency = costs[n] if mode in ("matched","guided_matched") else 110-costs[n]
                 ledger.accept(ExecutionEvidence(receipt["sha256"],"synthetic","peer",n,n,latency),authorize=lambda _:True)
-        engine = AdaptiveExecution(source,receipt,files,devices,shared=ledger if mode != "cold" else None,environment="synthetic")
+        engine = AdaptiveExecution(source,receipt,files,devices,shared=ledger if mode != "cold" else None,environment="synthetic",guided=mode.startswith("guided_"))
         times = []
         routes = []
         for i in range(16):
