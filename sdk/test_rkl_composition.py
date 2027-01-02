@@ -30,3 +30,13 @@ class CompositionTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             transfer_evidence(p,SharedRecognition(C,"other"),e,origin="a",label=1,
                               authorize=lambda *args:True)
+
+    def test_audit(self):
+        from sdk.rkl_audit import audit_path
+        p = compile_path((A,B,C), label_contract="outcome")
+        read = p.bridges[0].source.residue_readout
+        a = read.read("r",(1,2),units=("V","V"))
+        b = read.read("r",(2,2),units=("V","V"))
+        self.assertEqual(audit_path(p,a),audit_path(p,a))
+        self.assertNotEqual(audit_path(p,a)["sha256"],audit_path(p,b)["sha256"])
+        self.assertEqual(audit_path(p,a)["receipt"]["hops"],2)
