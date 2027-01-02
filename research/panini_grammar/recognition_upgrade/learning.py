@@ -86,6 +86,7 @@ class RecognitionLearningState:
             self.conflict = {"context": context,
                              "previous": self.observations[context],
                              "new": observed_case}
+            self.candidates = ()
             self.history.append({"context": context, "observed": observed_case,
                                  "conflict": dict(self.conflict)})
             return self.snapshot()
