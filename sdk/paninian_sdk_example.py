@@ -1,4 +1,5 @@
 """Run outside checkout with the installed SDK: python -m sdk.paninian_sdk_example."""
+from fractions import Fraction
 from proof_lab.semantic_paninian_types import SemanticPresentation, RelationSpec, TypedClaim
 from sdk.rkl_execution_router import Device
 from sdk.rkl_paninian_cognitive import PaninianCognitive
@@ -12,7 +13,7 @@ def main():
         relation_specs={"responds":RelationSpec(("material",),("stimulus",))},
         source_pins={})
     c=PaninianCognitive(p,[Device("host","native-c99",32,64,8,1)],"demo",
-        semantic_label_contract="review",context_label_contract="review")
+        semantic_label_contract="review",context_label_contract="review",frame_label_contract="review")
     claim=TypedClaim("Iron responds to heat","iron","responds to","heat")
     if not c.admit_claim("one",claim)[0]:
         raise RuntimeError("claim not admitted")
@@ -36,7 +37,11 @@ def main():
         raise RuntimeError("agreement control failed")
     if c.generate_frame(dict(DEFAULT_REQUEST,root_lexeme="unknown"))["status"]!="unsupported":
         raise RuntimeError("domain control failed")
-    print("PASS: Paninian cognitive SDK example and 18 historical frames")
+    c.observe("frame",dict(DEFAULT_REQUEST),"local","frame-one",1)
+    frame,prob=c.predict("frame",dict(DEFAULT_REQUEST),"frame-two")
+    if frame["status"]!="licensed" or prob!=(Fraction(1,3),Fraction(2,3)):
+        raise RuntimeError("frame learning mismatch")
+    print("PASS: Paninian cognitive SDK, 18 historical frames and frame learning")
 
 if __name__=="__main__":
     main()
