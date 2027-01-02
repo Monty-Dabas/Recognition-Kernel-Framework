@@ -10,12 +10,12 @@ class Program:
     units: tuple
     transformed: object = None
     invariant: tuple = ()
+    residue_readout: object = None
+    structural_invariant: tuple = ()
     def verify(self, record, values):
         if self.transformed is None:
             raise ValueError('no declared invariant')
-        original = self.run(record, values).value.fractions()
-        changed = self.transformed.read(record, values, units=self.units).value.fractions()
-        residue = tuple(changed[i] - original[i] for i in self.invariant)
+        residue = self.residue_readout.read(record, values, units=self.units).value.fractions()
         return {'record': record, 'residue': residue, 'pass': all(r == 0 for r in residue)}
 
     def run(self, record, values):
@@ -42,7 +42,10 @@ def compile_rkl(source):
             name, unit, *coefficients = args
             if any(len(c) > 64 for c in coefficients):
                 raise ValueError("coefficient limit")
-            row = tuple(Fraction(c) for c in coefficients)
+            try:
+                row = tuple(Fraction(c) for c in coefficients)
+            except (ValueError, ZeroDivisionError) as exc:
+                raise ValueError("invalid rational coefficient") from exc
             if any(c and a.unit != unit for a, c in zip(axes, row)):
                 raise ValueError("unit mismatch")
             targets.append(Axis(name, unit))
@@ -67,9 +70,15 @@ def compile_rkl(source):
     target = make_view(schema, "rkl-target", tuple(targets), tuple(rows))
     src = identity_view(schema)
     transformed = None
+    residue_readout = None
+    structural = ()
     if signs is not None:
         if not invariant:
             raise ValueError("missing invariant")
         action = View(schema, schema, tuple(tuple(s * int(i == j) for j in range(len(axes)) ) for i, s in enumerate(signs)))
         transformed = compile_word_readout(src, target, {"flip": action}, ("flip",))
-    return Program(compile_readout(src, target), tuple(a.unit for a in axes), transformed, tuple(invariant))
+        defects = tuple(tuple(c * (s - 1) for c, s in zip(rows[i], signs)) for i in invariant)
+        structural = tuple(not any(row) for row in defects)
+        defect_view = make_view(schema, "rkl-residue", tuple(targets[i] for i in invariant), defects)
+        residue_readout = compile_readout(src, defect_view)
+    return Program(compile_readout(src, target), tuple(a.unit for a in axes), transformed, tuple(invariant), residue_readout, structural)
