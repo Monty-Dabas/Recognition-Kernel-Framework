@@ -28,8 +28,9 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.12'
-      - run: python -B -m unittest discover -s sdk -p test_rkl.py
-      - run: python -OB -m unittest discover -s sdk -p test_rkl.py
+      - run: python -m pip install 'numpy>=1.26'
+      - run: python -B -m unittest discover -s sdk -p 'test_rkl*.py'
+      - run: python -OB -m unittest discover -s sdk -p 'test_rkl*.py'
       - run: python -B -m unittest discover -s sdk -p test_sdk.py
       - run: python -OB -m unittest discover -s sdk -p test_sdk.py
       - run: python -B -m unittest discover -s sdk -p test_physics_examples.py
