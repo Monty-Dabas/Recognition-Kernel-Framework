@@ -6,13 +6,13 @@ from sdk.rkl_execution_evidence import ExecutionLedger, ExecutionEvidence
 from sdk.rkl_adaptive_execution import AdaptiveExecution
 
 class GuidedTests(unittest.TestCase):
-    def engine(self, hint, guided):
+    def engine(self, hint, guided, residue_guard=False):
         source = "axis a V\ntarget x V 2"
         receipt, files = passport(source)
         devices = [Device(n,"native-c99",32,64,8,1) for n in ("a","b")]
         ledger = ExecutionLedger(receipt["sha256"],"synthetic",["a","b"])
         ledger.accept(ExecutionEvidence(receipt["sha256"],"synthetic","peer","1",hint,10),authorize=lambda _:True)
-        return AdaptiveExecution(source,receipt,files,devices,shared=ledger,environment="synthetic",guided=guided)
+        return AdaptiveExecution(source,receipt,files,devices,shared=ledger,environment="synthetic",guided=guided,residue_guard=residue_guard)
     def step(self, engine, i, costs):
         route = engine.choose()
         with patch("sdk.rkl_adaptive_execution.perf_counter_ns",side_effect=[0,costs[route]]):
@@ -43,3 +43,9 @@ class GuidedTests(unittest.TestCase):
         self.assertGreaterEqual(routes[-8:].count("a"),7)
         # The last step is a scheduled exploration, not an exploitation decision.
         self.assertEqual(routes[-1],"b")
+
+    def test_residue_guard(self):
+        costs = {'a':100,'b':10}
+        for hint, expected in [('a',['a','b']),('b',['b','b'])]:
+            e = self.engine(hint,True,True)
+            self.assertEqual([self.step(e,i,costs) for i in range(2)],expected)
