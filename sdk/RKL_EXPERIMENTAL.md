@@ -19,8 +19,12 @@ python -OB -m unittest discover -s sdk -p 'test_rkl*.py'
 - Evidence sharing is bounded, local and caller-authorized; no cryptographic identity or network transport.
 - Route costs are declared or supplied by an authorized caller, not measured performance.
 - Audit hashes are not signatures.
-- Only the base RKL compiler is currently staged in the wheel; the learning and network modules are source-tree experiments.
+- The review wheel staging now includes experimental learning, network and physics adapter modules. Curvature requires optional NumPy. Installed-wheel verification remains required.
 
 ## Release gate
 
 Require all RKL tests in both interpreter modes, existing SDK and engine regression tests, installed-wheel verification, explicit packaging decisions for learning dependencies, review of provenance and trust boundaries, and matched performance benchmarks before any speed claim. Do not merge on the strength of this document alone.
+
+## RKL-18–20 closure status
+
+The existing Lorentz and observer-curvature synthetic controls have a scoped adapter. AI and Panini adapters are not yet integrated. The matched residue benchmark is wired into SDK CI; no measured speed claim until the artifact is reviewed. RKL-20 remains a release gate: no stable version or merge until all regression and wheel checks pass, trust boundaries are reviewed, and remaining application integration is explicitly scoped.
