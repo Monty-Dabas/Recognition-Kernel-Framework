@@ -1,0 +1,64 @@
+{
+  "calculator_bridge": {
+    "basis_cases": 20,
+    "calculator": "NRQC exact observer + CompactCircuit",
+    "cancelled_endpoint": "0",
+    "choi_authorization_cases": 20,
+    "coherent_preparation_cases": 180,
+    "entangled_phase_cases": 20,
+    "entangled_safe_swap": "0",
+    "entangled_unsafe_control": "1/2",
+    "negative_control_choi_mean": "1/4",
+    "negative_control_worst_case": "1",
+    "prefix_crossing": "1",
+    "sdk_journal_bridge_cases": 20,
+    "source_commit": "15f0f446579a004dd19bbd8041cae0805cc56209",
+    "status": "PASS; exact finite ideal calculator, no QPU"
+  },
+  "independent_validation": "not performed",
+  "journal_redteam": {
+    "cross_instance_replays_blocked": 2,
+    "interleaved_commits": 33,
+    "interleaved_differential_steps": 960,
+    "journal_crash_stages": [
+      "after_journal_append",
+      "after_journal_commit"
+    ],
+    "mirror_rollback_forge_loss_recovered": 3,
+    "missing_root_fails_closed": true,
+    "mixed_parallel_commits": 1,
+    "mixed_parallel_requests": 64,
+    "ordinary_journal_mutation_attempts_blocked": 3,
+    "random_byte_inputs_rejected": 10000,
+    "semantic_mutants_blocked": 53,
+    "status": "PASS reference model/local software red-team; trusted-root negative controls retained",
+    "trusted_journal_rollback_counterexample": true,
+    "unsafe_mirror_destinations_rejected": 3
+  },
+  "local_review_wheel_installed_outside_checkout": "PASS",
+  "model": {
+    "crypto_hardness_assumed": false,
+    "hardware_or_production_certified": false,
+    "journal_smoke": "PASS",
+    "model": {
+      "abstract_states": 350,
+      "commits": 252,
+      "native_crossings": 0,
+      "request_rejections": 22498,
+      "transitions": 28700
+    },
+    "scope": "finite ideal reference; independent protected root assumed"
+  },
+  "normal_and_optimized_reference_runs": "PASS",
+  "python": "3.12.16",
+  "quantum_bridge_sha256": "71b5ca7d9aa191a8600b89c17cafeed5439fa300755b782d492afe54c63b5d33",
+  "scope": "local author replay, finite reference only, protected root required",
+  "sha256": {
+    "recognition_sdk/sovereign_safety.py": "6e3988577beb546fabfe81bafc2c50541d41fa12205c50fdda24e482dd73bada",
+    "sdk/SOVEREIGN_SAFETY.md": "787e1b783bcb0c09ba28dec8a037f3b6dab0ee6a47703644cac3c5eebd16b724",
+    "sdk/build_sdk.py": "842abd6745b9eac83ec4c765ac98b99c1f41ab09a7997cff92456763c40f0634",
+    "sdk/redteam_sovereign_safety.py": "22149fd1b12defa308251185fe91cd2761eb1a41c9936d6fb3ab4f71bc6c1438",
+    "sdk/test_sdk.py": "05caadebb32896d69dd32adeef1f04482d2b2b497147ae97c6db8cf925fe9700"
+  },
+  "sqlite": "3.55.0"
+}
