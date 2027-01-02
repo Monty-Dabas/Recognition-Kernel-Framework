@@ -292,3 +292,21 @@ unchanged and accompany the local wheel. Patent-pending language applies only
 to the applicable pending filings; no patent scope, grant or additional patent
 licence is asserted by the SDK. Do not redistribute or publish a wheel merely
 because a local review build is possible.
+
+## Sovereign Curvature Safety — SCS-10 reference
+
+The optional `recognition_sdk.sovereign_safety` module supplies a scoped
+fictional-unit reference journal with exact local-intent authorization,
+reserve conservation and at-most-once local settlement. The written
+[implementation-refinement proof and quantum-adversary lift](SOVEREIGN_SAFETY.md)
+establish these properties under the declared independently protected root and
+atomic-append contracts, without any public cryptographic hardness assumption.
+This is not unbreakable encryption or certification of deployed financial or
+hardware systems. Quantum inputs to this implementation are classical bytes
+at the public port; the full direct-coherent hardware boundary is not supplied.
+
+Run `python3.12 -B -m recognition_sdk.sovereign_safety --verify` from source
+or the review wheel; run the same command with `-OB` and the source red-team
+script as documented in the proof. These are independently reproducible author
+checks, not completed independent certification. There are no live assets,
+network changes, keys or physical actuation in this module.
